@@ -1,0 +1,29 @@
+benchmark: arenat2ihard
+task_type: t2i
+
+dataset:
+  path: lmarena-ai/Arena-T2I-Hard
+  split: test
+  kwargs:
+    revision: 1e5f734be5972bc3c60f189989f852c9527ffa5e
+
+doc_to_generation_plan: !function utils.doc_to_generation_plan
+process_request: !function utils.process_request
+process_results: !function utils.process_results
+aggregate_results: !function utils.aggregate_results
+
+# QwenClient.call (gemini_faithfulness.py:253-286) makes 3 attempts at a request that fails, and a reply still empty
+# parses as -2. Empty replies are asked again up to twice; one with none of yes/no/irrelevant is final (-2), as there.
+judge_parse_retry_max_rounds: 2
+
+# The official client sends each image as JPEG quality 95 (gemini_faithfulness.py:288-293); the judge config's
+# image_jpeg_quality (default 90) sets img_eval's, and image_jpeg_quality: 95 sends the same bytes.
+benchmark_args:
+  # Official decoding: temperature 0.0, max_tokens 2048, thinking off (gemini_faithfulness.py:257-276,
+  # score_benchmark.py:178).
+  temperature: 0.6
+  max_tokens: 32768  # allows reasoning while bounding runaway replies
+  # score_benchmark.py --question_types (:163-166): the Arena-T2I-Hard paper's metric scores the faithfulness
+  # questions only; or "aesthetics", both, or "all".
+  question_types:
+    - faithfulness

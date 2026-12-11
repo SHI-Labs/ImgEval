@@ -1,0 +1,3 @@
+{"instruction": "make the square blue", "image": "red_square.png", "category": "color"}
+{"instruction": "add a thin black border", "image": "blue_circle.png", "category": "add"}
+{"instruction": "turn the square upside down", "image": "red_square.png", "category": "geometry"}

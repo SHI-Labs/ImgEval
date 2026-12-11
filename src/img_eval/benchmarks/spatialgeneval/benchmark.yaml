@@ -1,0 +1,29 @@
+benchmark: spatialgeneval
+task_type: t2i
+reward_group_by:
+  - scene
+
+# Scores one image per prompt; use eval_random_sample: true when generating more.
+judge_images_per_prompt: 1
+# Stage 1 allows up to 25 attempts for five valid replies; retry only invalid replies while keeping valid ones.
+# Twenty more rounds allow the full budget even if just one reply fails in each round.
+judge_parse_retry_max_rounds: 20
+
+dataset:
+  path: shi-labs/SpatialGenEval
+  split: test
+  kwargs:
+    revision: cdae65302c97e5d90f9dbf14447df25e07941673
+
+doc_to_generation_plan: !function utils.doc_to_generation_plan
+process_request: !function utils.process_request
+process_results: !function utils.process_results
+aggregate_results: !function utils.aggregate_results
+
+# Stage 1 asks five times; stage 2 requires four correct votes. To match official decoding,
+# set temperature: 1.0 and use Qwen2.5-VL's generation_config.json instead of --generation-config vllm.
+benchmark_args:
+  temperature: 0.6
+  max_tokens: 32768  # allows reasoning while bounding runaway replies
+  num_rollouts: 5
+  min_votes: 4

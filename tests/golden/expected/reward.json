@@ -1,0 +1,407 @@
+{
+ "dummy/none/golden_edit/eval_dummy/results.jsonl": [
+  {
+   "category": "color",
+   "doc_id": 0,
+   "evaluation": [
+    0.690931,
+    0.690931
+   ],
+   "num_samples_scored": 2,
+   "overall_score": 0.690931
+  },
+  {
+   "category": "add",
+   "doc_id": 1,
+   "evaluation": [
+    0.651088,
+    0.651088
+   ],
+   "num_samples_scored": 2,
+   "overall_score": 0.651088
+  },
+  {
+   "category": "geometry",
+   "doc_id": 2,
+   "evaluation": [
+    0.581127,
+    0.581127
+   ],
+   "num_samples_scored": 2,
+   "overall_score": 0.581127
+  }
+ ],
+ "dummy/none/golden_edit/eval_dummy/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/golden_edit/eval_dummy/summary.json": {
+  "benchmark": "golden_edit",
+  "category_scores": {
+   "add": {
+    "num_evaluated": 1,
+    "overall_score": 0.651088
+   },
+   "color": {
+    "num_evaluated": 1,
+    "overall_score": 0.690931
+   },
+   "geometry": {
+    "num_evaluated": 1,
+    "overall_score": 0.581127
+   }
+  },
+  "coverage": 1.0,
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_missing_images": 0,
+  "overall_score": 0.641049
+ },
+ "dummy/none/golden_edit/gen/doc-000000-0.png": {
+  "pixels": "f2664d6b9a943cfb",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "dummy/none/golden_edit/gen/doc-000000-1.png": {
+  "pixels": "f2664d6b9a943cfb",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "dummy/none/golden_edit/gen/doc-000001-0.png": {
+  "pixels": "023714e4bba9b0d4",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "dummy/none/golden_edit/gen/doc-000001-1.png": {
+  "pixels": "023714e4bba9b0d4",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "dummy/none/golden_edit/gen/doc-000002-0.png": {
+  "pixels": "f743474cbc43caff",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "dummy/none/golden_edit/gen/doc-000002-1.png": {
+  "pixels": "f743474cbc43caff",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "dummy/none/golden_multiturn/eval_dummy/results.jsonl": [
+  {
+   "category": "two_turns",
+   "doc_id": 0,
+   "evaluation": [
+    0.725306,
+    0.643045,
+    0.725306,
+    0.643045
+   ],
+   "num_samples_scored": 4,
+   "overall_score": 0.684176
+  },
+  {
+   "category": "three_turns",
+   "doc_id": 1,
+   "evaluation": [
+    0.556679,
+    0.650888,
+    0.571048,
+    0.556679,
+    0.650888,
+    0.571048
+   ],
+   "num_samples_scored": 6,
+   "overall_score": 0.592872
+  }
+ ],
+ "dummy/none/golden_multiturn/eval_dummy/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/golden_multiturn/eval_dummy/summary.json": {
+  "benchmark": "golden_multiturn",
+  "category_scores": {
+   "three_turns": {
+    "num_evaluated": 1,
+    "overall_score": 0.592872
+   },
+   "two_turns": {
+    "num_evaluated": 1,
+    "overall_score": 0.684176
+   }
+  },
+  "coverage": 1.0,
+  "num_evaluated": 2,
+  "num_expected_samples": 2,
+  "num_missing_images": 0,
+  "overall_score": 0.638524
+ },
+ "dummy/none/golden_multiturn/gen/doc-000000_p00-0.png": {
+  "pixels": "9dd6af67c21ef738",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "dummy/none/golden_multiturn/gen/doc-000000_p00-1.png": {
+  "pixels": "9dd6af67c21ef738",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "dummy/none/golden_multiturn/gen/doc-000000_p01-0.png": {
+  "pixels": "7ae09a95c7c0f21d",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "dummy/none/golden_multiturn/gen/doc-000000_p01-1.png": {
+  "pixels": "7ae09a95c7c0f21d",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "dummy/none/golden_multiturn/gen/doc-000001_p00-0.png": {
+  "pixels": "9104ed3e10058627",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "dummy/none/golden_multiturn/gen/doc-000001_p00-1.png": {
+  "pixels": "9104ed3e10058627",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "dummy/none/golden_multiturn/gen/doc-000001_p01-0.png": {
+  "pixels": "2a4b2e259c37caec",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "dummy/none/golden_multiturn/gen/doc-000001_p01-1.png": {
+  "pixels": "2a4b2e259c37caec",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "dummy/none/golden_multiturn/gen/doc-000001_p02-0.png": {
+  "pixels": "b0c052b79a729b70",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "dummy/none/golden_multiturn/gen/doc-000001_p02-1.png": {
+  "pixels": "b0c052b79a729b70",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "dummy/none/golden_t2i/eval_dummy/results.jsonl": [
+  {
+   "category": "object",
+   "doc_id": 0,
+   "evaluation": [
+    0.513725,
+    0.513725
+   ],
+   "num_samples_scored": 2,
+   "overall_score": 0.513725
+  },
+  {
+   "category": "count",
+   "doc_id": 1,
+   "evaluation": [
+    0.65098,
+    0.65098
+   ],
+   "num_samples_scored": 2,
+   "overall_score": 0.65098
+  },
+  {
+   "category": "object",
+   "doc_id": 2,
+   "evaluation": [
+    0.619608,
+    0.619608
+   ],
+   "num_samples_scored": 2,
+   "overall_score": 0.619608
+  },
+  {
+   "category": "count",
+   "doc_id": 3,
+   "evaluation": [
+    0.768627,
+    0.768627
+   ],
+   "num_samples_scored": 2,
+   "overall_score": 0.768627
+  }
+ ],
+ "dummy/none/golden_t2i/eval_dummy/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/golden_t2i/eval_dummy/summary.json": {
+  "benchmark": "golden_t2i",
+  "category_scores": {
+   "count": {
+    "num_evaluated": 2,
+    "overall_score": 0.709804
+   },
+   "object": {
+    "num_evaluated": 2,
+    "overall_score": 0.566666
+   }
+  },
+  "coverage": 1.0,
+  "num_evaluated": 4,
+  "num_expected_samples": 4,
+  "num_missing_images": 0,
+  "overall_score": 0.638235
+ },
+ "dummy/none/golden_t2i/gen/doc-000000-0.png": {
+  "pixels": "9b40fa864185aeda",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/golden_t2i/gen/doc-000000-1.png": {
+  "pixels": "9b40fa864185aeda",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/golden_t2i/gen/doc-000001-0.png": {
+  "pixels": "9bed230147b84d39",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/golden_t2i/gen/doc-000001-1.png": {
+  "pixels": "9bed230147b84d39",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/golden_t2i/gen/doc-000002-0.png": {
+  "pixels": "4005c3561a9f595a",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/golden_t2i/gen/doc-000002-1.png": {
+  "pixels": "4005c3561a9f595a",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/golden_t2i/gen/doc-000003-0.png": {
+  "pixels": "87013216cdd1af10",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/golden_t2i/gen/doc-000003-1.png": {
+  "pixels": "87013216cdd1af10",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "files": [
+  "dummy/none/golden_edit/eval_dummy/results.jsonl",
+  "dummy/none/golden_edit/eval_dummy/run_manifest.json",
+  "dummy/none/golden_edit/eval_dummy/summary.json",
+  "dummy/none/golden_edit/gen/doc-000000-0.png",
+  "dummy/none/golden_edit/gen/doc-000000-1.png",
+  "dummy/none/golden_edit/gen/doc-000001-0.png",
+  "dummy/none/golden_edit/gen/doc-000001-1.png",
+  "dummy/none/golden_edit/gen/doc-000002-0.png",
+  "dummy/none/golden_edit/gen/doc-000002-1.png",
+  "dummy/none/golden_edit/gen/generation_manifest.json",
+  "dummy/none/golden_edit/model.json",
+  "dummy/none/golden_edit/run.log",
+  "dummy/none/golden_multiturn/eval_dummy/results.jsonl",
+  "dummy/none/golden_multiturn/eval_dummy/run_manifest.json",
+  "dummy/none/golden_multiturn/eval_dummy/summary.json",
+  "dummy/none/golden_multiturn/gen/doc-000000_p00-0.png",
+  "dummy/none/golden_multiturn/gen/doc-000000_p00-1.png",
+  "dummy/none/golden_multiturn/gen/doc-000000_p01-0.png",
+  "dummy/none/golden_multiturn/gen/doc-000000_p01-1.png",
+  "dummy/none/golden_multiturn/gen/doc-000001_p00-0.png",
+  "dummy/none/golden_multiturn/gen/doc-000001_p00-1.png",
+  "dummy/none/golden_multiturn/gen/doc-000001_p01-0.png",
+  "dummy/none/golden_multiturn/gen/doc-000001_p01-1.png",
+  "dummy/none/golden_multiturn/gen/doc-000001_p02-0.png",
+  "dummy/none/golden_multiturn/gen/doc-000001_p02-1.png",
+  "dummy/none/golden_multiturn/gen/generation_manifest.json",
+  "dummy/none/golden_multiturn/model.json",
+  "dummy/none/golden_multiturn/run.log",
+  "dummy/none/golden_t2i/eval_dummy/results.jsonl",
+  "dummy/none/golden_t2i/eval_dummy/run_manifest.json",
+  "dummy/none/golden_t2i/eval_dummy/summary.json",
+  "dummy/none/golden_t2i/gen/doc-000000-0.png",
+  "dummy/none/golden_t2i/gen/doc-000000-1.png",
+  "dummy/none/golden_t2i/gen/doc-000001-0.png",
+  "dummy/none/golden_t2i/gen/doc-000001-1.png",
+  "dummy/none/golden_t2i/gen/doc-000002-0.png",
+  "dummy/none/golden_t2i/gen/doc-000002-1.png",
+  "dummy/none/golden_t2i/gen/doc-000003-0.png",
+  "dummy/none/golden_t2i/gen/doc-000003-1.png",
+  "dummy/none/golden_t2i/gen/generation_manifest.json",
+  "dummy/none/golden_t2i/model.json",
+  "dummy/none/golden_t2i/run.log"
+ ]
+}

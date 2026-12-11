@@ -1,0 +1,29 @@
+# Stable Diffusion XL (Stability AI, CreativeML Open RAIL++-M) — 2.6B latent diffusion UNet, T2I.
+# Other Stable Diffusion checkpoints: see stable_diffusion.yaml.
+
+generation:
+  model_name: stable_diffusion
+  model_path: stabilityai/stable-diffusion-xl-base-1.0
+  width: 1024
+  height: 1024
+  dtype: float16
+  num_inference_steps: 30
+  guidance_scale: 5.0
+  batch_size: 8
+  images_per_prompt: 1
+  overwrite_existing: true
+
+general:
+  num_gpu: 1
+  output_dir: outputs
+  dataset_dir: ~/.cache/huggingface/datasets
+  skip_evaluation: false
+
+evaluation:
+  benchmark: drawbench
+  evaluator_config:
+    reward_model_config:
+      backend: pickscore
+      config_path: reward.yaml
+  dataset_limit: 8  # demo run; set to -1 for the full benchmark
+  eval_random_sample: true

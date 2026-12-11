@@ -1,0 +1,33 @@
+# FLUX.3-Image-Klein (Black Forest Labs, FLUX Kommunity License) — 6B step-distilled rectified flow, T2I.
+# Gated on HuggingFace: accept the license on the model card and run `hf auth login`.
+# Runs as a diffusers modular pipeline (adapter: modular_diffusers).
+# Steps and guidance are the checkpoint's own (16 steps, no CFG). remove_blocks drops FLUX.3's prompt upsampler, so
+# the prompt is encoded as written; delete the line to let the upsampler (a second language model) rewrite it first.
+
+generation:
+  model_name: flux_3_image_klein
+  model_path: black-forest-labs/flux-3-image-klein
+  adapter: modular_diffusers
+  dtype: bfloat16
+  component_dtypes: {vae: float32}
+  remove_blocks: [prompt_upsampler]
+  width: 1024
+  height: 1024
+  batch_size: 1  # modular pipelines take one prompt per call
+  images_per_prompt: 1
+  overwrite_existing: true
+
+general:
+  num_gpu: 1
+  output_dir: outputs
+  dataset_dir: ~/.cache/huggingface/datasets
+  skip_evaluation: false
+
+evaluation:
+  benchmark: drawbench
+  evaluator_config:
+    reward_model_config:
+      backend: pickscore
+      config_path: reward.yaml
+  dataset_limit: 8  # demo run; set to -1 for the full benchmark
+  eval_random_sample: true

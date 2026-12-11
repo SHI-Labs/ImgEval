@@ -1,0 +1,35 @@
+# Show-o2 (Show Lab, Apache-2.0) — unified MM T2I via transport sampler.
+# Variants: showlab/show-o2-7B (default, 432px, llm=Qwen2.5-7B-Instruct);
+#           showlab/show-o2-1.5B (432px, llm=Qwen2.5-1.5B-Instruct);
+#           showlab/show-o2-1.5B-HQ (1024px HQ — pass latent_height/width=64,
+#                                    max_seq_length=4352, num_t2i_image_tokens=4096).
+# Output size: latent_height x latent_width, 27 x 27 (432 px) by default; the adapter takes no width / height.
+# Setup: clone github.com/showlab/Show-o -> repo_path=<clone>/show-o2;
+#        download Wan-AI/Wan2.1-T2V-14B/Wan2.1_VAE.pth -> vae_path.
+
+generation:
+  model_name: show_o2
+  model_path: showlab/show-o2-7B
+  repo_path: ~/.cache/imgeval/repos/Show-o/show-o2
+  vae_path: ~/.cache/Wan2.1_VAE.pth
+  dtype: bfloat16
+  guidance_scale: 5.0
+  num_inference_steps: 50
+  batch_size: 1
+  images_per_prompt: 1
+  overwrite_existing: true
+
+general:
+  num_gpu: 1
+  output_dir: outputs
+  dataset_dir: ~/.cache/huggingface/datasets
+  skip_evaluation: false
+
+evaluation:
+  benchmark: drawbench
+  evaluator_config:
+    reward_model_config:
+      backend: pickscore
+      config_path: reward.yaml
+  dataset_limit: 8  # demo run; set to -1 for the full benchmark
+  eval_random_sample: true

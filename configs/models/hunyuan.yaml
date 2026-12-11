@@ -1,0 +1,31 @@
+# Tencent Hunyuan — HunyuanDiT (1.5B, Tencent Hunyuan Community License).
+# Variants: Tencent-Hunyuan/HunyuanDiT-Diffusers (default);
+#           Tencent-Hunyuan/HunyuanDiT-v1.1-Diffusers-Distilled (steps=25).
+# HunyuanImage-2.1 uses the same adapter with its own settings: see hunyuan_image_2_1.yaml.
+
+generation:
+  model_name: hunyuan
+  model_path: Tencent-Hunyuan/HunyuanDiT-Diffusers
+  dtype: float16
+  width: 1024
+  height: 1024
+  num_inference_steps: 50
+  guidance_scale: 5.0
+  batch_size: 4
+  images_per_prompt: 1
+  overwrite_existing: true
+
+general:
+  num_gpu: 1
+  output_dir: outputs
+  dataset_dir: ~/.cache/huggingface/datasets
+  skip_evaluation: false
+
+evaluation:
+  benchmark: drawbench
+  evaluator_config:
+    reward_model_config:
+      backend: pickscore
+      config_path: reward.yaml
+  dataset_limit: 8  # demo run; set to -1 for the full benchmark
+  eval_random_sample: true

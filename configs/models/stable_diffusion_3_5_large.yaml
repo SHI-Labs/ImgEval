@@ -1,0 +1,30 @@
+# Stable Diffusion 3.5 Large (Stability AI, Stability AI Community License) — 8B MMDiT, T2I.
+# Gated on HuggingFace: accept the license on the model card and run `hf auth login`.
+# Other Stable Diffusion checkpoints: see stable_diffusion.yaml.
+
+generation:
+  model_name: stable_diffusion
+  model_path: stabilityai/stable-diffusion-3.5-large
+  width: 1024
+  height: 1024
+  dtype: bfloat16
+  num_inference_steps: 28
+  guidance_scale: 3.5
+  batch_size: 8
+  images_per_prompt: 1
+  overwrite_existing: true
+
+general:
+  num_gpu: 1
+  output_dir: outputs
+  dataset_dir: ~/.cache/huggingface/datasets
+  skip_evaluation: false
+
+evaluation:
+  benchmark: drawbench
+  evaluator_config:
+    reward_model_config:
+      backend: pickscore
+      config_path: reward.yaml
+  dataset_limit: 8  # demo run; set to -1 for the full benchmark
+  eval_random_sample: true

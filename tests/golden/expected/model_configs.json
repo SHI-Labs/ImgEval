@@ -1,0 +1,2747 @@
+{
+ "auraflow.yaml": {
+  "adapter": "auraflow",
+  "adapter_kwargs": {
+   "dtype": "float16",
+   "guidance_scale": 3.5,
+   "height": 1024,
+   "model_name": "auraflow",
+   "model_path": "fal/AuraFlow-v0.3",
+   "num_inference_steps": 50,
+   "width": 1024
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "auraflow",
+   "model_path": "fal/AuraFlow-v0.3",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 4,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "bagel.yaml": {
+  "adapter": "bagel",
+  "adapter_kwargs": {
+   "cfg_img_scale": 1.0,
+   "cfg_interval": [
+    0.4,
+    1.0
+   ],
+   "cfg_renorm_min": 0.0,
+   "cfg_renorm_type": "global",
+   "cfg_text_scale": 4.0,
+   "device_map": "single",
+   "do_sample": false,
+   "dtype": "bfloat16",
+   "height": 1024,
+   "max_think_token_n": 1024,
+   "model_name": "bagel",
+   "model_path": "<home>/.cache/imgeval/repos/BAGEL-7B-MoT",
+   "num_timesteps": 50,
+   "repo_path": "~/.cache/imgeval/repos/Bagel",
+   "text_temperature": 0.3,
+   "think": false,
+   "timestep_shift": 3.0,
+   "width": 1024
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "bagel",
+   "model_path": "<home>/.cache/imgeval/repos/BAGEL-7B-MoT",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 1,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "blip3o.yaml": {
+  "adapter": "blip3o",
+  "adapter_kwargs": {
+   "dtype": "bfloat16",
+   "guidance_scale": 3.0,
+   "model_name": "blip3o",
+   "model_path": "BLIP3o/BLIP3o-Model-4B",
+   "repo_path": "~/.cache/imgeval/repos/BLIP3o",
+   "trust_remote_code": true
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "blip3o",
+   "model_path": "BLIP3o/BLIP3o-Model-4B",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 1,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "blip3o_next.yaml": {
+  "adapter": "blip3o_next",
+  "adapter_kwargs": {
+   "dtype": "bfloat16",
+   "guidance_scale": 2.0,
+   "model_name": "blip3o_next",
+   "model_path": "BLIP3o/BLIP3o-NEXT-SFT-3B",
+   "num_inference_steps": 30,
+   "repo_path": "~/.cache/imgeval/repos/BLIP3o-NEXT",
+   "scale": 0,
+   "seq_len": 729,
+   "temperature": 1.0,
+   "top_k": 1200,
+   "top_p": 0.95
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "blip3o_next",
+   "model_path": "BLIP3o/BLIP3o-NEXT-SFT-3B",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 1,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "cogview.yaml": {
+  "adapter": "cogview",
+  "adapter_kwargs": {
+   "dtype": "bfloat16",
+   "guidance_scale": 3.5,
+   "height": 1024,
+   "model_name": "cogview",
+   "model_path": "zai-org/CogView4-6B",
+   "num_inference_steps": 50,
+   "width": 1024
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "cogview",
+   "model_path": "zai-org/CogView4-6B",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 4,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "deepgen.yaml": {
+  "adapter": "deepgen",
+  "adapter_kwargs": {
+   "dtype": "bfloat16",
+   "guidance_scale": 4.0,
+   "height": 512,
+   "model_name": "deepgen",
+   "model_path": "deepgenteam/DeepGen-1.0-diffusers",
+   "num_inference_steps": 50,
+   "trust_remote_code": true,
+   "width": 512
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "deepgen",
+   "model_path": "deepgenteam/DeepGen-1.0-diffusers",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 1,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "emu3.yaml": {
+  "adapter": "emu3",
+  "adapter_kwargs": {
+   "do_sample": true,
+   "dtype": "float16",
+   "guidance_scale": 3.0,
+   "max_new_tokens": 9000,
+   "model_name": "emu3",
+   "model_path": "BAAI/Emu3-Gen-hf",
+   "negative_prompt": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry.",
+   "positive_suffix": " masterpiece, film grained, best quality.",
+   "top_k": 2048
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "emu3",
+   "model_path": "BAAI/Emu3-Gen-hf",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 1,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 4,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": false,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "emu35.yaml": {
+  "adapter": "emu35",
+  "adapter_kwargs": {
+   "aspect_ratio": "default",
+   "attn_implementation": "sdpa",
+   "dtype": "bfloat16",
+   "guidance_scale": 5.0,
+   "image_temperature": 1.0,
+   "image_top_k": 5120,
+   "image_top_p": 1.0,
+   "max_new_tokens": 5120,
+   "model_name": "emu35",
+   "model_path": "BAAI/Emu3.5-Image",
+   "repo_path": "~/.cache/imgeval/repos/Emu3.5",
+   "vq_path": "BAAI/Emu3.5-VisionTokenizer"
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "emu35",
+   "model_path": "BAAI/Emu3.5-Image",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 1,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 4,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": false,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "ernie_image.yaml": {
+  "adapter": "ernie_image",
+  "adapter_kwargs": {
+   "dtype": "bfloat16",
+   "guidance_scale": 4.0,
+   "height": 1264,
+   "model_name": "ernie_image",
+   "model_path": "Baidu/ERNIE-Image",
+   "num_inference_steps": 50,
+   "use_pe": true,
+   "width": 848
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "ernie_image",
+   "model_path": "Baidu/ERNIE-Image",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 1,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "firered_image_edit.yaml": {
+  "adapter": "firered_image_edit",
+  "adapter_kwargs": {
+   "dtype": "bfloat16",
+   "model_name": "firered_image_edit",
+   "model_path": "FireRedTeam/FireRed-Image-Edit-1.1",
+   "negative_prompt": " ",
+   "num_inference_steps": 40,
+   "true_cfg_scale": 4.0
+  },
+  "evaluation": {
+   "benchmark": "imgedit",
+   "benchmark_args": {
+    "max_tokens": 32768,
+    "suites": [
+     "basic",
+     "uge",
+     "multiturn"
+    ],
+    "temperature": 0.6
+   },
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "firered_image_edit",
+   "model_path": "FireRedTeam/FireRed-Image-Edit-1.1",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 1,
+   "benchmark": "imgedit",
+   "benchmark_args": {
+    "max_tokens": 32768,
+    "suites": [
+     "basic",
+     "uge",
+     "multiturn"
+    ],
+    "temperature": 0.6
+   },
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "flux.yaml": {
+  "adapter": "flux",
+  "adapter_kwargs": {
+   "guidance_scale": 1.0,
+   "height": 1024,
+   "model_name": "flux",
+   "model_path": "black-forest-labs/FLUX.2-klein-4B",
+   "num_inference_steps": 4,
+   "width": 1024
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "flux",
+   "model_path": "black-forest-labs/FLUX.2-klein-4B",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 8,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "flux_1_dev.yaml": {
+  "adapter": "flux",
+  "adapter_kwargs": {
+   "guidance_scale": 3.5,
+   "height": 1024,
+   "model_name": "flux",
+   "model_path": "black-forest-labs/FLUX.1-dev",
+   "num_inference_steps": 50,
+   "width": 1024
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "flux",
+   "model_path": "black-forest-labs/FLUX.1-dev",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 8,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "flux_1_schnell.yaml": {
+  "adapter": "flux",
+  "adapter_kwargs": {
+   "guidance_scale": 0.0,
+   "height": 1024,
+   "model_name": "flux",
+   "model_path": "black-forest-labs/FLUX.1-schnell",
+   "num_inference_steps": 4,
+   "width": 1024
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "flux",
+   "model_path": "black-forest-labs/FLUX.1-schnell",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 8,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "flux_2_dev.yaml": {
+  "adapter": "flux",
+  "adapter_kwargs": {
+   "guidance_scale": 4.0,
+   "height": 1024,
+   "model_cpu_offload": true,
+   "model_name": "flux",
+   "model_path": "black-forest-labs/FLUX.2-dev",
+   "num_inference_steps": 50,
+   "width": 1024
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "flux",
+   "model_path": "black-forest-labs/FLUX.2-dev",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 1,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": false,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "flux_2_klein_9b.yaml": {
+  "adapter": "flux",
+  "adapter_kwargs": {
+   "guidance_scale": 1.0,
+   "height": 1024,
+   "model_name": "flux",
+   "model_path": "black-forest-labs/FLUX.2-klein-9B",
+   "num_inference_steps": 4,
+   "width": 1024
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "flux",
+   "model_path": "black-forest-labs/FLUX.2-klein-9B",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 8,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "flux_2_klein_base_4b.yaml": {
+  "adapter": "flux",
+  "adapter_kwargs": {
+   "guidance_scale": 4.0,
+   "height": 1024,
+   "model_name": "flux",
+   "model_path": "black-forest-labs/FLUX.2-klein-base-4B",
+   "num_inference_steps": 50,
+   "width": 1024
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "flux",
+   "model_path": "black-forest-labs/FLUX.2-klein-base-4B",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 8,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "flux_2_klein_base_9b.yaml": {
+  "adapter": "flux",
+  "adapter_kwargs": {
+   "guidance_scale": 4.0,
+   "height": 1024,
+   "model_name": "flux",
+   "model_path": "black-forest-labs/FLUX.2-klein-base-9B",
+   "num_inference_steps": 50,
+   "width": 1024
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "flux",
+   "model_path": "black-forest-labs/FLUX.2-klein-base-9B",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 8,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "flux_3_image_klein.yaml": {
+  "adapter": "modular_diffusers",
+  "adapter_kwargs": {
+   "component_dtypes": {
+    "vae": "float32"
+   },
+   "dtype": "bfloat16",
+   "height": 1024,
+   "model_name": "flux_3_image_klein",
+   "model_path": "black-forest-labs/flux-3-image-klein",
+   "remove_blocks": [
+    "prompt_upsampler"
+   ],
+   "width": 1024
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "flux_3_image_klein",
+   "model_path": "black-forest-labs/flux-3-image-klein",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 1,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "glm_image.yaml": {
+  "adapter": "glm_image",
+  "adapter_kwargs": {
+   "dtype": "bfloat16",
+   "guidance_scale": 1.5,
+   "height": 1024,
+   "model_name": "glm_image",
+   "model_path": "zai-org/GLM-Image",
+   "num_inference_steps": 50,
+   "width": 1024
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "glm_image",
+   "model_path": "zai-org/GLM-Image",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 8,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "hidream.yaml": {
+  "adapter": "hidream",
+  "adapter_kwargs": {
+   "dtype": "bfloat16",
+   "guidance_scale": 5.0,
+   "height": 1024,
+   "model_name": "hidream",
+   "model_path": "HiDream-ai/HiDream-I1-Full",
+   "num_inference_steps": 50,
+   "width": 1024
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "hidream",
+   "model_path": "HiDream-ai/HiDream-I1-Full",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 1,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "hunyuan.yaml": {
+  "adapter": "hunyuan",
+  "adapter_kwargs": {
+   "dtype": "float16",
+   "guidance_scale": 5.0,
+   "height": 1024,
+   "model_name": "hunyuan",
+   "model_path": "Tencent-Hunyuan/HunyuanDiT-Diffusers",
+   "num_inference_steps": 50,
+   "width": 1024
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "hunyuan",
+   "model_path": "Tencent-Hunyuan/HunyuanDiT-Diffusers",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 4,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "hunyuan_image_2_1.yaml": {
+  "adapter": "hunyuan",
+  "adapter_kwargs": {
+   "dtype": "bfloat16",
+   "guidance_scale": 3.5,
+   "height": 2048,
+   "model_name": "hunyuan",
+   "model_path": "hunyuanvideo-community/HunyuanImage-2.1-Diffusers",
+   "num_inference_steps": 50,
+   "width": 2048
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "hunyuan",
+   "model_path": "hunyuanvideo-community/HunyuanImage-2.1-Diffusers",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 1,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "infinity.yaml": {
+  "adapter": "infinity",
+  "adapter_kwargs": {
+   "cfg_default": 4.0,
+   "cfg_insertion_layer": 0,
+   "cfg_sc": 3.0,
+   "h_div_w_template": "1.000",
+   "model_name": "infinity",
+   "model_path": "<home>/.cache/imgeval/repos/Infinity/weights/infinity_2b_reg.pth",
+   "model_type": "infinity_2b",
+   "pn": "1M",
+   "repo_path": "~/.cache/imgeval/repos/Infinity",
+   "sampling_per_bits": 1,
+   "tau_default": 1.0,
+   "text_encoder_path": "google/flan-t5-xl",
+   "top_k": 900,
+   "top_p": 0.97,
+   "vae_path": "~/.cache/imgeval/repos/Infinity/weights/infinity_vae_d32reg.pth",
+   "vae_type": 32
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "infinity",
+   "model_path": "<home>/.cache/imgeval/repos/Infinity/weights/infinity_2b_reg.pth",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 1,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "instruct_pix2pix.yaml": {
+  "adapter": "instruct_pix2pix",
+  "adapter_kwargs": {
+   "dtype": "float16",
+   "guidance_scale": 7.5,
+   "image_guidance_scale": 1.0,
+   "model_name": "instruct_pix2pix",
+   "model_path": "timbrooks/instruct-pix2pix",
+   "num_inference_steps": 10
+  },
+  "evaluation": {
+   "benchmark": "imgedit",
+   "benchmark_args": {
+    "max_tokens": 32768,
+    "suites": [
+     "basic",
+     "uge",
+     "multiturn"
+    ],
+    "temperature": 0.6
+   },
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "instruct_pix2pix",
+   "model_path": "timbrooks/instruct-pix2pix",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 4,
+   "benchmark": "imgedit",
+   "benchmark_args": {
+    "max_tokens": 32768,
+    "suites": [
+     "basic",
+     "uge",
+     "multiturn"
+    ],
+    "temperature": 0.6
+   },
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "janus_pro.yaml": {
+  "adapter": "janus_pro",
+  "adapter_kwargs": {
+   "cfg_weight": 5.0,
+   "dtype": "bfloat16",
+   "image_token_num_per_image": 576,
+   "img_size": 384,
+   "model_name": "janus_pro",
+   "model_path": "deepseek-ai/Janus-Pro-7B",
+   "patch_size": 16,
+   "repo_path": "~/.cache/imgeval/repos/Janus",
+   "temperature": 1.0,
+   "trust_remote_code": true
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "janus_pro",
+   "model_path": "deepseek-ai/Janus-Pro-7B",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 1,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "joyai_image.yaml": {
+  "adapter": "joyai_image",
+  "adapter_kwargs": {
+   "dtype": "bfloat16",
+   "guidance_scale": 4.0,
+   "height": 1024,
+   "model_name": "joyai_image",
+   "model_path": "jdopensource/JoyAI-Image-Edit-Diffusers",
+   "num_inference_steps": 40,
+   "width": 1024
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "joyai_image",
+   "model_path": "jdopensource/JoyAI-Image-Edit-Diffusers",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 1,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "kolors.yaml": {
+  "adapter": "kolors",
+  "adapter_kwargs": {
+   "dtype": "float16",
+   "guidance_scale": 5.0,
+   "height": 1024,
+   "model_name": "kolors",
+   "model_path": "Kwai-Kolors/Kolors-diffusers",
+   "num_inference_steps": 50,
+   "pipeline_load_kwargs": {
+    "variant": "fp16"
+   },
+   "width": 1024
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "kolors",
+   "model_path": "Kwai-Kolors/Kolors-diffusers",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 4,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "krea.yaml": {
+  "adapter": "krea",
+  "adapter_kwargs": {
+   "dtype": "bfloat16",
+   "guidance_scale": 0.0,
+   "height": 1024,
+   "model_name": "krea",
+   "model_path": "krea/Krea-2-Turbo",
+   "num_inference_steps": 8,
+   "width": 1024
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "krea",
+   "model_path": "krea/Krea-2-Turbo",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 4,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "llada.yaml": {
+  "adapter": "llada",
+  "adapter_kwargs": {
+   "cfg_scale": 2.0,
+   "decode_mode": "decoder-turbo",
+   "decode_steps": 8,
+   "dtype": "bfloat16",
+   "mode": "thinking",
+   "model_name": "llada",
+   "model_path": "<home>/.cache/imgeval/repos/LLaDA2.0-Uni-weights",
+   "repo_path": "~/.cache/imgeval/repos/LLaDA2.0-Uni-code",
+   "steps": 8,
+   "thinking_gen_length": 4096,
+   "thinking_steps": 32,
+   "trust_remote_code": true
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "llada",
+   "model_path": "<home>/.cache/imgeval/repos/LLaDA2.0-Uni-weights",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 1,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 4,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": false,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "longcat_image.yaml": {
+  "adapter": "longcat_image",
+  "adapter_kwargs": {
+   "diffusers_kwargs": {
+    "enable_cfg_renorm": true,
+    "enable_prompt_rewrite": true
+   },
+   "dtype": "bfloat16",
+   "guidance_scale": 4.0,
+   "height": 1024,
+   "model_name": "longcat_image",
+   "model_path": "meituan-longcat/LongCat-Image",
+   "num_inference_steps": 50,
+   "width": 1024
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "longcat_image",
+   "model_path": "meituan-longcat/LongCat-Image",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 1,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "lumina_2.yaml": {
+  "adapter": "lumina_2",
+  "adapter_kwargs": {
+   "cfg_normalization": true,
+   "cfg_trunc_ratio": 0.25,
+   "dtype": "bfloat16",
+   "guidance_scale": 4.0,
+   "height": 1024,
+   "model_name": "lumina_2",
+   "model_path": "Alpha-VLLM/Lumina-Image-2.0",
+   "num_inference_steps": 50,
+   "width": 1024
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "lumina_2",
+   "model_path": "Alpha-VLLM/Lumina-Image-2.0",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 8,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "ming_lite.yaml": {
+  "adapter": "ming_lite",
+  "adapter_kwargs": {
+   "cfg": 5.0,
+   "dtype": "bfloat16",
+   "height": 512,
+   "model_name": "ming_lite",
+   "model_path": "inclusionAI/Ming-Lite-Uni",
+   "repo_path": "~/.cache/imgeval/repos/Ming-Lite-Uni",
+   "steps": 30,
+   "width": 512
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "ming_lite",
+   "model_path": "inclusionAI/Ming-Lite-Uni",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 1,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "minimax_h3_image.yaml": {
+  "adapter": "modular_diffusers",
+  "adapter_kwargs": {
+   "dtype": "bfloat16",
+   "generator_device": "cpu",
+   "height": 1024,
+   "model_cpu_offload": true,
+   "model_name": "minimax_h3_image",
+   "model_path": "MiniMaxAI/MiniMax-H3-Image",
+   "width": 1024
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "minimax_h3_image",
+   "model_path": "MiniMaxAI/MiniMax-H3-Image",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 1,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": false,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "nano_banana.yaml": {
+  "adapter": "gemini",
+  "adapter_kwargs": {
+   "aspect_ratio": "1:1",
+   "max_concurrent_requests": 8,
+   "model_name": "gemini",
+   "model_path": "gemini-2.5-flash-image"
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "gemini",
+   "model_path": "gemini-2.5-flash-image",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 8,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": false,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "nano_banana_2.yaml": {
+  "adapter": "gemini",
+  "adapter_kwargs": {
+   "aspect_ratio": "1:1",
+   "max_concurrent_requests": 8,
+   "model_name": "gemini",
+   "model_path": "gemini-3.1-flash-image"
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "gemini",
+   "model_path": "gemini-3.1-flash-image",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 8,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": false,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "omnigen.yaml": {
+  "adapter": "omnigen",
+  "adapter_kwargs": {
+   "dtype": "bfloat16",
+   "guidance_scale": 2.5,
+   "height": 1024,
+   "img_guidance_scale": 1.6,
+   "max_input_image_size": 1024,
+   "model_name": "omnigen",
+   "model_path": "Shitao/OmniGen-v1-diffusers",
+   "num_inference_steps": 50,
+   "repo_path": "~/.cache/imgeval/repos/OmniGen2",
+   "trust_remote_code": true,
+   "width": 1024
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "omnigen",
+   "model_path": "Shitao/OmniGen-v1-diffusers",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 1,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "pixart.yaml": {
+  "adapter": "pixart",
+  "adapter_kwargs": {
+   "dtype": "float16",
+   "guidance_scale": 4.5,
+   "height": 1024,
+   "model_name": "pixart",
+   "model_path": "PixArt-alpha/PixArt-Sigma-XL-2-1024-MS",
+   "num_inference_steps": 20,
+   "width": 1024
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "pixart",
+   "model_path": "PixArt-alpha/PixArt-Sigma-XL-2-1024-MS",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 4,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "qwen_image.yaml": {
+  "adapter": "qwen_image",
+  "adapter_kwargs": {
+   "dtype": "bfloat16",
+   "height": 1024,
+   "model_name": "qwen_image",
+   "model_path": "Qwen/Qwen-Image-2512",
+   "negative_prompt": "\u4f4e\u5206\u8fa8\u7387\uff0c\u4f4e\u753b\u8d28\uff0c\u80a2\u4f53\u7578\u5f62\uff0c\u624b\u6307\u7578\u5f62\uff0c\u753b\u9762\u8fc7\u9971\u548c\uff0c\u8721\u50cf\u611f\uff0c\u4eba\u8138\u65e0\u7ec6\u8282\uff0c\u8fc7\u5ea6\u5149\u6ed1\uff0c\u753b\u9762\u5177\u6709AI\u611f\u3002\u6784\u56fe\u6df7\u4e71\u3002\u6587\u5b57\u6a21\u7cca\uff0c\u626d\u66f2\u3002",
+   "num_inference_steps": 50,
+   "true_cfg_scale": 4.0,
+   "width": 1024
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "qwen_image",
+   "model_path": "Qwen/Qwen-Image-2512",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 2,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "qwen_image_2_1.yaml": {
+  "adapter": "qwen_image",
+  "adapter_kwargs": {
+   "dtype": "bfloat16",
+   "height": 1024,
+   "model_name": "qwen_image",
+   "model_path": "Qwen/Qwen-Image-2.1",
+   "num_inference_steps": 40,
+   "width": 1024
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "qwen_image",
+   "model_path": "Qwen/Qwen-Image-2.1",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 4,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "qwen_image_v1.yaml": {
+  "adapter": "qwen_image",
+  "adapter_kwargs": {
+   "dtype": "bfloat16",
+   "height": 1024,
+   "model_name": "qwen_image",
+   "model_path": "Qwen/Qwen-Image",
+   "negative_prompt": " ",
+   "num_inference_steps": 50,
+   "true_cfg_scale": 4.0,
+   "width": 1024
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "qwen_image",
+   "model_path": "Qwen/Qwen-Image",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 2,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "sana.yaml": {
+  "adapter": "sana",
+  "adapter_kwargs": {
+   "dtype": "bfloat16",
+   "guidance_scale": 4.5,
+   "height": 1024,
+   "model_name": "sana",
+   "model_path": "Efficient-Large-Model/SANA1.5_1.6B_1024px_diffusers",
+   "num_inference_steps": 20,
+   "width": 1024
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "sana",
+   "model_path": "Efficient-Large-Model/SANA1.5_1.6B_1024px_diffusers",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 8,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "sana_sprint.yaml": {
+  "adapter": "sana",
+  "adapter_kwargs": {
+   "dtype": "bfloat16",
+   "height": 1024,
+   "model_name": "sana",
+   "model_path": "Efficient-Large-Model/Sana_Sprint_1.6B_1024px_diffusers",
+   "num_inference_steps": 2,
+   "width": 1024
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "sana",
+   "model_path": "Efficient-Large-Model/Sana_Sprint_1.6B_1024px_diffusers",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 8,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "sdxl.yaml": {
+  "adapter": "stable_diffusion",
+  "adapter_kwargs": {
+   "dtype": "float16",
+   "guidance_scale": 5.0,
+   "height": 1024,
+   "model_name": "stable_diffusion",
+   "model_path": "stabilityai/stable-diffusion-xl-base-1.0",
+   "num_inference_steps": 30,
+   "width": 1024
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "stable_diffusion",
+   "model_path": "stabilityai/stable-diffusion-xl-base-1.0",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 8,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "show_o2.yaml": {
+  "adapter": "show_o2",
+  "adapter_kwargs": {
+   "dtype": "bfloat16",
+   "guidance_scale": 5.0,
+   "model_name": "show_o2",
+   "model_path": "showlab/show-o2-7B",
+   "num_inference_steps": 50,
+   "repo_path": "~/.cache/imgeval/repos/Show-o/show-o2",
+   "vae_path": "~/.cache/Wan2.1_VAE.pth"
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "show_o2",
+   "model_path": "showlab/show-o2-7B",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 1,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "stable_diffusion.yaml": {
+  "adapter": "stable_diffusion",
+  "adapter_kwargs": {
+   "dtype": "bfloat16",
+   "guidance_scale": 4.5,
+   "height": 1024,
+   "model_name": "stable_diffusion",
+   "model_path": "stabilityai/stable-diffusion-3.5-medium",
+   "num_inference_steps": 40,
+   "width": 1024
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "stable_diffusion",
+   "model_path": "stabilityai/stable-diffusion-3.5-medium",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 8,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "stable_diffusion_3_5_large.yaml": {
+  "adapter": "stable_diffusion",
+  "adapter_kwargs": {
+   "dtype": "bfloat16",
+   "guidance_scale": 3.5,
+   "height": 1024,
+   "model_name": "stable_diffusion",
+   "model_path": "stabilityai/stable-diffusion-3.5-large",
+   "num_inference_steps": 28,
+   "width": 1024
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "stable_diffusion",
+   "model_path": "stabilityai/stable-diffusion-3.5-large",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 8,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "step1x_edit.yaml": {
+  "adapter": "step1x_edit",
+  "adapter_kwargs": {
+   "cfg_guidance": 6.0,
+   "dtype": "bfloat16",
+   "model_name": "step1x_edit",
+   "model_path": "<home>/.cache/imgeval/repos/Step1X-Edit-weights",
+   "num_inference_steps": 28,
+   "offload": false,
+   "quantized": false,
+   "repo_path": "~/.cache/imgeval/repos/Step1X-Edit",
+   "size_level": 1024
+  },
+  "evaluation": {
+   "benchmark": "imgedit",
+   "benchmark_args": {
+    "max_tokens": 32768,
+    "suites": [
+     "basic",
+     "uge",
+     "multiturn"
+    ],
+    "temperature": 0.6
+   },
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "step1x_edit",
+   "model_path": "<home>/.cache/imgeval/repos/Step1X-Edit-weights",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 1,
+   "benchmark": "imgedit",
+   "benchmark_args": {
+    "max_tokens": 32768,
+    "suites": [
+     "basic",
+     "uge",
+     "multiturn"
+    ],
+    "temperature": 0.6
+   },
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "z_image.yaml": {
+  "adapter": "z_image",
+  "adapter_kwargs": {
+   "cfg_normalization": false,
+   "dtype": "bfloat16",
+   "guidance_scale": 4,
+   "height": 1024,
+   "model_name": "z_image",
+   "model_path": "Tongyi-MAI/Z-Image",
+   "negative_prompt": "",
+   "num_inference_steps": 50,
+   "width": 1024
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "z_image",
+   "model_path": "Tongyi-MAI/Z-Image",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 8,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ },
+ "z_image_turbo.yaml": {
+  "adapter": "z_image",
+  "adapter_kwargs": {
+   "dtype": "bfloat16",
+   "guidance_scale": 0.0,
+   "height": 1024,
+   "model_name": "z_image",
+   "model_path": "Tongyi-MAI/Z-Image-Turbo",
+   "num_inference_steps": 9,
+   "width": 1024
+  },
+  "evaluation": {
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "eval_random_sample": true,
+   "evaluator": "reward_model",
+   "log_judge_responses": false,
+   "mllm_as_judge": null,
+   "model_name": "z_image",
+   "model_path": "Tongyi-MAI/Z-Image-Turbo",
+   "overwrite_responses": true,
+   "reward_model": {
+    "accelerate_mixed_precision": "no",
+    "backend": "pickscore",
+    "backend_kwargs": {
+     "batch_size": 2,
+     "device": "auto",
+     "dtype": "float32"
+    },
+    "batch_size": 8,
+    "device": "auto",
+    "download_root": null,
+    "dtype": "float32",
+    "inference_backend": "accelerate",
+    "openai": null,
+    "parse_retry_max_rounds": 0
+   }
+  },
+  "generation": {
+   "batch_size": 8,
+   "benchmark": "drawbench",
+   "benchmark_args": {},
+   "dataset_dir": "<home>/.cache/huggingface/datasets",
+   "dataset_limit": 8,
+   "images_per_prompt": 1,
+   "output_format": "png",
+   "overwrite_existing": true,
+   "seed": 0
+  },
+  "num_gpu": 1,
+  "output_dir": "<repo>/outputs",
+  "skip_evaluation": false
+ }
+}

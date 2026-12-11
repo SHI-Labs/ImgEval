@@ -1,0 +1,39 @@
+# LLaDA (inclusionAI, Apache-2.0) — diffusion LM emitting VQ tokens decoded via repo's decoder.
+# Variants: inclusionAI/LLaDA2.0-Uni (T2I, MoE); inclusionAI/LLaDA2.0-Uni-FP8 (FP8 quantized).
+# Setup: clone github.com/inclusionAI/LLaDA2.0-Uni -> repo_path (has the decoder/ package);
+#        clone huggingface.co/inclusionAI/LLaDA2.0-Uni -> model_path (weights, must be local dir).
+# mode=thinking adds a CoT pass before image generation; required for good prompt-following.
+# Demo: an image takes about fifteen minutes on an H100, so the demo draws four prompts (dataset_limit: 4; the
+# other demos draw eight) and a rerun keeps the images it has (overwrite_existing: false).
+
+generation:
+  model_name: llada
+  model_path: ~/.cache/imgeval/repos/LLaDA2.0-Uni-weights
+  repo_path: ~/.cache/imgeval/repos/LLaDA2.0-Uni-code
+  trust_remote_code: true  # required: LLaDA weights repo ships modeling code
+  dtype: bfloat16
+  steps: 8
+  cfg_scale: 2.0
+  decode_steps: 8
+  decode_mode: decoder-turbo
+  mode: thinking
+  thinking_steps: 32
+  thinking_gen_length: 4096
+  batch_size: 1
+  images_per_prompt: 1
+  overwrite_existing: false
+
+general:
+  num_gpu: 1
+  output_dir: outputs
+  dataset_dir: ~/.cache/huggingface/datasets
+  skip_evaluation: false
+
+evaluation:
+  benchmark: drawbench
+  evaluator_config:
+    reward_model_config:
+      backend: pickscore
+      config_path: reward.yaml
+  dataset_limit: 4  # demo run (see the header); set to -1 for the full benchmark
+  eval_random_sample: true

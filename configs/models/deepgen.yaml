@@ -1,0 +1,33 @@
+# DeepGen (DeepGen Team) — 5B unified VLM + DiT (T2I + edit + reasoning).
+# Variant: deepgenteam/DeepGen-1.0-diffusers.
+# Without flash-attn (its wheel is for Python 3.12 on Linux) the pipeline loads its language model with sdpa attention
+# in place of flash_attention_2: the run logs a WARNING that names it, and the images differ from those drawn with
+# flash-attn.
+
+generation:
+  model_name: deepgen
+  model_path: deepgenteam/DeepGen-1.0-diffusers
+  trust_remote_code: true
+  dtype: bfloat16
+  width: 512
+  height: 512
+  num_inference_steps: 50
+  guidance_scale: 4.0
+  batch_size: 1
+  images_per_prompt: 1
+  overwrite_existing: true
+
+general:
+  num_gpu: 1
+  output_dir: outputs
+  dataset_dir: ~/.cache/huggingface/datasets
+  skip_evaluation: false
+
+evaluation:
+  benchmark: drawbench
+  evaluator_config:
+    reward_model_config:
+      backend: pickscore
+      config_path: reward.yaml
+  dataset_limit: 8  # demo run; set to -1 for the full benchmark
+  eval_random_sample: true

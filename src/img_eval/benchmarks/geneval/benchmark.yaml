@@ -1,0 +1,14 @@
+benchmark: geneval
+task_type: t2i
+reward_group_by:
+  - tag
+# The official overall score is the mean of the six task accuracies (evaluation/summary_scores.py), not of all prompts.
+reward_overall_by: tag
+
+dataset:
+  path: shi-labs/GenEval
+  split: test
+  kwargs:
+    revision: 3f4bac213fe8c9a4f2077b7cc28fd53c5d734441
+
+doc_to_generation_plan: !function utils.doc_to_generation_plan

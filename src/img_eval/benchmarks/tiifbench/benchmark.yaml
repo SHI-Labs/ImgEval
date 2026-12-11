@@ -1,0 +1,30 @@
+benchmark: tiifbench
+task_type: t2i
+reward_group_by:
+  - dimension
+  - level
+  - category
+
+dataset:
+  path: shi-labs/TIIF-Bench
+  split: test
+  kwargs:
+    revision: 7307133e43a47d64091fdb1ec43de4d75696b87e  # testmini column
+
+doc_to_generation_plan: !function utils.doc_to_generation_plan
+process_request: !function utils.process_request
+process_results: !function utils.process_results
+aggregate_results: !function utils.aggregate_results
+
+# eval_with_vlm.py:186-219 retries only unparseable yes/no replies, retaining the other prompt length.
+# After ten more rounds, unresolved replies are excluded and counted.
+judge_parse_retry_max_rounds: 10
+
+benchmark_args:
+  # Set temperature: 1.0 to match eval_with_vlm.py:98; its requests have no max_tokens limit.
+  temperature: 0.6
+  max_tokens: 32768  # allows reasoning while bounding runaway replies
+  subset: full  # full: the 2538 rows of data/test_eval_prompts; testmini: the 277 rows of data/testmini_eval_prompts
+  # prompt_variant: short  (default: both short and long)
+  # dimensions: null  (default: all dimensions)
+  # levels: null  (default: all levels — basic, advanced, designer)

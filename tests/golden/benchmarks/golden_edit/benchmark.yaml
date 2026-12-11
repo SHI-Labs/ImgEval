@@ -1,0 +1,12 @@
+benchmark: golden_edit
+task_type: image_edit
+reward_group_by:
+  - category
+
+dataset:
+  path: data.jsonl
+
+doc_to_generation_plan: !function utils.doc_to_generation_plan
+process_request: !function utils.process_request
+process_results: !function utils.process_results
+aggregate_results: !function utils.aggregate_results

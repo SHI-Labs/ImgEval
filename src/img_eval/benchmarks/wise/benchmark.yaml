@@ -1,0 +1,25 @@
+benchmark: wise
+task_type: t2i
+reward_group_by:
+  - bucket
+
+dataset:
+  path: shi-labs/WISE
+  split: test
+  kwargs:
+    revision: de11cbe61861ff8d54b6082d7e08c28f3e3848e7
+
+doc_to_generation_plan: !function utils.doc_to_generation_plan
+process_request: !function utils.process_request
+process_results: !function utils.process_results
+aggregate_results: !function utils.aggregate_results
+# gpt_eval.py retries unparseable replies twice (MAX_EXTRACT_RETRIES); then omit the image.
+judge_parse_retry_max_rounds: 2
+benchmark_args:
+  # To match WISE_legacy/gpt_eval.py (GPT-4o-2024-05-13), set temperature: 0.0 and max_tokens: 2000.
+  temperature: 0.6
+  max_tokens: 32768  # allows reasoning while bounding runaway replies
+  categories:
+    - culture
+    - space-time
+    - science

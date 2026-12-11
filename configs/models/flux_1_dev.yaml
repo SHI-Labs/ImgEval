@@ -1,0 +1,29 @@
+# FLUX.1-dev (Black Forest Labs, FLUX.1 [dev] Non-Commercial License) — 12B guidance-distilled rectified flow, T2I (edits run as img2img).
+# Gated on HuggingFace: accept the license on the model card and run `hf auth login`.
+# Other FLUX checkpoints and editing: see flux.yaml.
+
+generation:
+  model_name: flux
+  model_path: black-forest-labs/FLUX.1-dev
+  width: 1024
+  height: 1024
+  num_inference_steps: 50
+  guidance_scale: 3.5
+  batch_size: 8
+  images_per_prompt: 1
+  overwrite_existing: true
+
+general:
+  num_gpu: 1
+  output_dir: outputs
+  dataset_dir: ~/.cache/huggingface/datasets
+  skip_evaluation: false
+
+evaluation:
+  benchmark: drawbench
+  evaluator_config:
+    reward_model_config:
+      backend: pickscore
+      config_path: reward.yaml
+  dataset_limit: 8  # demo run; set to -1 for the full benchmark
+  eval_random_sample: true

@@ -1,0 +1,28 @@
+# FireRed-Image-Edit (FireRedTeam, Apache-2.0) — instruction edit built on Qwen-Image-Edit. Edit-only.
+# Variants: FireRedTeam/FireRed-Image-Edit-{1.0,1.1}.
+
+generation:
+  model_name: firered_image_edit
+  model_path: FireRedTeam/FireRed-Image-Edit-1.1
+  dtype: bfloat16
+  num_inference_steps: 40
+  true_cfg_scale: 4.0
+  negative_prompt: " "
+  batch_size: 1
+  images_per_prompt: 1
+  overwrite_existing: true
+
+general:
+  num_gpu: 1
+  output_dir: outputs
+  dataset_dir: ~/.cache/huggingface/datasets
+  skip_evaluation: false
+
+evaluation:
+  benchmark: imgedit
+  evaluator_config:
+    reward_model_config:
+      backend: pickscore
+      config_path: reward.yaml
+  dataset_limit: 8  # demo run; set to -1 for the full benchmark
+  eval_random_sample: true

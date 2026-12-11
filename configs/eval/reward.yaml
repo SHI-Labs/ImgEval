@@ -1,0 +1,69 @@
+# Reward profiles selected by evaluator_config.reward_model_config.backend (docs/reward-models.md).
+# backend_kwargs override profile-level device/dtype/batch_size; their batch_size is images per forward pass.
+# Profile batch_size (default 8) is the fallback and distributed request chunk size.
+# Each profile lists the options its backend has (imagereward and geneval_detector score one image per call: no
+# batch_size; clipscore, hpsv3 and dreamsim have no dtype). A backend_kwargs key its backend does not take is an
+# error when the launch file is loaded.
+
+imagereward:
+  inference_backend: accelerate
+  backend_kwargs:
+    device: auto
+    dtype: float32
+
+pickscore:
+  inference_backend: accelerate
+  backend_kwargs:
+    device: auto
+    dtype: float32
+    batch_size: 2
+
+clipscore:
+  inference_backend: accelerate
+  backend_kwargs:
+    device: auto
+    batch_size: 2
+
+hpsv3:
+  inference_backend: accelerate
+  backend_kwargs:
+    device: auto
+    batch_size: 2
+
+probscore:  # expected 1-10 alignment rating / 10, read from the served model's token probabilities
+  inference_backend: openai
+  config_path: probscore/local.yaml # or probscore/remote.yaml
+  backend_kwargs:
+    jpeg_quality: 85  # images are uploaded as JPEG at this quality, as in Imago's implementation
+
+unifiedreward:
+  inference_backend: openai
+  config_path: unifiedreward/local.yaml # or unifiedreward/remote.yaml
+  parse_retry_max_rounds: 2  # resend a reply without a score
+  backend_kwargs:
+    max_new_tokens: 4096
+    temperature: 0.6
+
+dreamsim:  # diversity among each prompt's images: images_per_prompt >= 2, eval_random_sample: false
+  inference_backend: accelerate
+  backend_kwargs:
+    device: auto
+    batch_size: 64  # images per forward pass; scores are computed per prompt group afterwards
+
+sciscore:
+  inference_backend: accelerate
+  backend_kwargs:
+    device: auto
+    dtype: float32
+    batch_size: 8
+
+geneval_detector:  # GenEval only: a prompt that is not one of GenEval's is an error
+  inference_backend: accelerate
+  backend_kwargs:
+    device: auto
+    dtype: float32
+    # Detector / CLIP / scoring thresholds match upstream djghosh13/geneval defaults.
+
+# CPU-only smoke-test scorer (mean pixel intensity); not a quality metric.
+dummy:
+  inference_backend: accelerate

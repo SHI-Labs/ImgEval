@@ -1,0 +1,29 @@
+# SANA-Sprint (NVIDIA, Apache-2.0) — SCM-distilled SANA, 1-4 step T2I.
+# Variants: Efficient-Large-Model/Sana_Sprint_{0.6B,1.6B}_1024px_diffusers.
+# Official inference (HF model card): SanaSprintPipeline + bfloat16 + num_inference_steps=2.
+
+generation:
+  model_name: sana
+  model_path: Efficient-Large-Model/Sana_Sprint_1.6B_1024px_diffusers
+  dtype: bfloat16
+  width: 1024
+  height: 1024
+  num_inference_steps: 2
+  batch_size: 8
+  images_per_prompt: 1
+  overwrite_existing: true
+
+general:
+  num_gpu: 1
+  output_dir: outputs
+  dataset_dir: ~/.cache/huggingface/datasets
+  skip_evaluation: false
+
+evaluation:
+  benchmark: drawbench
+  evaluator_config:
+    reward_model_config:
+      backend: pickscore
+      config_path: reward.yaml
+  dataset_limit: 8  # demo run; set to -1 for the full benchmark
+  eval_random_sample: true

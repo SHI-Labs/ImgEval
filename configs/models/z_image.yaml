@@ -1,0 +1,35 @@
+# Z-Image (Alibaba Tongyi-MAI, Apache-2.0) — 6B single-stream DiT, T2I + Edit.
+# Variants: Tongyi-MAI/Z-Image (default); Tongyi-MAI/Z-Image-Turbo (few-step distilled; z_image_turbo.yaml).
+# Edits (img2img) run at each source's size, downscaled to at most width x height pixels (aspect ratio kept).
+# cfg_normalization and cfg_truncation are the pipelines' options of those names (text-to-image and edits):
+# cfg_truncation: 0.5 turns guidance off for the later steps, once (1000 - t) / 1000 exceeds 0.5 (default 1.0:
+# guidance at every step).
+
+generation:
+  model_name: z_image
+  model_path: Tongyi-MAI/Z-Image
+  dtype: bfloat16
+  width: 1024
+  height: 1024
+  num_inference_steps: 50
+  guidance_scale: 4
+  cfg_normalization: false
+  negative_prompt: ""
+  batch_size: 8
+  images_per_prompt: 1
+  overwrite_existing: true
+
+general:
+  num_gpu: 1
+  output_dir: outputs
+  dataset_dir: ~/.cache/huggingface/datasets
+  skip_evaluation: false
+
+evaluation:
+  benchmark: drawbench
+  evaluator_config:
+    reward_model_config:
+      backend: pickscore
+      config_path: reward.yaml
+  dataset_limit: 8  # demo run; set to -1 for the full benchmark
+  eval_random_sample: true

@@ -1,0 +1,23 @@
+benchmark: longbencht2i
+task_type: t2i
+
+# Scores one image per prompt; use eval_random_sample: true when generating more.
+judge_images_per_prompt: 1
+# evaluate.py counts unparsed replies as 0 but omits attributes whose judge call failed.
+judge_parse_retry_max_rounds: 0
+
+dataset:
+  path: shi-labs/LongBench-T2I
+  split: test
+  kwargs:
+    revision: e9b035a9d51a5b2cb051c8dad5c81fa8c23e3f97
+
+doc_to_generation_plan: !function utils.doc_to_generation_plan
+process_request: !function utils.process_request
+process_results: !function utils.process_results
+aggregate_results: !function utils.aggregate_results
+
+benchmark_args:
+  # Set temperature: 0.0 to match utils/evaluator.py:14-22; decoding is otherwise configurable.
+  temperature: 0.6
+  max_tokens: 32768  # allows reasoning while bounding runaway replies

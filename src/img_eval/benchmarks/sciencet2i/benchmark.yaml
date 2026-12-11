@@ -1,0 +1,22 @@
+benchmark: sciencet2i
+task_type: t2i
+reward_group_by:
+  - category
+  - law
+
+dataset:
+  path: Jialuo21/Science-T2I
+  split: test
+  kwargs:
+    revision: 2b3fe13ecd1359af043fc221f1f96ffc7e220ffb
+
+doc_to_generation_plan: !function utils.doc_to_generation_plan
+process_request: !function utils.process_request
+process_results: !function utils.process_results
+aggregate_results: !function utils.aggregate_results
+benchmark_args:
+  # Set temperature: 0.0 and max_tokens: 512 to match eval/eval_t2i_with_lmm.py.
+  temperature: 0.6
+  max_tokens: 32768  # allows reasoning while bounding runaway replies
+  prompt_field: implicit_prompt  # the prompt column images are generated from; or explicit_prompt, superficial_prompt
+# The Science-T2I paper judges two images per implicit prompt; set generation.images_per_prompt: 2 to match.

@@ -1,0 +1,12 @@
+# UnifiedReward on an OpenAI-compatible server you run (vLLM, as in local.yaml): set base_url to it.
+backend: remote
+
+api:
+  model: CodeGoat24/UnifiedReward-2.0-qwen3vl-8b
+  base_url: http://YOUR_VLLM_HOST:8000/v1
+  # null: the key is read from OPENAI_API_KEY. A server without authentication (vLLM started without --api-key)
+  # accepts any value: set EMPTY.
+  api_key: null
+  batch_size: 8  # requests in flight at once (concurrency), not a batch
+  max_retries: 3
+  request_timeout: 300

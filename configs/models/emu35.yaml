@@ -1,0 +1,43 @@
+# Emu3.5-Image (BAAI, Apache-2.0) — AR T2I (33B Emu3ForCausalLM + IBQ VQ tokenizer).
+# Variants: BAAI/Emu3.5-Image (T2I, default); BAAI/Emu3.5 (general/interleaved; upstream recommends guidance 2).
+# Setup: clone github.com/baaivision/Emu3.5 -> repo_path.
+# vq_path: Hub repo id or local dir with config.yaml + model.ckpt; loaded with the cloned repo's IBQ class, so the
+#          Hub repo's custom (trust_remote_code) modeling files are never imported.
+# aspect_ratio: 4:3, 21:9, 16:9, 3:2, 1:1, 3:4, 9:16 or 2:3; "default" (and any other value) is 4:3, 55 x 73 tokens.
+# Decoding follows upstream inference: forced `{h}*{w}` image header + row/EOL layout, classifier-free guidance on
+# visual tokens (guidance_scale, 5.0 for Emu3.5-Image; 1.0 disables it and halves the cost), separate image/text
+# top-k/top-p. One image uses ~4k autoregressive tokens.
+# Demo: an image takes about ten minutes on an H100, so the demo draws four prompts (dataset_limit: 4; the other
+# demos draw eight) and a rerun keeps the images it has (overwrite_existing: false).
+
+generation:
+  model_name: emu35
+  model_path: BAAI/Emu3.5-Image
+  repo_path: ~/.cache/imgeval/repos/Emu3.5
+  vq_path: BAAI/Emu3.5-VisionTokenizer
+  dtype: bfloat16
+  attn_implementation: sdpa
+  aspect_ratio: default
+  max_new_tokens: 5120
+  guidance_scale: 5.0
+  image_top_k: 5120
+  image_top_p: 1.0
+  image_temperature: 1.0
+  batch_size: 1
+  images_per_prompt: 1
+  overwrite_existing: false
+
+general:
+  num_gpu: 1
+  output_dir: outputs
+  dataset_dir: ~/.cache/huggingface/datasets
+  skip_evaluation: false
+
+evaluation:
+  benchmark: drawbench
+  evaluator_config:
+    reward_model_config:
+      backend: pickscore
+      config_path: reward.yaml
+  dataset_limit: 4  # demo run (see the header); set to -1 for the full benchmark
+  eval_random_sample: true

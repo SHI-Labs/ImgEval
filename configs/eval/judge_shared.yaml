@@ -1,0 +1,12 @@
+# Judge served by a long-running vLLM server on this machine (docs/judges.md):
+#   vllm serve --config configs/eval/judge_server.yaml
+# Same model and request settings as judge_local.yaml, without starting a server for every run.
+backend: remote
+
+api_pool:
+  - model: Qwen/Qwen2.5-VL-7B-Instruct
+    base_url: http://127.0.0.1:8000/v1
+    api_key: EMPTY
+    batch_size: 512  # requests in flight at once (concurrency), not a batch
+    max_retries: 3
+    request_timeout: 300

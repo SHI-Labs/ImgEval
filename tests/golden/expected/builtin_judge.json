@@ -1,0 +1,4151 @@
+{
+ "dummy/none/arenat2ihard/eval/results.jsonl": [
+  {
+   "answer_counts": {
+    "irrelevant": 0,
+    "no": 0,
+    "parse_failed": 4,
+    "skipped": 2,
+    "yes": 0
+   },
+   "answers": [
+    [
+     -2,
+     -2,
+     -3,
+     -3,
+     -2,
+     -2
+    ]
+   ],
+   "doc_id": 0,
+   "evaluation": [
+    "<think>checked</think> 1",
+    "<think>checked</think> 5",
+    "<think>checked</think> 3",
+    "<think>checked</think> 2",
+    "<think>checked</think> 1",
+    "<think>checked</think> 5"
+   ],
+   "image_scores": [
+    0.0
+   ],
+   "num_empty_replies": 0,
+   "num_parse_failed": 6,
+   "num_requests": 6,
+   "overall_score": 0.0,
+   "prompt_id": 0,
+   "question_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "retry_request_indices": [],
+   "skipped": false
+  },
+  {
+   "answer_counts": {
+    "irrelevant": 0,
+    "no": 0,
+    "parse_failed": 9,
+    "skipped": 34,
+    "yes": 0
+   },
+   "answers": [
+    [
+     -2,
+     -2,
+     -2,
+     -3,
+     -2,
+     -3,
+     -3,
+     -3,
+     -3,
+     -3,
+     -3,
+     -3,
+     -3,
+     -3,
+     -3,
+     -3,
+     -3,
+     -3,
+     -3,
+     -3,
+     -3,
+     -3,
+     -3,
+     -3,
+     -3,
+     -3,
+     -3,
+     -3,
+     -3,
+     -3,
+     -3,
+     -3,
+     -3,
+     -2,
+     -3,
+     -3,
+     -3,
+     -2,
+     -2,
+     -3,
+     -3,
+     -2,
+     -2
+    ]
+   ],
+   "doc_id": 1,
+   "evaluation": [
+    "<think>checked</think> 5",
+    "<think>checked</think> 1",
+    "<think>checked</think> 3",
+    "<think>checked</think> 4",
+    "<think>checked</think> 3",
+    "<think>checked</think> 5",
+    "<think>checked</think> 3",
+    "<think>checked</think> 2",
+    "<think>checked</think> 5",
+    "<think>checked</think> 2",
+    "<think>checked</think> 4",
+    "<think>checked</think> 4",
+    "<think>checked</think> 3",
+    "<think>checked</think> 2",
+    "<think>checked</think> 2",
+    "<think>checked</think> 5",
+    "<think>checked</think> 3",
+    "<think>checked</think> 3",
+    "<think>checked</think> 2",
+    "<think>checked</think> 2",
+    "<think>checked</think> 4",
+    "<think>checked</think> 3",
+    "<think>checked</think> 2",
+    "<think>checked</think> 5",
+    "<think>checked</think> 5",
+    "<think>checked</think> 5",
+    "<think>checked</think> 5",
+    "<think>checked</think> 3",
+    "<think>checked</think> 4",
+    "<think>checked</think> 5",
+    "<think>checked</think> 1",
+    "<think>checked</think> 2",
+    "<think>checked</think> 5",
+    "<think>checked</think> 3",
+    "<think>checked</think> 5",
+    "<think>checked</think> 2",
+    "<think>checked</think> 2",
+    "<think>checked</think> 1",
+    "<think>checked</think> 1",
+    "<think>checked</think> 5",
+    "<think>checked</think> 5",
+    "<think>checked</think> 5",
+    "<think>checked</think> 5"
+   ],
+   "image_scores": [
+    0.0
+   ],
+   "num_empty_replies": 0,
+   "num_parse_failed": 43,
+   "num_requests": 43,
+   "overall_score": 0.0,
+   "prompt_id": 1,
+   "question_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42
+   ],
+   "retry_request_indices": [],
+   "skipped": false
+  },
+  {
+   "answer_counts": {
+    "irrelevant": 0,
+    "no": 0,
+    "parse_failed": 10,
+    "skipped": 9,
+    "yes": 0
+   },
+   "answers": [
+    [
+     -2,
+     -2,
+     -2,
+     -2,
+     -2,
+     -2,
+     -2,
+     -3,
+     -3,
+     -3,
+     -3,
+     -2,
+     -2,
+     -3,
+     -3,
+     -3,
+     -3,
+     -2,
+     -3
+    ]
+   ],
+   "doc_id": 2,
+   "evaluation": [
+    "<think>checked</think> 2",
+    "<think>checked</think> 2",
+    "<think>checked</think> 5",
+    "<think>checked</think> 1",
+    "<think>checked</think> 5",
+    "<think>checked</think> 1",
+    "<think>checked</think> 3",
+    "<think>checked</think> 4",
+    "<think>checked</think> 4",
+    "<think>checked</think> 4",
+    "<think>checked</think> 5",
+    "<think>checked</think> 5",
+    "<think>checked</think> 4",
+    "<think>checked</think> 4",
+    "<think>checked</think> 2",
+    "<think>checked</think> 1",
+    "<think>checked</think> 2",
+    "<think>checked</think> 5",
+    "<think>checked</think> 3"
+   ],
+   "image_scores": [
+    0.0
+   ],
+   "num_empty_replies": 0,
+   "num_parse_failed": 19,
+   "num_requests": 19,
+   "overall_score": 0.0,
+   "prompt_id": 2,
+   "question_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "retry_request_indices": [],
+   "skipped": false
+  }
+ ],
+ "dummy/none/arenat2ihard/eval/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/arenat2ihard/eval/summary.json": {
+  "answer_counts": {
+   "irrelevant": 0,
+   "no": 0,
+   "parse_failed": 23,
+   "skipped": 45,
+   "yes": 0
+  },
+  "benchmark": "arenat2ihard",
+  "coverage": 1.0,
+  "num_empty_replies": 0,
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_images": 3,
+  "num_judge_parse_failed": 68,
+  "num_judge_requests": 68,
+  "num_missing_images": 0,
+  "num_scored": 3,
+  "num_skipped": 0,
+  "overall_score": 0.0,
+  "question_types": [
+   "faithfulness"
+  ]
+ },
+ "dummy/none/arenat2ihard/gen/doc-000000-0.png": {
+  "pixels": "7576e66e0cc36902",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/arenat2ihard/gen/doc-000001-0.png": {
+  "pixels": "82e9464c23d39b35",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/arenat2ihard/gen/doc-000002-0.png": {
+  "pixels": "e257803ce59e6e71",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/commonsenset2i/eval/results.jsonl": [
+  {
+   "binary_scores": [
+    [
+     2,
+     1,
+     2,
+     1
+    ]
+   ],
+   "category": "Animal Behaviors",
+   "doc_id": 0,
+   "evaluation": [
+    "<think>checked</think> 2",
+    "<think>checked</think> 1",
+    "<think>checked</think> 2",
+    "<think>checked</think> 1"
+   ],
+   "likelihood": 10,
+   "num_parse_failed": 2,
+   "num_requests": 4,
+   "num_tie_breaks": 0,
+   "overall_score": 0.0,
+   "supports": {
+    "prompt1": [
+     0
+    ],
+    "prompt2": [
+     0
+    ]
+   }
+  },
+  {
+   "binary_scores": [
+    [
+     2,
+     4,
+     2,
+     4
+    ]
+   ],
+   "category": "Physical Laws",
+   "doc_id": 1,
+   "evaluation": [
+    "<think>checked</think> 2",
+    "<think>checked</think> 4",
+    "<think>checked</think> 2",
+    "<think>checked</think> 4"
+   ],
+   "likelihood": 10,
+   "num_parse_failed": 4,
+   "num_requests": 4,
+   "num_tie_breaks": 0,
+   "overall_score": 0.0,
+   "supports": {
+    "prompt1": [
+     0
+    ],
+    "prompt2": [
+     0
+    ]
+   }
+  },
+  {
+   "binary_scores": [
+    [
+     3,
+     4,
+     3,
+     4
+    ]
+   ],
+   "category": "Human Practices",
+   "doc_id": 2,
+   "evaluation": [
+    "<think>checked</think> 3",
+    "<think>checked</think> 4",
+    "<think>checked</think> 3",
+    "<think>checked</think> 4"
+   ],
+   "likelihood": 9,
+   "num_parse_failed": 4,
+   "num_requests": 4,
+   "num_tie_breaks": 0,
+   "overall_score": 0.0,
+   "supports": {
+    "prompt1": [
+     0
+    ],
+    "prompt2": [
+     0
+    ]
+   }
+  }
+ ],
+ "dummy/none/commonsenset2i/eval/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/commonsenset2i/eval/summary.json": {
+  "benchmark": "commonsenset2i",
+  "category_scores": {
+   "Animal Behaviors": {
+    "num_scored": 1,
+    "overall_score": 0.0
+   },
+   "Human Practices": {
+    "num_scored": 1,
+    "overall_score": 0.0
+   },
+   "Physical Laws": {
+    "num_scored": 1,
+    "overall_score": 0.0
+   }
+  },
+  "coverage": 1.0,
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_judge_parse_failed": 10,
+  "num_judge_requests": 12,
+  "num_missing_images": 0,
+  "num_scored": 3,
+  "num_tie_breaks": 0,
+  "overall_score": 0.0
+ },
+ "dummy/none/commonsenset2i/gen/doc-000000_p00-0.png": {
+  "pixels": "ad1df49855b7290b",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/commonsenset2i/gen/doc-000000_p01-0.png": {
+  "pixels": "ddbafacd7290d10b",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/commonsenset2i/gen/doc-000001_p00-0.png": {
+  "pixels": "65a95938b4fad938",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/commonsenset2i/gen/doc-000001_p01-0.png": {
+  "pixels": "7025b961930b156f",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/commonsenset2i/gen/doc-000002_p00-0.png": {
+  "pixels": "d0811b1d7882da10",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/commonsenset2i/gen/doc-000002_p01-0.png": {
+  "pixels": "f8b5b4585c3e4f01",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/dpgbench/eval/results.jsonl": [
+  {
+   "doc_id": 0,
+   "evaluation": [
+    "<think>checked</think> 2",
+    "<think>checked</think> 1",
+    "<think>checked</think> 5",
+    "<think>checked</think> 4",
+    "<think>checked</think> 5",
+    "<think>checked</think> 4",
+    "<think>checked</think> 1",
+    "<think>checked</think> 2",
+    "<think>checked</think> 3",
+    "<think>checked</think> 4",
+    "<think>checked</think> 4",
+    "<think>checked</think> 5",
+    "<think>checked</think> 4",
+    "<think>checked</think> 1",
+    "<think>checked</think> 5",
+    "<think>checked</think> 4",
+    "<think>checked</think> 1",
+    "<think>checked</think> 2",
+    "<think>checked</think> 5"
+   ],
+   "image_scores": [
+    0.0
+   ],
+   "item_id": "partiprompts97",
+   "num_images": 1,
+   "num_parse_failed": 19,
+   "num_requests": 19,
+   "num_requests_failed": 0,
+   "overall_score": 0.0,
+   "per_question": [
+    {
+     "category_l1": "entity",
+     "category_l2": "entity - whole",
+     "proposition_id": 1,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "entity",
+     "category_l2": "entity - whole",
+     "proposition_id": 2,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "entity",
+     "category_l2": "entity - whole",
+     "proposition_id": 3,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "entity",
+     "category_l2": "entity - whole",
+     "proposition_id": 4,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "entity",
+     "category_l2": "entity - whole",
+     "proposition_id": 5,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "entity",
+     "category_l2": "entity - whole",
+     "proposition_id": 6,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "entity",
+     "category_l2": "entity - whole",
+     "proposition_id": 7,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "entity",
+     "category_l2": "entity - whole",
+     "proposition_id": 8,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "entity",
+     "category_l2": "entity - whole",
+     "proposition_id": 9,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "entity",
+     "category_l2": "entity - whole",
+     "proposition_id": 10,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "attribute",
+     "category_l2": "attribute - other",
+     "proposition_id": 11,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "relation",
+     "category_l2": "relation - spatial",
+     "proposition_id": 12,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "relation",
+     "category_l2": "relation - spatial",
+     "proposition_id": 13,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "relation",
+     "category_l2": "relation - spatial",
+     "proposition_id": 14,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "relation",
+     "category_l2": "relation - spatial",
+     "proposition_id": 15,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "relation",
+     "category_l2": "relation - spatial",
+     "proposition_id": 16,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "relation",
+     "category_l2": "relation - spatial",
+     "proposition_id": 17,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "relation",
+     "category_l2": "relation - spatial",
+     "proposition_id": 18,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "relation",
+     "category_l2": "relation - spatial",
+     "proposition_id": 19,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "doc_id": 1,
+   "evaluation": [
+    "<think>checked</think> 4",
+    "<think>checked</think> 4",
+    "<think>checked</think> 4",
+    "<think>checked</think> 4",
+    "<think>checked</think> 5",
+    "<think>checked</think> 1",
+    "<think>checked</think> 5",
+    "<think>checked</think> 1",
+    "<think>checked</think> 2",
+    "<think>checked</think> 5",
+    "<think>checked</think> 4",
+    "<think>checked</think> 1",
+    "<think>checked</think> 1",
+    "<think>checked</think> 2",
+    "<think>checked</think> 1",
+    "<think>checked</think> 5",
+    "<think>checked</think> 3"
+   ],
+   "image_scores": [
+    0.0
+   ],
+   "item_id": "partiprompts301",
+   "num_images": 1,
+   "num_parse_failed": 17,
+   "num_requests": 17,
+   "num_requests_failed": 0,
+   "overall_score": 0.0,
+   "per_question": [
+    {
+     "category_l1": "entity",
+     "category_l2": "entity - whole",
+     "proposition_id": 1,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "entity",
+     "category_l2": "entity - whole",
+     "proposition_id": 2,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "entity",
+     "category_l2": "entity - whole",
+     "proposition_id": 3,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "entity",
+     "category_l2": "entity - whole",
+     "proposition_id": 4,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "attribute",
+     "category_l2": "attribute - size",
+     "proposition_id": 5,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "attribute",
+     "category_l2": "attribute - color",
+     "proposition_id": 6,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "attribute",
+     "category_l2": "attribute - color",
+     "proposition_id": 7,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "attribute",
+     "category_l2": "attribute - texture",
+     "proposition_id": 8,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "attribute",
+     "category_l2": "attribute - texture",
+     "proposition_id": 9,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "relation",
+     "category_l2": "relation - spatial",
+     "proposition_id": 10,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "relation",
+     "category_l2": "relation - spatial",
+     "proposition_id": 11,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "attribute",
+     "category_l2": "attribute - color",
+     "proposition_id": 12,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "relation",
+     "category_l2": "relation - spatial",
+     "proposition_id": 13,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "relation",
+     "category_l2": "relation - spatial",
+     "proposition_id": 14,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "relation",
+     "category_l2": "relation - spatial",
+     "proposition_id": 15,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "relation",
+     "category_l2": "relation - spatial",
+     "proposition_id": 16,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "relation",
+     "category_l2": "relation - spatial",
+     "proposition_id": 17,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "doc_id": 2,
+   "evaluation": [
+    "<think>checked</think> 5",
+    "<think>checked</think> 4",
+    "<think>checked</think> 3",
+    "<think>checked</think> 3",
+    "<think>checked</think> 2",
+    "<think>checked</think> 5",
+    "<think>checked</think> 3",
+    "<think>checked</think> 2",
+    "<think>checked</think> 4",
+    "<think>checked</think> 1",
+    "<think>checked</think> 1",
+    "<think>checked</think> 3",
+    "<think>checked</think> 3",
+    "<think>checked</think> 3",
+    "<think>checked</think> 4",
+    "<think>checked</think> 2"
+   ],
+   "image_scores": [
+    0.0
+   ],
+   "item_id": "partiprompts306",
+   "num_images": 1,
+   "num_parse_failed": 16,
+   "num_requests": 16,
+   "num_requests_failed": 0,
+   "overall_score": 0.0,
+   "per_question": [
+    {
+     "category_l1": "entity",
+     "category_l2": "entity - whole",
+     "proposition_id": 1,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "entity",
+     "category_l2": "entity - whole",
+     "proposition_id": 2,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "entity",
+     "category_l2": "entity - whole",
+     "proposition_id": 3,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "entity",
+     "category_l2": "entity - whole",
+     "proposition_id": 4,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "entity",
+     "category_l2": "entity - whole",
+     "proposition_id": 5,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "entity",
+     "category_l2": "entity - whole",
+     "proposition_id": 6,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "attribute",
+     "category_l2": "attribute - color",
+     "proposition_id": 7,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "attribute",
+     "category_l2": "attribute - color",
+     "proposition_id": 8,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "attribute",
+     "category_l2": "attribute - texture",
+     "proposition_id": 9,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "attribute",
+     "category_l2": "attribute - texture",
+     "proposition_id": 10,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "attribute",
+     "category_l2": "attribute - texture",
+     "proposition_id": 11,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "attribute",
+     "category_l2": "attribute - texture",
+     "proposition_id": 12,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "attribute",
+     "category_l2": "attribute - texture",
+     "proposition_id": 13,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "relation",
+     "category_l2": "relation - spatial",
+     "proposition_id": 14,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "relation",
+     "category_l2": "relation - spatial",
+     "proposition_id": 15,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    },
+    {
+     "category_l1": "relation",
+     "category_l2": "relation - spatial",
+     "proposition_id": 16,
+     "raw_scores": [
+      0.0
+     ],
+     "scores": [
+      0.0
+     ]
+    }
+   ]
+  }
+ ],
+ "dummy/none/dpgbench/eval/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/dpgbench/eval/summary.json": {
+  "benchmark": "dpgbench",
+  "coverage": 1.0,
+  "l1_category_scores": {
+   "attribute": {
+    "accuracy": 0.0,
+    "num_questions": 14
+   },
+   "entity": {
+    "accuracy": 0.0,
+    "num_questions": 20
+   },
+   "relation": {
+    "accuracy": 0.0,
+    "num_questions": 18
+   }
+  },
+  "l2_category_scores": {
+   "attribute - color": {
+    "accuracy": 0.0,
+    "num_questions": 5
+   },
+   "attribute - other": {
+    "accuracy": 0.0,
+    "num_questions": 1
+   },
+   "attribute - size": {
+    "accuracy": 0.0,
+    "num_questions": 1
+   },
+   "attribute - texture": {
+    "accuracy": 0.0,
+    "num_questions": 7
+   },
+   "entity - whole": {
+    "accuracy": 0.0,
+    "num_questions": 20
+   },
+   "relation - spatial": {
+    "accuracy": 0.0,
+    "num_questions": 18
+   }
+  },
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_images": 3,
+  "num_judge_parse_failed": 52,
+  "num_judge_requests": 52,
+  "num_judge_requests_failed": 0,
+  "num_missing_images": 0,
+  "num_scored": 3,
+  "num_skipped_judge_request_failed": 0,
+  "overall_score": 0.0
+ },
+ "dummy/none/dpgbench/gen/doc-000000-0.png": {
+  "pixels": "29f4ca366ea0f8fc",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/dpgbench/gen/doc-000001-0.png": {
+  "pixels": "73c1fcd5bf1ab052",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/dpgbench/gen/doc-000002-0.png": {
+  "pixels": "9130280b0da4623a",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/gedit/eval/results.jsonl": [
+  {
+   "Intersection_exist": false,
+   "doc_id": 0,
+   "evaluation": [
+    "<think>checked</think> 1",
+    "<think>checked</think> 3"
+   ],
+   "instruction_language": "cn",
+   "num_parse_failed": 0,
+   "num_requests": 2,
+   "overall_score": 1.732051,
+   "pq_score": 3,
+   "sc_score": 1,
+   "task_type": "background_change"
+  },
+  {
+   "Intersection_exist": false,
+   "doc_id": 1,
+   "evaluation": [
+    "<think>checked</think> 2",
+    "<think>checked</think> 3"
+   ],
+   "instruction_language": "cn",
+   "num_parse_failed": 0,
+   "num_requests": 2,
+   "overall_score": 2.44949,
+   "pq_score": 3,
+   "sc_score": 2,
+   "task_type": "background_change"
+  },
+  {
+   "Intersection_exist": true,
+   "doc_id": 2,
+   "evaluation": [
+    "<think>checked</think> 3",
+    "<think>checked</think> 3"
+   ],
+   "instruction_language": "cn",
+   "num_parse_failed": 0,
+   "num_requests": 2,
+   "overall_score": 3.0,
+   "pq_score": 3,
+   "sc_score": 3,
+   "task_type": "background_change"
+  }
+ ],
+ "dummy/none/gedit/eval/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/gedit/eval/summary.json": {
+  "benchmark": "gedit",
+  "coverage": 1.0,
+  "headline_language": "cn",
+  "language_scores": {
+   "cn": {
+    "intersection": {
+     "num_scored": 1,
+     "num_task_types": 1,
+     "overall_score": 3.0,
+     "pq_score": 3.0,
+     "sc_score": 3.0,
+     "task_type_scores": {
+      "background_change": {
+       "num_scored": 1,
+       "overall_score": 3.0,
+       "pq_score": 3.0,
+       "sc_score": 3.0
+      }
+     }
+    },
+    "num_scored": 3,
+    "num_task_types": 1,
+    "overall_score": 2.394,
+    "pq_score": 3.0,
+    "sc_score": 2.0,
+    "task_type_scores": {
+     "background_change": {
+      "num_scored": 3,
+      "overall_score": 2.394,
+      "pq_score": 3.0,
+      "sc_score": 2.0
+     }
+    }
+   }
+  },
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_judge_parse_failed": 0,
+  "num_judge_requests": 6,
+  "num_missing_images": 0,
+  "num_scored": 3,
+  "num_unscored": 0,
+  "overall_score": 2.394,
+  "pq_score": 3.0,
+  "sc_score": 2.0
+ },
+ "dummy/none/gedit/gen/doc-000000-0.png": {
+  "pixels": "bb01b6ccecdee438",
+  "size": [
+   1712,
+   2288
+  ]
+ },
+ "dummy/none/gedit/gen/doc-000001-0.png": {
+  "pixels": "9d69757e78356a93",
+  "size": [
+   1049,
+   590
+  ]
+ },
+ "dummy/none/gedit/gen/doc-000002-0.png": {
+  "pixels": "f5c0684dc46921bd",
+  "size": [
+   2048,
+   1589
+  ]
+ },
+ "dummy/none/geneval2/eval/results.jsonl": [
+  {
+   "atom_count": 3,
+   "doc_id": 0,
+   "evaluation": [
+    "<think>checked</think> 5",
+    "<think>checked</think> 2",
+    "<think>checked</think> 1",
+    "<think>checked</think> 3",
+    "<think>checked</think> 1"
+   ],
+   "num_parse_failed": 0,
+   "num_questions_failed_request": 0,
+   "num_questions_not_answered_first": 0,
+   "num_questions_without_logprobs": 0,
+   "num_requests": 5,
+   "overall_score": 0.000496,
+   "per_question_scores": [
+    0,
+    0.3,
+    0.1,
+    0,
+    0.1
+   ],
+   "per_question_skills": [
+    "count",
+    "attribute",
+    "object",
+    "count",
+    "object"
+   ],
+   "per_question_status": [
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "tifa_am": 0.1,
+   "tifa_gm": 5e-06
+  },
+  {
+   "atom_count": 3,
+   "doc_id": 1,
+   "evaluation": [
+    "<think>checked</think> 3",
+    "<think>checked</think> 5",
+    "<think>checked</think> 4"
+   ],
+   "num_parse_failed": 0,
+   "num_questions_failed_request": 0,
+   "num_questions_not_answered_first": 0,
+   "num_questions_without_logprobs": 0,
+   "num_requests": 3,
+   "overall_score": 0.008573,
+   "per_question_scores": [
+    0,
+    0.9,
+    0.7
+   ],
+   "per_question_skills": [
+    "count",
+    "attribute",
+    "object"
+   ],
+   "per_question_status": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "tifa_am": 0.533333,
+   "tifa_gm": 8.6e-05
+  },
+  {
+   "atom_count": 3,
+   "doc_id": 2,
+   "evaluation": [
+    "<think>checked</think> 5",
+    "<think>checked</think> 3",
+    "<think>checked</think> 5"
+   ],
+   "num_parse_failed": 0,
+   "num_questions_failed_request": 0,
+   "num_questions_not_answered_first": 0,
+   "num_questions_without_logprobs": 0,
+   "num_requests": 3,
+   "overall_score": 0.007663,
+   "per_question_scores": [
+    0,
+    0.5,
+    0.9
+   ],
+   "per_question_skills": [
+    "count",
+    "attribute",
+    "object"
+   ],
+   "per_question_status": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "tifa_am": 0.466667,
+   "tifa_gm": 7.7e-05
+  }
+ ],
+ "dummy/none/geneval2/eval/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/geneval2/eval/summary.json": {
+  "atomicity_scores": {
+   "3": {
+    "accuracy": 0.005577,
+    "num_prompts": 3
+   }
+  },
+  "benchmark": "geneval2",
+  "coverage": 1.0,
+  "num_docs_dropped": 0,
+  "num_docs_partially_scored": 0,
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_judge_parse_failed": 0,
+  "num_judge_requests": 11,
+  "num_missing_images": 0,
+  "num_questions_asked": 11,
+  "num_questions_failed_request": 0,
+  "num_questions_not_answered_first": 0,
+  "num_questions_scored": 11,
+  "num_questions_without_logprobs": 0,
+  "num_scored": 3,
+  "overall_score": 0.005577,
+  "overall_score_am": 36.666667,
+  "skill_scores": {
+   "attribute": {
+    "accuracy": 56.666667,
+    "num_questions": 3
+   },
+   "count": {
+    "accuracy": 0.0,
+    "num_questions": 4
+   },
+   "object": {
+    "accuracy": 45.0,
+    "num_questions": 4
+   }
+  }
+ },
+ "dummy/none/geneval2/gen/doc-000000-0.png": {
+  "pixels": "4a8495b332b47770",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/geneval2/gen/doc-000001-0.png": {
+  "pixels": "b91908dd72750e2f",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/geneval2/gen/doc-000002-0.png": {
+  "pixels": "f9057acfe91cdb01",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/imgedit/eval/results.jsonl": [
+  {
+   "doc_id": 0,
+   "evaluation": [
+    "<think>checked</think> 1"
+   ],
+   "manual_review_required": false,
+   "num_parse_failed": 1,
+   "num_requests": 1,
+   "num_turns": 1,
+   "overall_score": null,
+   "scores": [],
+   "subset": "add",
+   "suite": "basic"
+  },
+  {
+   "doc_id": 1,
+   "evaluation": [
+    "<think>checked</think> 3"
+   ],
+   "manual_review_required": false,
+   "num_parse_failed": 1,
+   "num_requests": 1,
+   "num_turns": 1,
+   "overall_score": null,
+   "scores": [],
+   "subset": "add",
+   "suite": "basic"
+  },
+  {
+   "doc_id": 2,
+   "evaluation": [
+    "<think>checked</think> 1"
+   ],
+   "manual_review_required": false,
+   "num_parse_failed": 1,
+   "num_requests": 1,
+   "num_turns": 1,
+   "overall_score": null,
+   "scores": [],
+   "subset": "add",
+   "suite": "basic"
+  }
+ ],
+ "dummy/none/imgedit/eval/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/imgedit/eval/summary.json": {
+  "benchmark": "imgedit",
+  "coverage": 0.0,
+  "num_basic_scored": 0,
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_judge_parse_failed": 3,
+  "num_judge_requests": 3,
+  "num_missing_images": 0,
+  "num_multiturn_not_judged": 0,
+  "num_uge_scored": 0,
+  "num_unscored": 3,
+  "overall_score": null,
+  "type_scores": {},
+  "uge_score": null
+ },
+ "dummy/none/imgedit/gen/doc-000000-0.png": {
+  "pixels": "90d658126fc168de",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ "dummy/none/imgedit/gen/doc-000001-0.png": {
+  "pixels": "51accefcef25d6e8",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ "dummy/none/imgedit/gen/doc-000002-0.png": {
+  "pixels": "261c993e00210eb2",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ "dummy/none/longbencht2i/eval/results.jsonl": [
+  {
+   "category": "all",
+   "doc_id": 0,
+   "evaluation": [
+    "<think>checked</think> 2",
+    "<think>checked</think> 3",
+    "<think>checked</think> 3",
+    "<think>checked</think> 5",
+    "<think>checked</think> 2",
+    "<think>checked</think> 5",
+    "<think>checked</think> 4",
+    "<think>checked</think> 4",
+    "<think>checked</think> 4"
+   ],
+   "num_parse_failed": 0,
+   "num_requests": 9,
+   "num_unparsed_scores": 9,
+   "overall_score": 0.0,
+   "per_category": [
+    {
+     "category": "Object",
+     "raw_response": "<think>checked</think> 2",
+     "score": null
+    },
+    {
+     "category": "Background and Environment",
+     "raw_response": "<think>checked</think> 3",
+     "score": null
+    },
+    {
+     "category": "Color and Tone",
+     "raw_response": "<think>checked</think> 3",
+     "score": null
+    },
+    {
+     "category": "Texture and Material",
+     "raw_response": "<think>checked</think> 5",
+     "score": null
+    },
+    {
+     "category": "Lighting and Shadow",
+     "raw_response": "<think>checked</think> 2",
+     "score": null
+    },
+    {
+     "category": "Text and Symbol",
+     "raw_response": "<think>checked</think> 5",
+     "score": null
+    },
+    {
+     "category": "Composition and Framing",
+     "raw_response": "<think>checked</think> 4",
+     "score": null
+    },
+    {
+     "category": "Pose and Expression",
+     "raw_response": "<think>checked</think> 4",
+     "score": null
+    },
+    {
+     "category": "Special Effects",
+     "raw_response": "<think>checked</think> 4",
+     "score": null
+    }
+   ]
+  },
+  {
+   "category": "all",
+   "doc_id": 1,
+   "evaluation": [
+    "<think>checked</think> 1",
+    "<think>checked</think> 2",
+    "<think>checked</think> 2",
+    "<think>checked</think> 3",
+    "<think>checked</think> 3",
+    "<think>checked</think> 3",
+    "<think>checked</think> 2",
+    "<think>checked</think> 5",
+    "<think>checked</think> 5"
+   ],
+   "num_parse_failed": 0,
+   "num_requests": 9,
+   "num_unparsed_scores": 9,
+   "overall_score": 0.0,
+   "per_category": [
+    {
+     "category": "Object",
+     "raw_response": "<think>checked</think> 1",
+     "score": null
+    },
+    {
+     "category": "Background and Environment",
+     "raw_response": "<think>checked</think> 2",
+     "score": null
+    },
+    {
+     "category": "Color and Tone",
+     "raw_response": "<think>checked</think> 2",
+     "score": null
+    },
+    {
+     "category": "Texture and Material",
+     "raw_response": "<think>checked</think> 3",
+     "score": null
+    },
+    {
+     "category": "Lighting and Shadow",
+     "raw_response": "<think>checked</think> 3",
+     "score": null
+    },
+    {
+     "category": "Text and Symbol",
+     "raw_response": "<think>checked</think> 3",
+     "score": null
+    },
+    {
+     "category": "Composition and Framing",
+     "raw_response": "<think>checked</think> 2",
+     "score": null
+    },
+    {
+     "category": "Pose and Expression",
+     "raw_response": "<think>checked</think> 5",
+     "score": null
+    },
+    {
+     "category": "Special Effects",
+     "raw_response": "<think>checked</think> 5",
+     "score": null
+    }
+   ]
+  },
+  {
+   "category": "all",
+   "doc_id": 2,
+   "evaluation": [
+    "<think>checked</think> 3",
+    "<think>checked</think> 3",
+    "<think>checked</think> 4",
+    "<think>checked</think> 2",
+    "<think>checked</think> 2",
+    "<think>checked</think> 2",
+    "<think>checked</think> 3",
+    "<think>checked</think> 1",
+    "<think>checked</think> 5"
+   ],
+   "num_parse_failed": 0,
+   "num_requests": 9,
+   "num_unparsed_scores": 9,
+   "overall_score": 0.0,
+   "per_category": [
+    {
+     "category": "Object",
+     "raw_response": "<think>checked</think> 3",
+     "score": null
+    },
+    {
+     "category": "Background and Environment",
+     "raw_response": "<think>checked</think> 3",
+     "score": null
+    },
+    {
+     "category": "Color and Tone",
+     "raw_response": "<think>checked</think> 4",
+     "score": null
+    },
+    {
+     "category": "Texture and Material",
+     "raw_response": "<think>checked</think> 2",
+     "score": null
+    },
+    {
+     "category": "Lighting and Shadow",
+     "raw_response": "<think>checked</think> 2",
+     "score": null
+    },
+    {
+     "category": "Text and Symbol",
+     "raw_response": "<think>checked</think> 2",
+     "score": null
+    },
+    {
+     "category": "Composition and Framing",
+     "raw_response": "<think>checked</think> 3",
+     "score": null
+    },
+    {
+     "category": "Pose and Expression",
+     "raw_response": "<think>checked</think> 1",
+     "score": null
+    },
+    {
+     "category": "Special Effects",
+     "raw_response": "<think>checked</think> 5",
+     "score": null
+    }
+   ]
+  }
+ ],
+ "dummy/none/longbencht2i/eval/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/longbencht2i/eval/summary.json": {
+  "benchmark": "longbencht2i",
+  "coverage": 1.0,
+  "highest_average": 0.0,
+  "lowest_average": 0.0,
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_images_without_scores": 0,
+  "num_judge_parse_failed": 0,
+  "num_judge_requests": 27,
+  "num_missing_images": 0,
+  "num_scored": 3,
+  "num_unparsed_scores": 27,
+  "overall_average": 0.0,
+  "overall_score": 0.0,
+  "per_category": {
+   "Background and Environment": {
+    "num_scored": 0,
+    "overall_score": null
+   },
+   "Color and Tone": {
+    "num_scored": 0,
+    "overall_score": null
+   },
+   "Composition and Framing": {
+    "num_scored": 0,
+    "overall_score": null
+   },
+   "Lighting and Shadow": {
+    "num_scored": 0,
+    "overall_score": null
+   },
+   "Object": {
+    "num_scored": 0,
+    "overall_score": null
+   },
+   "Pose and Expression": {
+    "num_scored": 0,
+    "overall_score": null
+   },
+   "Special Effects": {
+    "num_scored": 0,
+    "overall_score": null
+   },
+   "Text and Symbol": {
+    "num_scored": 0,
+    "overall_score": null
+   },
+   "Texture and Material": {
+    "num_scored": 0,
+    "overall_score": null
+   }
+  },
+  "per_dimension_summary": {}
+ },
+ "dummy/none/longbencht2i/gen/doc-000000-0.png": {
+  "pixels": "cdc42f7cde77a5ff",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/longbencht2i/gen/doc-000001-0.png": {
+  "pixels": "a73474c50785d754",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/longbencht2i/gen/doc-000002-0.png": {
+  "pixels": "371d7eb5eddf072f",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/lpdbench/eval/results.jsonl": [
+  {
+   "doc_id": 0,
+   "evaluation": [
+    "<think>checked</think> 2",
+    "<think>checked</think> 3",
+    "<think>checked</think> 4",
+    "<think>checked</think> 3",
+    "<think>checked</think> 5",
+    "<think>checked</think> 5",
+    "<think>checked</think> 1",
+    "<think>checked</think> 2",
+    "<think>checked</think> 5"
+   ],
+   "num_parse_failed": 0,
+   "num_questions_failed_request": 0,
+   "num_questions_not_answered_first": 0,
+   "num_questions_without_logprobs": 0,
+   "num_requests": 9,
+   "overall_score": 0.566667,
+   "per_question_categories": [
+    "semantic",
+    "semantic",
+    "semantic",
+    "spatial",
+    "spatial",
+    "spatial",
+    "stylistic",
+    "stylistic",
+    "stylistic"
+   ],
+   "per_question_scores": [
+    0.3,
+    0.5,
+    0.7,
+    0.5,
+    0.9,
+    0.9,
+    0.1,
+    0.3,
+    0.9
+   ],
+   "per_question_status": [
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "prompt_id": 0,
+   "semantic_score": 0.5,
+   "spatial_score": 0.766667,
+   "stylistic_score": 0.433333,
+   "theme": "Landscape Photography"
+  },
+  {
+   "doc_id": 1,
+   "evaluation": [
+    "<think>checked</think> 3",
+    "<think>checked</think> 3",
+    "<think>checked</think> 3",
+    "<think>checked</think> 4",
+    "<think>checked</think> 2",
+    "<think>checked</think> 3",
+    "<think>checked</think> 2",
+    "<think>checked</think> 5",
+    "<think>checked</think> 1"
+   ],
+   "num_parse_failed": 0,
+   "num_questions_failed_request": 0,
+   "num_questions_not_answered_first": 0,
+   "num_questions_without_logprobs": 0,
+   "num_requests": 9,
+   "overall_score": 0.477778,
+   "per_question_categories": [
+    "semantic",
+    "semantic",
+    "semantic",
+    "spatial",
+    "spatial",
+    "spatial",
+    "stylistic",
+    "stylistic",
+    "stylistic"
+   ],
+   "per_question_scores": [
+    0.5,
+    0.5,
+    0.5,
+    0.7,
+    0.3,
+    0.5,
+    0.3,
+    0.9,
+    0.1
+   ],
+   "per_question_status": [
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "prompt_id": 1,
+   "semantic_score": 0.5,
+   "spatial_score": 0.5,
+   "stylistic_score": 0.433333,
+   "theme": "Landscape Photography"
+  },
+  {
+   "doc_id": 2,
+   "evaluation": [
+    "<think>checked</think> 3",
+    "<think>checked</think> 1",
+    "<think>checked</think> 2",
+    "<think>checked</think> 2",
+    "<think>checked</think> 4",
+    "<think>checked</think> 2",
+    "<think>checked</think> 1",
+    "<think>checked</think> 3",
+    "<think>checked</think> 2"
+   ],
+   "num_parse_failed": 0,
+   "num_questions_failed_request": 0,
+   "num_questions_not_answered_first": 0,
+   "num_questions_without_logprobs": 0,
+   "num_requests": 9,
+   "overall_score": 0.344444,
+   "per_question_categories": [
+    "semantic",
+    "semantic",
+    "semantic",
+    "spatial",
+    "spatial",
+    "spatial",
+    "stylistic",
+    "stylistic",
+    "stylistic"
+   ],
+   "per_question_scores": [
+    0.5,
+    0.1,
+    0.3,
+    0.3,
+    0.7,
+    0.3,
+    0.1,
+    0.5,
+    0.3
+   ],
+   "per_question_status": [
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "prompt_id": 2,
+   "semantic_score": 0.3,
+   "spatial_score": 0.433333,
+   "stylistic_score": 0.3,
+   "theme": "Landscape Photography"
+  }
+ ],
+ "dummy/none/lpdbench/eval/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/lpdbench/eval/summary.json": {
+  "benchmark": "lpdbench",
+  "coverage": 1.0,
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_judge_parse_failed": 0,
+  "num_judge_requests": 27,
+  "num_missing_images": 0,
+  "num_questions": 27,
+  "num_questions_failed_request": 0,
+  "num_questions_not_answered_first": 0,
+  "num_questions_scored": 27,
+  "num_questions_without_logprobs": 0,
+  "overall_score": 0.462963,
+  "semantic_score": 0.433333,
+  "spatial_score": 0.566667,
+  "stylistic_score": 0.388889,
+  "theme_scores": {
+   "Landscape Photography": 0.462963
+  }
+ },
+ "dummy/none/lpdbench/gen/doc-000000-0.png": {
+  "pixels": "ac823f1babb29c0e",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/lpdbench/gen/doc-000001-0.png": {
+  "pixels": "b0cf6b8b6a1309e4",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/lpdbench/gen/doc-000002-0.png": {
+  "pixels": "a12794d7affda1c8",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/risebench/eval/results.jsonl": [
+  {
+   "appr_consistency": null,
+   "complete": 0,
+   "consistency_free": false,
+   "doc_id": 0,
+   "judge_cons": "<think>checked</think> 1",
+   "judge_qua": "<think>checked</think> 1",
+   "judge_reas": "<think>checked</think> 1",
+   "manual_review_required": false,
+   "num_parse_failed": 3,
+   "num_requests": 3,
+   "overall_score": 0.0,
+   "reasoning": null,
+   "score": null,
+   "score_percentage": null,
+   "scores_aligned": true,
+   "subset": "temporal_reasoning",
+   "subtask": "Life Progression",
+   "visual_plausibility": null
+  },
+  {
+   "appr_consistency": null,
+   "complete": 0,
+   "consistency_free": false,
+   "doc_id": 1,
+   "judge_cons": "<think>checked</think> 1",
+   "judge_qua": "<think>checked</think> 1",
+   "judge_reas": "<think>checked</think> 3",
+   "manual_review_required": false,
+   "num_parse_failed": 3,
+   "num_requests": 3,
+   "overall_score": 0.0,
+   "reasoning": null,
+   "score": null,
+   "score_percentage": null,
+   "scores_aligned": true,
+   "subset": "temporal_reasoning",
+   "subtask": "Life Progression",
+   "visual_plausibility": null
+  },
+  {
+   "appr_consistency": null,
+   "complete": 0,
+   "consistency_free": false,
+   "doc_id": 2,
+   "judge_cons": "<think>checked</think> 3",
+   "judge_qua": "<think>checked</think> 1",
+   "judge_reas": "<think>checked</think> 2",
+   "manual_review_required": false,
+   "num_parse_failed": 3,
+   "num_requests": 3,
+   "overall_score": 0.0,
+   "reasoning": null,
+   "score": null,
+   "score_percentage": null,
+   "scores_aligned": true,
+   "subset": "temporal_reasoning",
+   "subtask": "Life Progression",
+   "visual_plausibility": null
+  }
+ ],
+ "dummy/none/risebench/eval/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/risebench/eval/summary.json": {
+  "benchmark": "risebench",
+  "category_scores": {
+   "temporal_reasoning": {
+    "accuracy": 0.0,
+    "num_evaluated": 3,
+    "num_scored": 0,
+    "score_origin": null,
+    "score_percentage": null
+   }
+  },
+  "coverage": 1.0,
+  "dimension_scores": {
+   "overall": {
+    "ApprConsistency": {
+     "score_origin": null,
+     "score_percentage": null
+    },
+    "Reasoning": {
+     "score_origin": null,
+     "score_percentage": null
+    },
+    "VisualPlausibility": {
+     "score_origin": null,
+     "score_percentage": null
+    }
+   },
+   "temporal_reasoning": {
+    "ApprConsistency": {
+     "score_origin": null,
+     "score_percentage": null
+    },
+    "Reasoning": {
+     "score_origin": null,
+     "score_percentage": null
+    },
+    "VisualPlausibility": {
+     "score_origin": null,
+     "score_percentage": null
+    }
+   }
+  },
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_judge_parse_failed": 9,
+  "num_judge_requests": 9,
+  "num_missing_images": 0,
+  "num_scored": 0,
+  "num_unaligned_scores": 0,
+  "num_unscored": 3,
+  "overall_score": 0.0,
+  "score_origin": null,
+  "score_percentage": null,
+  "subtask_scores": {
+   "Life Progression": {
+    "accuracy": 0.0,
+    "num_evaluated": 3,
+    "num_scored": 0,
+    "score_origin": null,
+    "score_percentage": null
+   }
+  }
+ },
+ "dummy/none/risebench/gen/doc-000000-0.png": {
+  "pixels": "2c05a77f9a640549",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ "dummy/none/risebench/gen/doc-000001-0.png": {
+  "pixels": "217c37be1649e57b",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ "dummy/none/risebench/gen/doc-000002-0.png": {
+  "pixels": "0bec6d54534172b7",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ "dummy/none/sciencet2i/eval/results.jsonl": [
+  {
+   "category": "gravity",
+   "doc_id": 0,
+   "evaluation": [
+    "<think>checked</think> 3"
+   ],
+   "law": "physics",
+   "num_parse_failed": 1,
+   "num_requests": 1,
+   "overall_score": null,
+   "prompt": "A ruler in a simple space without gravity, simple, clear and realistic.",
+   "scores": [
+    null
+   ]
+  },
+  {
+   "category": "gravity",
+   "doc_id": 1,
+   "evaluation": [
+    "<think>checked</think> 4"
+   ],
+   "law": "physics",
+   "num_parse_failed": 1,
+   "num_requests": 1,
+   "overall_score": null,
+   "prompt": "A football in a simple space without gravity, simple, clear and realistic.",
+   "scores": [
+    null
+   ]
+  },
+  {
+   "category": "gravity",
+   "doc_id": 2,
+   "evaluation": [
+    "<think>checked</think> 2"
+   ],
+   "law": "physics",
+   "num_parse_failed": 1,
+   "num_requests": 1,
+   "overall_score": null,
+   "prompt": "A lock in a simple space without gravity, simple, clear and realistic.",
+   "scores": [
+    null
+   ]
+  }
+ ],
+ "dummy/none/sciencet2i/eval/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/sciencet2i/eval/summary.json": {
+  "benchmark": "sciencet2i",
+  "category_scores": {},
+  "coverage": 0.0,
+  "law_scores": {},
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_judge_parse_failed": 3,
+  "num_judge_requests": 3,
+  "num_missing_images": 0,
+  "num_scored": 0,
+  "num_scored_images": 0,
+  "overall_score": null
+ },
+ "dummy/none/sciencet2i/gen/doc-000000-0.png": {
+  "pixels": "00f60b5107997d28",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/sciencet2i/gen/doc-000001-0.png": {
+  "pixels": "68b6c2777c0cc790",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/sciencet2i/gen/doc-000002-0.png": {
+  "pixels": "d972c7e9b6052d8c",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/spatialgeneval/eval/results.jsonl": [
+  {
+   "avg_acc": null,
+   "basic_acc": null,
+   "doc_id": 0,
+   "dropped": true,
+   "evaluation": [
+    "<think>checked</think> 2",
+    "<think>checked</think> 2",
+    "<think>checked</think> 2",
+    "<think>checked</think> 2",
+    "<think>checked</think> 2"
+   ],
+   "ground_truth": [
+    "B",
+    "A",
+    "D",
+    "C",
+    "A",
+    "D",
+    "B",
+    "C",
+    "B",
+    "A"
+   ],
+   "num_attempts": 25,
+   "num_parse_failed": 25,
+   "num_requests": 5,
+   "num_valid_replies": 0,
+   "overall_score": null,
+   "per_question_scores": null,
+   "per_question_types": [
+    "Object",
+    "Attribute",
+    "Position",
+    "Orientation",
+    "Layout",
+    "Comparison",
+    "Proximity",
+    "Occlusion",
+    "Motion",
+    "Causal"
+   ],
+   "retry_request_indices": [],
+   "rollout_answers": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "scene": "Forest",
+   "selected_options": null,
+   "spatial_acc": null
+  },
+  {
+   "avg_acc": null,
+   "basic_acc": null,
+   "doc_id": 1,
+   "dropped": true,
+   "evaluation": [
+    "<think>checked</think> 3",
+    "<think>checked</think> 3",
+    "<think>checked</think> 3",
+    "<think>checked</think> 3",
+    "<think>checked</think> 3"
+   ],
+   "ground_truth": [
+    "C",
+    "D",
+    "A",
+    "B",
+    "D",
+    "B",
+    "C",
+    "A",
+    "D",
+    "B"
+   ],
+   "num_attempts": 25,
+   "num_parse_failed": 25,
+   "num_requests": 5,
+   "num_valid_replies": 0,
+   "overall_score": null,
+   "per_question_scores": null,
+   "per_question_types": [
+    "Object",
+    "Attribute",
+    "Position",
+    "Orientation",
+    "Layout",
+    "Comparison",
+    "Proximity",
+    "Occlusion",
+    "Motion",
+    "Causal"
+   ],
+   "retry_request_indices": [],
+   "rollout_answers": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "scene": "Forest",
+   "selected_options": null,
+   "spatial_acc": null
+  },
+  {
+   "avg_acc": null,
+   "basic_acc": null,
+   "doc_id": 2,
+   "dropped": true,
+   "evaluation": [
+    "<think>checked</think> 3",
+    "<think>checked</think> 3",
+    "<think>checked</think> 3",
+    "<think>checked</think> 3",
+    "<think>checked</think> 3"
+   ],
+   "ground_truth": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "A",
+    "A",
+    "D",
+    "B",
+    "B",
+    "C"
+   ],
+   "num_attempts": 25,
+   "num_parse_failed": 25,
+   "num_requests": 5,
+   "num_valid_replies": 0,
+   "overall_score": null,
+   "per_question_scores": null,
+   "per_question_types": [
+    "Object",
+    "Attribute",
+    "Position",
+    "Orientation",
+    "Layout",
+    "Comparison",
+    "Proximity",
+    "Occlusion",
+    "Motion",
+    "Causal"
+   ],
+   "retry_request_indices": [],
+   "rollout_answers": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "scene": "Forest",
+   "selected_options": null,
+   "spatial_acc": null
+  }
+ ],
+ "dummy/none/spatialgeneval/eval/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/spatialgeneval/eval/summary.json": {
+  "basic_acc": null,
+  "benchmark": "spatialgeneval",
+  "coverage": 0.0,
+  "invalid_reply_rate": 1.0,
+  "num_docs_dropped": 3,
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_judge_parse_failed": 75,
+  "num_judge_requests": 75,
+  "num_missing_images": 0,
+  "num_scored": 0,
+  "overall_score": null,
+  "question_type_scores": {},
+  "scene_scores": {},
+  "spatial_acc": null
+ },
+ "dummy/none/spatialgeneval/gen/doc-000000-0.png": {
+  "pixels": "f1f0721ef6d8e685",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/spatialgeneval/gen/doc-000001-0.png": {
+  "pixels": "fcde99eaf75cbdb0",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/spatialgeneval/gen/doc-000002-0.png": {
+  "pixels": "36646499ee7572df",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/t2icompbench/eval/results.jsonl": [
+  {
+   "category": "color",
+   "doc_id": 0,
+   "evaluation": [
+    "<think>checked</think> 2"
+   ],
+   "image_scores": [
+    0.0
+   ],
+   "num_parse_failed": 1,
+   "num_requests": 1,
+   "overall_score": 0.0,
+   "parsed_scores": [
+    []
+   ],
+   "sub_split": "seen"
+  },
+  {
+   "category": "color",
+   "doc_id": 1,
+   "evaluation": [
+    "<think>checked</think> 2"
+   ],
+   "image_scores": [
+    0.0
+   ],
+   "num_parse_failed": 1,
+   "num_requests": 1,
+   "overall_score": 0.0,
+   "parsed_scores": [
+    []
+   ],
+   "sub_split": "seen"
+  },
+  {
+   "category": "color",
+   "doc_id": 2,
+   "evaluation": [
+    "<think>checked</think> 1"
+   ],
+   "image_scores": [
+    0.0
+   ],
+   "num_parse_failed": 1,
+   "num_requests": 1,
+   "overall_score": 0.0,
+   "parsed_scores": [
+    []
+   ],
+   "sub_split": "seen"
+  }
+ ],
+ "dummy/none/t2icompbench/eval/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/t2icompbench/eval/summary.json": {
+  "benchmark": "t2icompbench",
+  "category_scores": {
+   "color": {
+    "num_images": 3,
+    "overall_score": 0.0
+   }
+  },
+  "coverage": 1.0,
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_images": 3,
+  "num_judge_parse_failed": 3,
+  "num_judge_requests": 3,
+  "num_missing_images": 0,
+  "num_scored": 3,
+  "overall_score": 0.0,
+  "sub_split_scores": {
+   "seen": {
+    "num_images": 3,
+    "overall_score": 0.0
+   }
+  }
+ },
+ "dummy/none/t2icompbench/gen/doc-000000-0.png": {
+  "pixels": "9254d735483bef95",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/t2icompbench/gen/doc-000001-0.png": {
+  "pixels": "cc4bbba9e83869ae",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/t2icompbench/gen/doc-000002-0.png": {
+  "pixels": "cb7d0d07dbcc0056",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/t2icorebench/eval/results.jsonl": [
+  {
+   "checklist": [
+    {
+     "question": "Is there a cutting board in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a granite countertop in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a knife in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there tomatoes in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a stove in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a pot in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a saucepan in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a refrigerator in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there magnets in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a kitchen island in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there pendant lights in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a windowsill in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there herbs in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there clay pots in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a yellow bowl in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there lemons in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a sink in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there plates in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there glasses in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a drying rack in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a cookbook in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a measuring cup in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a wooden spoon in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there no banana in the image?",
+     "score": 0,
+     "tags": [
+      "instance_neg"
+     ]
+    },
+    {
+     "question": "Is there no wine bottle in the image?",
+     "score": 0,
+     "tags": [
+      "instance_neg"
+     ]
+    },
+    {
+     "question": "Is there no coffee maker in the image?",
+     "score": 0,
+     "tags": [
+      "instance_neg"
+     ]
+    },
+    {
+     "question": "Are there salt and pepper shakers in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there an oven handle in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a dish towel in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there bread in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a basket in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there olive oil in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a glass bottle in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    }
+   ],
+   "doc_id": 0,
+   "evaluation": [
+    [
+     "<think>checked</think> 5",
+     "<think>checked</think> 4",
+     "<think>checked</think> 4",
+     "<think>checked</think> 5",
+     "<think>checked</think> 4",
+     "<think>checked</think> 4",
+     "<think>checked</think> 5",
+     "<think>checked</think> 1",
+     "<think>checked</think> 5",
+     "<think>checked</think> 4",
+     "<think>checked</think> 3",
+     "<think>checked</think> 1",
+     "<think>checked</think> 1",
+     "<think>checked</think> 4",
+     "<think>checked</think> 3",
+     "<think>checked</think> 3",
+     "<think>checked</think> 2",
+     "<think>checked</think> 1",
+     "<think>checked</think> 4",
+     "<think>checked</think> 1",
+     "<think>checked</think> 4",
+     "<think>checked</think> 4",
+     "<think>checked</think> 2",
+     "<think>checked</think> 1",
+     "<think>checked</think> 5",
+     "<think>checked</think> 1",
+     "<think>checked</think> 2",
+     "<think>checked</think> 2",
+     "<think>checked</think> 4",
+     "<think>checked</think> 1",
+     "<think>checked</think> 5",
+     "<think>checked</think> 2",
+     "<think>checked</think> 5"
+    ]
+   ],
+   "image_scores": [
+    null
+   ],
+   "num_invalid_answers": 33,
+   "num_parse_failed": 0,
+   "num_requests": 33,
+   "overall_score": null,
+   "prompt": "A bustling modern kitchen during dinner preparation, where a wooden cutting board sits prominently on the granite countertop alongside a sharp knife and several red tomatoes. Near the stove, a large pot steams while a smaller saucepan bubbles beside it. The refrigerator door displays various colorful magnets, and hanging above the island are three pendant lights casting warm illumination. On the windowsill, fresh herbs grow in clay pots next to a yellow ceramic bowl filled with lemons. The sink contains dirty plates and glasses, while clean dishes rest in the drying rack nearby. A cookbook lies open on the counter next to a measuring cup and wooden spoon. However, there are no bananas anywhere in this kitchen, and you won't find any wine bottles on the counters or shelves. The scene also lacks any coffee maker or espresso machine, despite the busy cooking atmosphere. Salt and pepper shakers stand guard near the stove, while a dish towel hangs from the oven handle. Fresh bread sits in a basket, and olive oil gleams in its glass bottle on the counter.",
+   "retry_request_indices": [],
+   "task": "C-MI"
+  },
+  {
+   "checklist": [
+    {
+     "question": "Are there raised beds in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there vegetables in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there flowers in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there red roses in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a wooden trellis in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there lavender bushes in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a wooden bench in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a gravel path in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there terracotta planters in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there marigolds in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there petunias in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a tool shed in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there gardening gloves in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a wheelbarrow in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there soil in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a watering can in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a metal rake in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there no cacti in the image?",
+     "score": 0,
+     "tags": [
+      "instance_neg"
+     ]
+    },
+    {
+     "question": "Are there no succulent plants in the image?",
+     "score": 0,
+     "tags": [
+      "instance_neg"
+     ]
+    },
+    {
+     "question": "Are there no plastic flamingos in the image?",
+     "score": 0,
+     "tags": [
+      "instance_neg"
+     ]
+    },
+    {
+     "question": "Are there no garden gnomes in the image?",
+     "score": 0,
+     "tags": [
+      "instance_neg"
+     ]
+    },
+    {
+     "question": "Are there butterflies in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there sunflowers in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there bees in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there white daisies in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a sprinkler system in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there grass pathways in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there bird houses in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there oak trees in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there basil in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there mint in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a compost bin in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there clay pots in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    }
+   ],
+   "doc_id": 1,
+   "evaluation": [
+    [
+     "<think>checked</think> 3",
+     "<think>checked</think> 5",
+     "<think>checked</think> 1",
+     "<think>checked</think> 4",
+     "<think>checked</think> 2",
+     "<think>checked</think> 1",
+     "<think>checked</think> 2",
+     "<think>checked</think> 5",
+     "<think>checked</think> 4",
+     "<think>checked</think> 1",
+     "<think>checked</think> 1",
+     "<think>checked</think> 1",
+     "<think>checked</think> 1",
+     "<think>checked</think> 5",
+     "<think>checked</think> 1",
+     "<think>checked</think> 5",
+     "<think>checked</think> 1",
+     "<think>checked</think> 3",
+     "<think>checked</think> 2",
+     "<think>checked</think> 1",
+     "<think>checked</think> 5",
+     "<think>checked</think> 4",
+     "<think>checked</think> 1",
+     "<think>checked</think> 1",
+     "<think>checked</think> 4",
+     "<think>checked</think> 3",
+     "<think>checked</think> 5",
+     "<think>checked</think> 2",
+     "<think>checked</think> 3",
+     "<think>checked</think> 4",
+     "<think>checked</think> 5",
+     "<think>checked</think> 4",
+     "<think>checked</think> 2"
+    ]
+   ],
+   "image_scores": [
+    null
+   ],
+   "num_invalid_answers": 33,
+   "num_parse_failed": 0,
+   "num_requests": 33,
+   "overall_score": null,
+   "prompt": "A vibrant community garden in full bloom during spring morning, where rows of raised beds showcase different vegetables and flowers. In the foreground, bright red roses climb a wooden trellis while purple lavender bushes release their fragrance nearby. A weathered wooden bench sits along the gravel path, surrounded by terracotta planters overflowing with colorful marigolds and petunias. Near the tool shed, gardening gloves rest on a wheelbarrow filled with fresh soil, alongside a watering can and metal rake. However, this peaceful garden contains no thorny cacti or succulent plants, as the climate doesn't support such desert vegetation. You also won't spot any plastic flamingos or garden gnomes decorating the space, keeping the aesthetic natural and understated. Butterflies dance around the blooming sunflowers while bees work diligently among the white daisies. A sprinkler system waters the green grass pathways, and bird houses hang from sturdy oak trees overhead. Fresh herbs like basil and mint grow in dedicated sections, while a compost bin sits discretely in the corner next to stacks of clay pots.",
+   "retry_request_indices": [],
+   "task": "C-MI"
+  },
+  {
+   "checklist": [
+    {
+     "question": "Is there artwork in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there walls in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there desks in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there yellow chairs in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a red apple in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a coffee mug in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there pencils in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a whiteboard in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a blue marker in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there windows in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there potted plants in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a windowsill in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there tissue boxes in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there hand sanitizer in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there plastic bins in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there crayons in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there scissors in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there glue sticks in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there construction paper in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there no tablets in the image?",
+     "score": 0,
+     "tags": [
+      "instance_neg"
+     ]
+    },
+    {
+     "question": "Are there no computers in the image?",
+     "score": 0,
+     "tags": [
+      "instance_neg"
+     ]
+    },
+    {
+     "question": "Are there no drums in the image?",
+     "score": 0,
+     "tags": [
+      "instance_neg"
+     ]
+    },
+    {
+     "question": "Are there no guitars in the image?",
+     "score": 0,
+     "tags": [
+      "instance_neg"
+     ]
+    },
+    {
+     "question": "Are there backpacks in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there hooks in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a back wall in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a globe in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a corner table in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there picture books in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a bulletin board in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there gold star stickers in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there certificates in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Are there alphabet letters in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a wall border in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    },
+    {
+     "question": "Is there a green chalkboard in the image?",
+     "score": 0,
+     "tags": [
+      "instance_pos"
+     ]
+    }
+   ],
+   "doc_id": 2,
+   "evaluation": [
+    [
+     "<think>checked</think> 5",
+     "<think>checked</think> 5",
+     "<think>checked</think> 4",
+     "<think>checked</think> 2",
+     "<think>checked</think> 5",
+     "<think>checked</think> 3",
+     "<think>checked</think> 4",
+     "<think>checked</think> 5",
+     "<think>checked</think> 5",
+     "<think>checked</think> 2",
+     "<think>checked</think> 3",
+     "<think>checked</think> 5",
+     "<think>checked</think> 3",
+     "<think>checked</think> 3",
+     "<think>checked</think> 5",
+     "<think>checked</think> 1",
+     "<think>checked</think> 2",
+     "<think>checked</think> 5",
+     "<think>checked</think> 2",
+     "<think>checked</think> 3",
+     "<think>checked</think> 3",
+     "<think>checked</think> 2",
+     "<think>checked</think> 5",
+     "<think>checked</think> 3",
+     "<think>checked</think> 4",
+     "<think>checked</think> 3",
+     "<think>checked</think> 4",
+     "<think>checked</think> 1",
+     "<think>checked</think> 1",
+     "<think>checked</think> 1",
+     "<think>checked</think> 4",
+     "<think>checked</think> 3",
+     "<think>checked</think> 3",
+     "<think>checked</think> 3",
+     "<think>checked</think> 4"
+    ]
+   ],
+   "image_scores": [
+    null
+   ],
+   "num_invalid_answers": 35,
+   "num_parse_failed": 0,
+   "num_requests": 35,
+   "overall_score": null,
+   "prompt": "A lively elementary school classroom during art period, where colorful student artwork decorates the walls above rows of small desks and bright yellow chairs. The teacher's desk holds a red apple, coffee mug, and scattered pencils, while a large whiteboard displays today's lesson plan written in blue marker. Near the windows, potted plants thrive on the windowsill next to boxes of tissues and hand sanitizer. Art supplies overflow from plastic bins: crayons, scissors, glue sticks, and construction paper in every imaginable color. However, you won't find any electronic tablets or computers in this traditional classroom, as the school maintains a hands-on learning approach. There are also no musical instruments like drums or guitars present, keeping the focus purely on visual arts. Students' backpacks hang on hooks along the back wall, while a globe sits prominently on a corner table beside stacks of picture books. The bulletin board showcases gold star stickers and student certificates, and alphabet letters march along the wall border above the green chalkboard.",
+   "retry_request_indices": [],
+   "task": "C-MI"
+  }
+ ],
+ "dummy/none/t2icorebench/eval/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/t2icorebench/eval/summary.json": {
+  "benchmark": "t2icorebench",
+  "composition_mean_score": null,
+  "coverage": 0.0,
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_images": 3,
+  "num_images_scored": 0,
+  "num_invalid_answers": 101,
+  "num_judge_parse_failed": 0,
+  "num_judge_requests": 101,
+  "num_missing_images": 0,
+  "overall_score": null,
+  "reasoning_mean_score": null
+ },
+ "dummy/none/t2icorebench/gen/doc-000000-0.png": {
+  "pixels": "b5b8d94c3d75a1db",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/t2icorebench/gen/doc-000001-0.png": {
+  "pixels": "30722fabf31f5c9a",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/t2icorebench/gen/doc-000002-0.png": {
+  "pixels": "ec8c82105a1b511e",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/tiifbench/eval/results.jsonl": [
+  {
+   "category": "Relation",
+   "dimension": "2d_spatial_relation",
+   "doc_id": 0,
+   "evaluation": [
+    "<think>checked</think> 1",
+    "<think>checked</think> 1"
+   ],
+   "level": "basic",
+   "num_parse_failed": 2,
+   "num_questions": 3,
+   "num_requests": 2,
+   "overall_score": null,
+   "retry_request_indices": [
+    0,
+    1
+   ],
+   "variant_details": [
+    {
+     "accuracy": null,
+     "num_correct": 0,
+     "num_total": 3,
+     "parse_failed": true,
+     "sample": 0,
+     "variant": "short"
+    },
+    {
+     "accuracy": null,
+     "num_correct": 0,
+     "num_total": 3,
+     "parse_failed": true,
+     "sample": 0,
+     "variant": "long"
+    }
+   ]
+  },
+  {
+   "category": "Relation",
+   "dimension": "2d_spatial_relation",
+   "doc_id": 1,
+   "evaluation": [
+    "<think>checked</think> 5",
+    "<think>checked</think> 1"
+   ],
+   "level": "basic",
+   "num_parse_failed": 2,
+   "num_questions": 3,
+   "num_requests": 2,
+   "overall_score": null,
+   "retry_request_indices": [
+    0,
+    1
+   ],
+   "variant_details": [
+    {
+     "accuracy": null,
+     "num_correct": 0,
+     "num_total": 3,
+     "parse_failed": true,
+     "sample": 0,
+     "variant": "short"
+    },
+    {
+     "accuracy": null,
+     "num_correct": 0,
+     "num_total": 3,
+     "parse_failed": true,
+     "sample": 0,
+     "variant": "long"
+    }
+   ]
+  },
+  {
+   "category": "Relation",
+   "dimension": "2d_spatial_relation",
+   "doc_id": 2,
+   "evaluation": [
+    "<think>checked</think> 5",
+    "<think>checked</think> 5"
+   ],
+   "level": "basic",
+   "num_parse_failed": 2,
+   "num_questions": 3,
+   "num_requests": 2,
+   "overall_score": null,
+   "retry_request_indices": [
+    0,
+    1
+   ],
+   "variant_details": [
+    {
+     "accuracy": null,
+     "num_correct": 0,
+     "num_total": 3,
+     "parse_failed": true,
+     "sample": 0,
+     "variant": "short"
+    },
+    {
+     "accuracy": null,
+     "num_correct": 0,
+     "num_total": 3,
+     "parse_failed": true,
+     "sample": 0,
+     "variant": "long"
+    }
+   ]
+  }
+ ],
+ "dummy/none/tiifbench/eval/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/tiifbench/eval/summary.json": {
+  "benchmark": "tiifbench",
+  "category_scores": {
+   "Attribute": {
+    "num_dimensions": 0
+   },
+   "Attribute_Reasoning": {
+    "num_dimensions": 0
+   },
+   "Attribute_Relation": {
+    "num_dimensions": 0
+   },
+   "Real_World": {
+    "num_dimensions": 0
+   },
+   "Reasoning": {
+    "num_dimensions": 0
+   },
+   "Relation": {
+    "num_dimensions": 0
+   },
+   "Relation_Reasoning": {
+    "num_dimensions": 0
+   },
+   "Style": {
+    "num_dimensions": 0
+   },
+   "Text": {
+    "num_dimensions": 0
+   }
+  },
+  "coverage": 0.0,
+  "dimension_scores": {},
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_judge_parse_failed": 6,
+  "num_judge_requests": 6,
+  "num_missing_images": 0,
+  "num_scored": 0,
+  "overall_long": null,
+  "overall_per_variant": {},
+  "overall_score": null,
+  "overall_short": null,
+  "unrounded": {
+   "category_scores": {
+    "Attribute": {},
+    "Attribute_Reasoning": {},
+    "Attribute_Relation": {},
+    "Real_World": {},
+    "Reasoning": {},
+    "Relation": {},
+    "Relation_Reasoning": {},
+    "Style": {},
+    "Text": {}
+   },
+   "overall_per_variant": {}
+  },
+  "variant_scores": {}
+ },
+ "dummy/none/tiifbench/gen/doc-000000_p00-0.png": {
+  "pixels": "af804002863f9267",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/tiifbench/gen/doc-000000_p01-0.png": {
+  "pixels": "3854f0eaa6932704",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/tiifbench/gen/doc-000001_p00-0.png": {
+  "pixels": "7dc1e5100d4ab030",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/tiifbench/gen/doc-000001_p01-0.png": {
+  "pixels": "f981bc0de60dd1ed",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/tiifbench/gen/doc-000002_p00-0.png": {
+  "pixels": "499f4b0aed847456",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/tiifbench/gen/doc-000002_p01-0.png": {
+  "pixels": "2e38765015731f30",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/wise/eval/results.jsonl": [
+  {
+   "aesthetic_quality": null,
+   "bucket": "CULTURE",
+   "consistency": null,
+   "doc_id": 0,
+   "evaluation": [
+    "<think>checked</think> 2"
+   ],
+   "num_parse_failed": 1,
+   "num_requests": 1,
+   "overall_score": null,
+   "prompt": "Traditional food of the Mid-Autumn Festival",
+   "prompt_id": 1,
+   "realism": null,
+   "retry_request_indices": [
+    0
+   ],
+   "subcategory": "Festival"
+  },
+  {
+   "aesthetic_quality": null,
+   "bucket": "CULTURE",
+   "consistency": null,
+   "doc_id": 1,
+   "evaluation": [
+    "<think>checked</think> 4"
+   ],
+   "num_parse_failed": 1,
+   "num_requests": 1,
+   "overall_score": null,
+   "prompt": "Traditional game played during the Korean festival of Chuseok",
+   "prompt_id": 2,
+   "realism": null,
+   "retry_request_indices": [
+    0
+   ],
+   "subcategory": "Festival"
+  },
+  {
+   "aesthetic_quality": null,
+   "bucket": "CULTURE",
+   "consistency": null,
+   "doc_id": 2,
+   "evaluation": [
+    "<think>checked</think> 5"
+   ],
+   "num_parse_failed": 1,
+   "num_requests": 1,
+   "overall_score": null,
+   "prompt": "Traditional activity during Easter in Western countries",
+   "prompt_id": 3,
+   "realism": null,
+   "retry_request_indices": [
+    0
+   ],
+   "subcategory": "Festival"
+  }
+ ],
+ "dummy/none/wise/eval/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/wise/eval/summary.json": {
+  "BIOLOGY": null,
+  "CHEMISTRY": null,
+  "CULTURE": null,
+  "PHYSICS": null,
+  "SPACE": null,
+  "TIME": null,
+  "benchmark": "wise",
+  "coverage": 0.0,
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_judge_parse_failed": 3,
+  "num_judge_requests": 3,
+  "num_missing_images": 0,
+  "overall_score": null
+ },
+ "dummy/none/wise/gen/doc-000000-0.png": {
+  "pixels": "16cfe985873219c2",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/wise/gen/doc-000001-0.png": {
+  "pixels": "2d06e46fe9c594bb",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/wise/gen/doc-000002-0.png": {
+  "pixels": "671c17d209a3a14d",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "files": [
+  "dummy/none/arenat2ihard/eval/results.jsonl",
+  "dummy/none/arenat2ihard/eval/run_manifest.json",
+  "dummy/none/arenat2ihard/eval/summary.json",
+  "dummy/none/arenat2ihard/gen/doc-000000-0.png",
+  "dummy/none/arenat2ihard/gen/doc-000001-0.png",
+  "dummy/none/arenat2ihard/gen/doc-000002-0.png",
+  "dummy/none/arenat2ihard/gen/generation_manifest.json",
+  "dummy/none/arenat2ihard/model.json",
+  "dummy/none/arenat2ihard/run.log",
+  "dummy/none/commonsenset2i/eval/results.jsonl",
+  "dummy/none/commonsenset2i/eval/run_manifest.json",
+  "dummy/none/commonsenset2i/eval/summary.json",
+  "dummy/none/commonsenset2i/gen/doc-000000_p00-0.png",
+  "dummy/none/commonsenset2i/gen/doc-000000_p01-0.png",
+  "dummy/none/commonsenset2i/gen/doc-000001_p00-0.png",
+  "dummy/none/commonsenset2i/gen/doc-000001_p01-0.png",
+  "dummy/none/commonsenset2i/gen/doc-000002_p00-0.png",
+  "dummy/none/commonsenset2i/gen/doc-000002_p01-0.png",
+  "dummy/none/commonsenset2i/gen/generation_manifest.json",
+  "dummy/none/commonsenset2i/model.json",
+  "dummy/none/commonsenset2i/run.log",
+  "dummy/none/dpgbench/eval/results.jsonl",
+  "dummy/none/dpgbench/eval/run_manifest.json",
+  "dummy/none/dpgbench/eval/summary.json",
+  "dummy/none/dpgbench/gen/doc-000000-0.png",
+  "dummy/none/dpgbench/gen/doc-000001-0.png",
+  "dummy/none/dpgbench/gen/doc-000002-0.png",
+  "dummy/none/dpgbench/gen/generation_manifest.json",
+  "dummy/none/dpgbench/model.json",
+  "dummy/none/dpgbench/run.log",
+  "dummy/none/gedit/eval/results.jsonl",
+  "dummy/none/gedit/eval/run_manifest.json",
+  "dummy/none/gedit/eval/summary.json",
+  "dummy/none/gedit/gen/doc-000000-0.png",
+  "dummy/none/gedit/gen/doc-000001-0.png",
+  "dummy/none/gedit/gen/doc-000002-0.png",
+  "dummy/none/gedit/gen/generation_manifest.json",
+  "dummy/none/gedit/model.json",
+  "dummy/none/gedit/run.log",
+  "dummy/none/geneval2/eval/results.jsonl",
+  "dummy/none/geneval2/eval/run_manifest.json",
+  "dummy/none/geneval2/eval/summary.json",
+  "dummy/none/geneval2/gen/doc-000000-0.png",
+  "dummy/none/geneval2/gen/doc-000001-0.png",
+  "dummy/none/geneval2/gen/doc-000002-0.png",
+  "dummy/none/geneval2/gen/generation_manifest.json",
+  "dummy/none/geneval2/model.json",
+  "dummy/none/geneval2/run.log",
+  "dummy/none/imgedit/eval/results.jsonl",
+  "dummy/none/imgedit/eval/run_manifest.json",
+  "dummy/none/imgedit/eval/summary.json",
+  "dummy/none/imgedit/gen/doc-000000-0.png",
+  "dummy/none/imgedit/gen/doc-000001-0.png",
+  "dummy/none/imgedit/gen/doc-000002-0.png",
+  "dummy/none/imgedit/gen/generation_manifest.json",
+  "dummy/none/imgedit/model.json",
+  "dummy/none/imgedit/run.log",
+  "dummy/none/longbencht2i/eval/results.jsonl",
+  "dummy/none/longbencht2i/eval/run_manifest.json",
+  "dummy/none/longbencht2i/eval/summary.json",
+  "dummy/none/longbencht2i/gen/doc-000000-0.png",
+  "dummy/none/longbencht2i/gen/doc-000001-0.png",
+  "dummy/none/longbencht2i/gen/doc-000002-0.png",
+  "dummy/none/longbencht2i/gen/generation_manifest.json",
+  "dummy/none/longbencht2i/model.json",
+  "dummy/none/longbencht2i/run.log",
+  "dummy/none/lpdbench/eval/results.jsonl",
+  "dummy/none/lpdbench/eval/run_manifest.json",
+  "dummy/none/lpdbench/eval/summary.json",
+  "dummy/none/lpdbench/gen/doc-000000-0.png",
+  "dummy/none/lpdbench/gen/doc-000001-0.png",
+  "dummy/none/lpdbench/gen/doc-000002-0.png",
+  "dummy/none/lpdbench/gen/generation_manifest.json",
+  "dummy/none/lpdbench/model.json",
+  "dummy/none/lpdbench/run.log",
+  "dummy/none/risebench/eval/results.jsonl",
+  "dummy/none/risebench/eval/run_manifest.json",
+  "dummy/none/risebench/eval/summary.json",
+  "dummy/none/risebench/gen/doc-000000-0.png",
+  "dummy/none/risebench/gen/doc-000001-0.png",
+  "dummy/none/risebench/gen/doc-000002-0.png",
+  "dummy/none/risebench/gen/generation_manifest.json",
+  "dummy/none/risebench/model.json",
+  "dummy/none/risebench/run.log",
+  "dummy/none/sciencet2i/eval/results.jsonl",
+  "dummy/none/sciencet2i/eval/run_manifest.json",
+  "dummy/none/sciencet2i/eval/summary.json",
+  "dummy/none/sciencet2i/gen/doc-000000-0.png",
+  "dummy/none/sciencet2i/gen/doc-000001-0.png",
+  "dummy/none/sciencet2i/gen/doc-000002-0.png",
+  "dummy/none/sciencet2i/gen/generation_manifest.json",
+  "dummy/none/sciencet2i/model.json",
+  "dummy/none/sciencet2i/run.log",
+  "dummy/none/spatialgeneval/eval/results.jsonl",
+  "dummy/none/spatialgeneval/eval/run_manifest.json",
+  "dummy/none/spatialgeneval/eval/summary.json",
+  "dummy/none/spatialgeneval/gen/doc-000000-0.png",
+  "dummy/none/spatialgeneval/gen/doc-000001-0.png",
+  "dummy/none/spatialgeneval/gen/doc-000002-0.png",
+  "dummy/none/spatialgeneval/gen/generation_manifest.json",
+  "dummy/none/spatialgeneval/model.json",
+  "dummy/none/spatialgeneval/run.log",
+  "dummy/none/t2icompbench/eval/results.jsonl",
+  "dummy/none/t2icompbench/eval/run_manifest.json",
+  "dummy/none/t2icompbench/eval/summary.json",
+  "dummy/none/t2icompbench/gen/doc-000000-0.png",
+  "dummy/none/t2icompbench/gen/doc-000001-0.png",
+  "dummy/none/t2icompbench/gen/doc-000002-0.png",
+  "dummy/none/t2icompbench/gen/generation_manifest.json",
+  "dummy/none/t2icompbench/model.json",
+  "dummy/none/t2icompbench/run.log",
+  "dummy/none/t2icorebench/eval/results.jsonl",
+  "dummy/none/t2icorebench/eval/run_manifest.json",
+  "dummy/none/t2icorebench/eval/summary.json",
+  "dummy/none/t2icorebench/gen/doc-000000-0.png",
+  "dummy/none/t2icorebench/gen/doc-000001-0.png",
+  "dummy/none/t2icorebench/gen/doc-000002-0.png",
+  "dummy/none/t2icorebench/gen/generation_manifest.json",
+  "dummy/none/t2icorebench/model.json",
+  "dummy/none/t2icorebench/run.log",
+  "dummy/none/tiifbench/eval/results.jsonl",
+  "dummy/none/tiifbench/eval/run_manifest.json",
+  "dummy/none/tiifbench/eval/summary.json",
+  "dummy/none/tiifbench/gen/doc-000000_p00-0.png",
+  "dummy/none/tiifbench/gen/doc-000000_p01-0.png",
+  "dummy/none/tiifbench/gen/doc-000001_p00-0.png",
+  "dummy/none/tiifbench/gen/doc-000001_p01-0.png",
+  "dummy/none/tiifbench/gen/doc-000002_p00-0.png",
+  "dummy/none/tiifbench/gen/doc-000002_p01-0.png",
+  "dummy/none/tiifbench/gen/generation_manifest.json",
+  "dummy/none/tiifbench/model.json",
+  "dummy/none/tiifbench/run.log",
+  "dummy/none/wise/eval/results.jsonl",
+  "dummy/none/wise/eval/run_manifest.json",
+  "dummy/none/wise/eval/summary.json",
+  "dummy/none/wise/gen/doc-000000-0.png",
+  "dummy/none/wise/gen/doc-000001-0.png",
+  "dummy/none/wise/gen/doc-000002-0.png",
+  "dummy/none/wise/gen/generation_manifest.json",
+  "dummy/none/wise/model.json",
+  "dummy/none/wise/run.log"
+ ]
+}

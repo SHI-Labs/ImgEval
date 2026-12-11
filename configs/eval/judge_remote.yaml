@@ -1,0 +1,22 @@
+# Remote OpenAI-compatible judge: set base_url and model to a reachable chat endpoint.
+# For vLLM, use --generation-config vllm so model defaults do not change benchmark decoding.
+backend: remote
+
+api_pool:
+  - model: Qwen/Qwen2.5-VL-7B-Instruct
+    base_url: http://YOUR_VLLM_HOST:8000/v1
+    # null: the key is read from OPENAI_API_KEY. A server without authentication (vLLM started without --api-key)
+    # accepts any value: set EMPTY.
+    api_key: null
+    batch_size: 256  # requests in flight at once (concurrency), not a batch
+    max_retries: 3
+    request_timeout: 300
+    # Fields added to every request to this endpoint, e.g. to turn off the thinking of a Qwen3 judge served by vLLM:
+    # extra_body:
+    #   chat_template_kwargs:
+    #     enable_thinking: false
+  # Add more endpoints for load balancing across api keys/servers:
+  # - model: Qwen/Qwen2.5-VL-7B-Instruct
+  #   base_url: http://ANOTHER_HOST:8000/v1
+  #   api_key: EMPTY
+  #   batch_size: 16

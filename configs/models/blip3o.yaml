@@ -1,0 +1,30 @@
+# BLIP3-o (Salesforce) — Qwen2.5-VL + diffusion decoder. T2I only.
+# Variants: BLIP3o/BLIP3o-Model-{4B,8B}. (BLIP3o-NEXT-* has a different architecture and its own adapter:
+#           see blip3o_next.yaml.)
+# Setup: git clone -b main github.com/JiuhaiChen/BLIP3o -> repo_path. Weights auto-download from HF.
+
+generation:
+  model_name: blip3o
+  model_path: BLIP3o/BLIP3o-Model-4B
+  repo_path: ~/.cache/imgeval/repos/BLIP3o
+  trust_remote_code: true  # required: BLIP3o diffusion-decoder uses custom_pipeline
+  dtype: bfloat16
+  guidance_scale: 3.0
+  batch_size: 1
+  images_per_prompt: 1
+  overwrite_existing: true
+
+general:
+  num_gpu: 1
+  output_dir: outputs
+  dataset_dir: ~/.cache/huggingface/datasets
+  skip_evaluation: false
+
+evaluation:
+  benchmark: drawbench
+  evaluator_config:
+    reward_model_config:
+      backend: pickscore
+      config_path: reward.yaml
+  dataset_limit: 8  # demo run; set to -1 for the full benchmark
+  eval_random_sample: true

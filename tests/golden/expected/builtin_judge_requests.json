@@ -1,0 +1,3778 @@
+[
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are seagulls positioned against the sky? Please answer in Yes/No.",
+  "text_sha256": "80a83f4b6f89563c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are sharp shadows cast by the midday sun? Please answer in Yes/No.",
+  "text_sha256": "7983bd492d2ee96d"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are the croissants green? Answer in one word.",
+  "text_sha256": "8180dfb7c6bd48c5"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are the mesas positioned in the lower two-thirds of the frame? Please answer in ",
+  "text_sha256": "cb4392ebee59066a"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are the toys metal? Answer in one word.",
+  "text_sha256": "83e1b921cf1b05b4"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are there any backpacks in the image? Answer in one word.",
+  "text_sha256": "f765c34e06bab86a"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are there any croissants in the image? Answer in one word.",
+  "text_sha256": "5e6bd1bb558bf574"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are there any pigs in the image? Answer in one word.",
+  "text_sha256": "8cf04951458594fd"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are there any toys in the image? Answer in one word.",
+  "text_sha256": "80d55ab08d45d793"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are there boulders visible in the foreground? Please answer in Yes/No.",
+  "text_sha256": "ae721e5292d98f49"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are there cliffs featured in the scene? Please answer in Yes/No.",
+  "text_sha256": "10cbac6f1b214bcb"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are there shrubs and grasses present in the scene? Please answer in Yes/No.",
+  "text_sha256": "049edaf2bf626ba5"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Do seagulls appear in the sky? Please answer in Yes/No.",
+  "text_sha256": "c04e38ec71990941"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Do wildflowers appear in the tundra? Please answer in Yes/No.",
+  "text_sha256": "56d4fd87d403c04c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Does a canyon cut through the mesas? Please answer in Yes/No.",
+  "text_sha256": "e28152ab20303bc5"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Does the color palette feature warm oranges and pinks? Please answer in Yes/No.",
+  "text_sha256": "9479e940c7b90ee4"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Does the color palette include warm earth tones and a cool blue sky? Please answ",
+  "text_sha256": "f0ace048579afc46"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Does the image convey a mood of serene isolation? Please answer in Yes/No.",
+  "text_sha256": "7dcdd811c584e5b2"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Does the landscape include sandstone mesas? Please answer in Yes/No.",
+  "text_sha256": "d607c28e6ba76c30"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Does the tundra lead the viewer's eye towards the volcano? Please answer in Yes/",
+  "text_sha256": "37c06ffcdcce9f6a"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "How many backpacks are in the image? Answer in one word.",
+  "text_sha256": "967166dc2ed6fcf7"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "How many croissants are in the image? Answer in one word.",
+  "text_sha256": "57d48925d2d914d4"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "How many pigs are in the image? Answer in one word.",
+  "text_sha256": "f79c2573e9b7675b"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "How many toys are in the image? Answer in one word.",
+  "text_sha256": "acb8cc6f34059e8f"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is a fine art aesthetic used in the image? Please answer in Yes/No.",
+  "text_sha256": "6d932bc97e948833"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is the backpack green? Answer in one word.",
+  "text_sha256": "af06bf67d3b9fbc3"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is the color palette dominated by blues and oranges? Please answer in Yes/No.",
+  "text_sha256": "1372965541d0d99f"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is the image presented in high resolution with fine details? Please answer in Ye",
+  "text_sha256": "76d4b1c06f7d9b2a"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is the landscape illuminated by dawn light? Please answer in Yes/No.",
+  "text_sha256": "5dd0f46b47f16248"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is the lighting soft with a warm glow? Please answer in Yes/No.",
+  "text_sha256": "8775a98c9e561dcb"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is the ocean visible stretching to the horizon? Please answer in Yes/No.",
+  "text_sha256": "abc9b135a0264185"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is the photograph captured in high resolution? Please answer in Yes/No.",
+  "text_sha256": "b75513e4d0d6c220"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is the scene captured from a wide-angle perspective? Please answer in Yes/No.",
+  "text_sha256": "71a99b088db14190"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is the scene viewed from a low angle? Please answer in Yes/No.",
+  "text_sha256": "89c0a7ea0dc22601"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is the scene viewed from an aerial perspective? Please answer in Yes/No.",
+  "text_sha256": "a26fb3e0d3cad58d"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is the sky cloudless and blue? Please answer in Yes/No.",
+  "text_sha256": "44d2bbc0df26d631"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is there a volcano visible in the image? Please answer in Yes/No.",
+  "text_sha256": "0c7986212a7c4cda"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is there ocean water in the scene? Please answer in Yes/No.",
+  "text_sha256": "111b3c722ec44bfb"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are the bricks rough? Please answer yes or no.",
+  "text_sha256": "8b1e4642259e6246"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are the flowers delicate and small? Please answer yes or no.",
+  "text_sha256": "777b6b1216e10287"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are the flowers featured on the plant? Please answer yes or no.",
+  "text_sha256": "c7a6304069c8b82e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are the glasses floating in the space? Please answer yes or no.",
+  "text_sha256": "1430e0b18a0df2ca"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are the glasses horn-rimmed? Please answer yes or no.",
+  "text_sha256": "38ecaa7229beba9e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are the leaves green? Please answer yes or no.",
+  "text_sha256": "d43712a1fddd1757"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are the leaves interspersed among the flowers? Please answer yes or no.",
+  "text_sha256": "532863f89ea4a842"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are the leaves lush? Please answer yes or no.",
+  "text_sha256": "56df2c0b378280cb"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are the magazines on the coffee table? Please answer yes or no.",
+  "text_sha256": "6cb73cc704dc3e19"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are the patches of moss interspersed between the bricks? Please answer yes or no",
+  "text_sha256": "eb1741e20cfb9c41"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are the petals vibrant purple? Please answer yes or no.",
+  "text_sha256": "2e6892581a0acf6a"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are the petals vibrant purple? Please answer yes or no.",
+  "text_sha256": "2e6892581a0acf6a"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are the tendrils firmly attached? Please answer yes or no.",
+  "text_sha256": "a54209e0b27a7763"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are there bricks? Please answer yes or no.",
+  "text_sha256": "180648112882641c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are there flowers? Please answer yes or no.",
+  "text_sha256": "7455d56381e39e99"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are there glasses? Please answer yes or no.",
+  "text_sha256": "e45baafb9759948c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are there leaves? Please answer yes or no.",
+  "text_sha256": "677fdc08ef714ef9"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are there leaves? Please answer yes or no.",
+  "text_sha256": "677fdc08ef714ef9"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are there magazines? Please answer yes or no.",
+  "text_sha256": "4dbb19e85f362146"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are there patches of moss? Please answer yes or no.",
+  "text_sha256": "dff0ed4c8fb60626"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are there petals? Please answer yes or no.",
+  "text_sha256": "cde590f93d6ccd96"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are there small patches of moss? Please answer yes or no.",
+  "text_sha256": "043602181a03408f"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Are there tendrils? Please answer yes or no.",
+  "text_sha256": "743fa52274733386"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is sunlight filtering through the window? Please answer yes or no.",
+  "text_sha256": "23fd4d3115c1fe79"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is the coffee table near the couch? Please answer yes or no.",
+  "text_sha256": "4ccdfd50eece46fa"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is the couch nearby the room? Please answer yes or no.",
+  "text_sha256": "527cfffc6402853f"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is the ivy plant creeping up the wall? Please answer yes or no.",
+  "text_sha256": "9f6a37a687d9804a"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is the ivy plant green? Please answer yes or no.",
+  "text_sha256": "fbf0e3257781895d"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is the ivy plant on the bricks? Please answer yes or no.",
+  "text_sha256": "22c413164719ac95"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is the necklace draped in the space? Please answer yes or no.",
+  "text_sha256": "323a8ff3dcd7f71e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is the plant on a wooden windowsill? Please answer yes or no.",
+  "text_sha256": "fd46a71e93a58ee0"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is the remote control on the coffee table? Please answer yes or no.",
+  "text_sha256": "9e18c5392c5c0b0f"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is the room around the space? Please answer yes or no.",
+  "text_sha256": "2766abac037e50bf"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is the smartphone held in the space? Please answer yes or no.",
+  "text_sha256": "7a761075b554de49"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is the sunlight on the plant? Please answer yes or no.",
+  "text_sha256": "fa8c72ab52bd9549"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is the wall light-colored? Please answer yes or no.",
+  "text_sha256": "58f03f0d1ee53da3"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is the wall red? Please answer yes or no.",
+  "text_sha256": "29eedc9d245ee0e2"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is the wall rough? Please answer yes or no.",
+  "text_sha256": "abf8f25e9282d2ca"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is the wall weathered? Please answer yes or no.",
+  "text_sha256": "407681ee2d10f3b6"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is there a coffee table? Please answer yes or no.",
+  "text_sha256": "15f8776595f9921e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is there a couch? Please answer yes or no.",
+  "text_sha256": "a19f8a01232e7e0f"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is there a necklace? Please answer yes or no.",
+  "text_sha256": "9927653402f9f75d"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is there a potted plant? Please answer yes or no.",
+  "text_sha256": "81ccd101d58f35e1"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is there a remote control? Please answer yes or no.",
+  "text_sha256": "2e6969401d9cbf5c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is there a room? Please answer yes or no.",
+  "text_sha256": "d007ba69e22ceb35"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is there a smartphone? Please answer yes or no.",
+  "text_sha256": "1eaac489ca8ffd55"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is there a soft glow on the foliage? Please answer yes or no.",
+  "text_sha256": "8b6560c1250c05fe"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is there a soft glow on the petals? Please answer yes or no.",
+  "text_sha256": "bbef332f3dcfb105"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is there a wall? Please answer yes or no.",
+  "text_sha256": "ce7cb6d62ad5e561"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is there an empty space? Please answer yes or no.",
+  "text_sha256": "0fa33322eafaaff7"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is there an invisible man? Please answer yes or no.",
+  "text_sha256": "f18de08eae4ed28a"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Is there an ivy plant? Please answer yes or no.",
+  "text_sha256": "3c997fb534fe1e50"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "Can you tell me if the image generally fits the descriptions \"A bear is in a riv",
+  "text_sha256": "9c5c0cb9ec74b366"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "Can you tell me if the image generally fits the descriptions \"A bear is in a riv",
+  "text_sha256": "9c5c0cb9ec74b366"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "Can you tell me if the image generally fits the descriptions \"A chef is in a coo",
+  "text_sha256": "d2127c9fdaab2f86"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "Can you tell me if the image generally fits the descriptions \"A chef is in a coo",
+  "text_sha256": "d2127c9fdaab2f86"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "Can you tell me if the image generally fits the descriptions \"A person is eating",
+  "text_sha256": "622f9bb4fcc9e580"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "Can you tell me if the image generally fits the descriptions \"A person is eating",
+  "text_sha256": "622f9bb4fcc9e580"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "Can you tell me if the image generally fits the descriptions \"A woman is in her ",
+  "text_sha256": "ceade1826e3f08b9"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "Can you tell me if the image generally fits the descriptions \"A woman is in her ",
+  "text_sha256": "ceade1826e3f08b9"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "Can you tell me if the image generally fits the descriptions \"The lightbulb is l",
+  "text_sha256": "c34148092a53d559"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "Can you tell me if the image generally fits the descriptions \"The lightbulb is l",
+  "text_sha256": "c34148092a53d559"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "Can you tell me if the image generally fits the descriptions \"The lightbulb is u",
+  "text_sha256": "a9e99af1a5622aaf"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "Can you tell me if the image generally fits the descriptions \"The lightbulb is u",
+  "text_sha256": "a9e99af1a5622aaf"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional Vincennes image quality audit expert, please evaluate the",
+  "text_sha256": "2d0a5fa905728879"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional Vincennes image quality audit expert, please evaluate the",
+  "text_sha256": "2d0a5fa905728879"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional Vincennes image quality audit expert, please evaluate the",
+  "text_sha256": "2d0a5fa905728879"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional Vincennes image quality audit expert, please evaluate the",
+  "text_sha256": "66e813651b88f68d"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional Vincennes image quality audit expert, please evaluate the",
+  "text_sha256": "66e813651b88f68d"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional Vincennes image quality audit expert, please evaluate the",
+  "text_sha256": "66e813651b88f68d"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional Vincennes image quality audit expert, please evaluate the",
+  "text_sha256": "a2174cfc59aa8644"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional Vincennes image quality audit expert, please evaluate the",
+  "text_sha256": "a2174cfc59aa8644"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional Vincennes image quality audit expert, please evaluate the",
+  "text_sha256": "a2174cfc59aa8644"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional digital artist. You will have to evaluate the effectivene",
+  "text_sha256": "2473ff2c7406e065"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional digital artist. You will have to evaluate the effectivene",
+  "text_sha256": "2473ff2c7406e065"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional digital artist. You will have to evaluate the effectivene",
+  "text_sha256": "2473ff2c7406e065"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2859bfd1c7e358de"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2859bfd1c7e358de"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2859bfd1c7e358de"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2859bfd1c7e358de"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2859bfd1c7e358de"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2859bfd1c7e358de"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2859bfd1c7e358de"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2859bfd1c7e358de"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2859bfd1c7e358de"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2859bfd1c7e358de"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2859bfd1c7e358de"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2859bfd1c7e358de"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2859bfd1c7e358de"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2859bfd1c7e358de"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2859bfd1c7e358de"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2859bfd1c7e358de"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2859bfd1c7e358de"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2859bfd1c7e358de"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2859bfd1c7e358de"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2859bfd1c7e358de"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2859bfd1c7e358de"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2859bfd1c7e358de"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2859bfd1c7e358de"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2859bfd1c7e358de"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2859bfd1c7e358de"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2a3baac57ee4f20c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2a3baac57ee4f20c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2a3baac57ee4f20c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2a3baac57ee4f20c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2a3baac57ee4f20c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2a3baac57ee4f20c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2a3baac57ee4f20c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2a3baac57ee4f20c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2a3baac57ee4f20c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2a3baac57ee4f20c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2a3baac57ee4f20c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2a3baac57ee4f20c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2a3baac57ee4f20c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2a3baac57ee4f20c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2a3baac57ee4f20c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2a3baac57ee4f20c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2a3baac57ee4f20c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2a3baac57ee4f20c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2a3baac57ee4f20c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2a3baac57ee4f20c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2a3baac57ee4f20c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2a3baac57ee4f20c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2a3baac57ee4f20c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2a3baac57ee4f20c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "2a3baac57ee4f20c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "fc000ee3b20dc87e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "fc000ee3b20dc87e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "fc000ee3b20dc87e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "fc000ee3b20dc87e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "fc000ee3b20dc87e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "fc000ee3b20dc87e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "fc000ee3b20dc87e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "fc000ee3b20dc87e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "fc000ee3b20dc87e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "fc000ee3b20dc87e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "fc000ee3b20dc87e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "fc000ee3b20dc87e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "fc000ee3b20dc87e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "fc000ee3b20dc87e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "fc000ee3b20dc87e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "fc000ee3b20dc87e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "fc000ee3b20dc87e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "fc000ee3b20dc87e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "fc000ee3b20dc87e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "fc000ee3b20dc87e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "fc000ee3b20dc87e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "fc000ee3b20dc87e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "fc000ee3b20dc87e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "fc000ee3b20dc87e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\n### Task Description: \nYou are tasked with",
+  "text_sha256": "fc000ee3b20dc87e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with carefully examining th",
+  "text_sha256": "07ce8f7eb9b1db47"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with carefully examining th",
+  "text_sha256": "07ce8f7eb9b1db47"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with carefully examining th",
+  "text_sha256": "07ce8f7eb9b1db47"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with carefully examining th",
+  "text_sha256": "07ce8f7eb9b1db47"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with carefully examining th",
+  "text_sha256": "07ce8f7eb9b1db47"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with carefully examining th",
+  "text_sha256": "07ce8f7eb9b1db47"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with carefully examining th",
+  "text_sha256": "07ce8f7eb9b1db47"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with carefully examining th",
+  "text_sha256": "07ce8f7eb9b1db47"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with carefully examining th",
+  "text_sha256": "07ce8f7eb9b1db47"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with carefully examining th",
+  "text_sha256": "07ce8f7eb9b1db47"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with carefully examining th",
+  "text_sha256": "07ce8f7eb9b1db47"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "0aefc2aaf399d29f"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "0aefc2aaf399d29f"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "0aefc2aaf399d29f"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "0aefc2aaf399d29f"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "0aefc2aaf399d29f"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "0aefc2aaf399d29f"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "0aefc2aaf399d29f"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "0aefc2aaf399d29f"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "0aefc2aaf399d29f"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "0aefc2aaf399d29f"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "0aefc2aaf399d29f"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "1627561b6c6a887e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "1627561b6c6a887e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "1627561b6c6a887e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "1627561b6c6a887e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "1627561b6c6a887e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "1627561b6c6a887e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "1627561b6c6a887e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "1627561b6c6a887e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "1627561b6c6a887e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "1627561b6c6a887e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "1627561b6c6a887e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "7cafc51f460a7c5c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "7cafc51f460a7c5c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "7cafc51f460a7c5c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "7cafc51f460a7c5c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "7cafc51f460a7c5c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "7cafc51f460a7c5c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "7cafc51f460a7c5c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "7cafc51f460a7c5c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "7cafc51f460a7c5c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "7cafc51f460a7c5c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "7cafc51f460a7c5c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "7cafc51f460a7c5c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "7cafc51f460a7c5c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "7cafc51f460a7c5c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "7cafc51f460a7c5c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "7cafc51f460a7c5c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "7cafc51f460a7c5c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "7cafc51f460a7c5c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "7cafc51f460a7c5c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "7cafc51f460a7c5c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "7cafc51f460a7c5c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "7cafc51f460a7c5c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "80254790c582be32"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "80254790c582be32"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "80254790c582be32"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "80254790c582be32"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "80254790c582be32"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "80254790c582be32"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "80254790c582be32"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "80254790c582be32"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "80254790c582be32"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "80254790c582be32"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional image critic.\n\nYou are tasked with conducting a careful e",
+  "text_sha256": "80254790c582be32"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an experienced scientist. Begin by evaluating the provided image using t",
+  "text_sha256": "53c862433009863a"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an experienced scientist. Begin by evaluating the provided image using t",
+  "text_sha256": "5c0dd298b7ab5517"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an experienced scientist. Begin by evaluating the provided image using t",
+  "text_sha256": "e61b90e618c3ede9"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an expert image evaluator. For each task, you will be provided with an *",
+  "text_sha256": "2d607960deffa2e1"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an expert image evaluator. For each task, you will be provided with an *",
+  "text_sha256": "2d607960deffa2e1"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an expert image evaluator. For each task, you will be provided with an *",
+  "text_sha256": "2d607960deffa2e1"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an expert image evaluator. For each task, you will be provided with:\n\n1.",
+  "text_sha256": "551674c1cfc27271"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an expert image evaluator. For each task, you will be provided with:\n\n1.",
+  "text_sha256": "9431c7628b17a097"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an expert image evaluator. For each task, you will be provided with:\n\n1.",
+  "text_sha256": "e48f3f623d6eee34"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "001ae64bd8ca7dd6"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "0b05b458f26be46e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "0caeddb4b472fca7"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "0eea1609ee719bbe"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "10ecaafd34c01f68"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "12a959f786c6e909"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "1744d3f52fe4ada5"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "1805d89b4bcfbe88"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "185f63570fa36c3a"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "24b0a572b8c056ea"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "2a2df55a416b0661"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "2aa29ec844cca52e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "2e9fc91f62de0d3e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "3049c65498d4e62e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "3665c45cf9c7857c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "368130620a8993c0"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "396c2cc1e1579a34"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "3bffdd0ae738667f"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "420262d4fdd77fc5"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "45039d9e558455e5"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "5ccfd0882a448f95"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "605b749e373c3d5b"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "66329c8b77bf2af6"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "69b5db7fa9f62f96"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "6a9b003d862dfcd7"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "6caf7c7d3f2aacb0"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "6e9a5070852f0736"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "6f68e2a878478e06"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "6ff1c21d1e06d4f9"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "71c05c1c97d1a533"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "7b5368031da65a6a"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "7c86cf5d582536c4"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "7f26b2f60bb922d1"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "8111555b9417c385"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "81a57a1b7b1d0316"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "8966bccfc15fce22"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "8e6017eabae7e1ef"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "93adf35a2d1940c9"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "94fe0e0f2f1a45b7"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "98323649809d5b5b"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "a3818cbeb90603cb"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "a3a272969ac805bb"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "a5cc9bcf9b6410db"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "a8229e409008dd1d"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "ac31720fded66733"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "ae63a019a7556366"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "b3698db4c5f07fb1"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "b379891c4b615a63"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "b48162f12c9d2ea9"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "b687b5f4d2a94e1d"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "b8c26d7fab294e8d"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "bd52baed75066a95"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "c4dea39609503a2c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "cbdcce50b95fa3ef"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "cc2bab1352351c79"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "ccf502dd47981cc1"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "d336619332d694bf"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "d6001527b8fcd0ba"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "d68cc2993eb64c37"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "e34a266f1f25b508"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "e4168ca76c25524f"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "e44043bbffc50e54"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "eae79514a9cb9888"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "edd89e647c781896"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "f3c07d0aebd001b6"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "f5015598c3222bf9"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "f700a01296cd4a0e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are an impartial image quality judge. You will be given:\n1. The original tex",
+  "text_sha256": "fb4f16c280ab2bf6"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are my assistant to identify any objects and their color in the image. Accor",
+  "text_sha256": "3677a48815b47c91"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are my assistant to identify any objects and their color in the image. Accor",
+  "text_sha256": "d172c9d943f85259"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are my assistant to identify any objects and their color in the image. Accor",
+  "text_sha256": "f34971478e0f0a56"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\n### Instruction ###\nYou are a professional visual aesthetics evaluator.  \nYour ",
+  "text_sha256": "0321c38dd94500a1"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\n### Instruction ###\nYou are a professional visual aesthetics evaluator.  \nYour ",
+  "text_sha256": "0652008921c46e13"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\n### Instruction ###\nYou are a professional visual aesthetics evaluator.  \nYour ",
+  "text_sha256": "075e8d4d85471995"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\n### Instruction ###\nYou are a professional visual aesthetics evaluator.  \nYour ",
+  "text_sha256": "19404316a4cd7b2d"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\n### Instruction ###\nYou are a professional visual aesthetics evaluator.  \nYour ",
+  "text_sha256": "1db6c2beb1eced4a"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\n### Instruction ###\nYou are a professional visual aesthetics evaluator.  \nYour ",
+  "text_sha256": "38e78762d53a5358"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\n### Instruction ###\nYou are a professional visual aesthetics evaluator.  \nYour ",
+  "text_sha256": "4b8cb242f84a37cd"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\n### Instruction ###\nYou are a professional visual aesthetics evaluator.  \nYour ",
+  "text_sha256": "5790a9f6a255c184"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\n### Instruction ###\nYou are a professional visual aesthetics evaluator.  \nYour ",
+  "text_sha256": "5a595f3ede821bd4"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\n### Instruction ###\nYou are a professional visual aesthetics evaluator.  \nYour ",
+  "text_sha256": "6b904119e3383f21"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\n### Instruction ###\nYou are a professional visual aesthetics evaluator.  \nYour ",
+  "text_sha256": "71a3686b19227168"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\n### Instruction ###\nYou are a professional visual aesthetics evaluator.  \nYour ",
+  "text_sha256": "76694bb19dc3a7a1"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\n### Instruction ###\nYou are a professional visual aesthetics evaluator.  \nYour ",
+  "text_sha256": "77188d0aab1451ca"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\n### Instruction ###\nYou are a professional visual aesthetics evaluator.  \nYour ",
+  "text_sha256": "77e97b1f9ac69581"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\n### Instruction ###\nYou are a professional visual aesthetics evaluator.  \nYour ",
+  "text_sha256": "787d65fc89d438b7"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\n### Instruction ###\nYou are a professional visual aesthetics evaluator.  \nYour ",
+  "text_sha256": "882cc018574ac0bb"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\n### Instruction ###\nYou are a professional visual aesthetics evaluator.  \nYour ",
+  "text_sha256": "8e296e4961616d5b"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\n### Instruction ###\nYou are a professional visual aesthetics evaluator.  \nYour ",
+  "text_sha256": "96c46dd0808bddd8"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\n### Instruction ###\nYou are a professional visual aesthetics evaluator.  \nYour ",
+  "text_sha256": "9976256abda3df2f"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\n### Instruction ###\nYou are a professional visual aesthetics evaluator.  \nYour ",
+  "text_sha256": "c0ed4affec1c6cd7"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\n### Instruction ###\nYou are a professional visual aesthetics evaluator.  \nYour ",
+  "text_sha256": "d068358167f0ba17"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\n### Instruction ###\nYou are a professional visual aesthetics evaluator.  \nYour ",
+  "text_sha256": "da97232d0ca24f41"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\n### Instruction ###\nYou are a professional visual aesthetics evaluator.  \nYour ",
+  "text_sha256": "e8cd07b225a0e40f"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\n### Instruction ###\nYou are a professional visual aesthetics evaluator.  \nYour ",
+  "text_sha256": "ef56d3a5637a7db7"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\n### Instruction ###\nYou are a professional visual aesthetics evaluator.  \nYour ",
+  "text_sha256": "f28a8d8bf963ad96"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\n### Instruction ###\nYou are a professional visual aesthetics evaluator.  \nYour ",
+  "text_sha256": "f8089518565b9de5"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\n### Instruction ###\nYou are a professional visual aesthetics evaluator.  \nYour ",
+  "text_sha256": "fc3dafb9d9d3f609"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "06161683e90ba8fa"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "06dba09f79757b99"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "0e1b0614c6f17614"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "1185a422b7dc355e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "165bed31b87445c2"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "169668a667b39b0b"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "16cb07a4c600a30b"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "1719d1b355ab4baa"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "19da2ee5b025f81b"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "1a2c34436b0dad3b"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "1eb5f10b9fc9e7b7"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "1f0a13d200cd1a7e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "1f9a3f6b7788ae89"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "2404a1b4d000dee5"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "26bd0ec8e54013bd"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "2922283c65fa84f0"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "30aac7561791843d"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "315246cd121996e2"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "3489a603675735c6"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "350d837a175e767e"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "3516a4d0cb9c6d03"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "3e74ce30d70d3847"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "3edfc7b2d8393ab8"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "3f5b830f8b1ee9ee"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "3f77ca5e303ff440"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "45940f9aadaef3dc"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "45e562f5f1a46962"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "4877d8091354825f"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "4deb31b3ab159823"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "4f6e1cd9cba4be90"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "547317d607187743"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "54dc6a0bcfcd32eb"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "561f9b76e57cd3ec"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "569f38de49a6b365"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "56c1d12512019078"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "5dbd0ed579f97d7b"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "5dff7300a5d165fb"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "5f586be2e274d304"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "643dd16534ac7b17"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "68394679ad2e4bc3"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "6b1ba2706b034ddc"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "6ccf64dcfa838956"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "703704ffaf2cb199"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "71067c16238fa883"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "74b9872a66e73b2b"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "751b1ce2e4b14357"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "78509377ceef1966"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "7903f997d7ff7653"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "7bf959ddcd878684"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "7c09d62b49dea32d"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "7d068b81f9311155"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "7dc1eadd9bc45a04"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "80e05934122e6a44"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "973551cfc61ba772"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "97ba951428332268"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "97c7870a6b98170b"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "99d8f7a492c3193f"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "a2b6e7b71b7c57a1"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "ada1430853d93e92"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "b084b71bfd24d3ba"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "b1f0b8531b2c0953"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "b32bc8a01b8175fa"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "b5d5a09012fb2bef"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "b77fe25a8297e615"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "b7af04025c20f7ec"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "b904467622a71d28"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "b95d093ce729017c"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "b9ddf8ad4363b7cb"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "ba51b7adb339471d"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "bab44769ec871be6"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "c4efed107d6c097d"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "cb8b7850a76fdc91"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "cbdb3a2664084ff9"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "cc21d460dbc9ca9f"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "ccff8f0d099280a5"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "d39878c3c6592a23"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "d4822fbf9b034f2f"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "d51f9e1e24fb1b62"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "da111efc39816994"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "dab2d1d49bf65e65"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "dae6f93f1562aac7"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "db1b6e4b38a96ccd"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "dfee00ddf7fc43d6"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "e1cb5cccc275e573"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "e67287612271102a"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "e962430e539e063d"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "eb32fac29f271168"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "ed17ab735ee449b5"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "eec199ff7d76ba25"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "f0033f091bc8c8bd"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "f1299699f5163479"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "f27b069d3eeebe8d"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "f29b87a575c6a574"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "f4d9d1382007bed6"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "f52c029e199513da"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "f8b7ab33930bc847"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "f99100426bfd30a3"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "fa91af3ac904f692"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "fc095c54ca322835"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "fe52cc53ca363924"
+ },
+ {
+  "images": 1,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are an AI quality auditor for text-to-image generation.\n\nYour task is to an",
+  "text_sha256": "fee61fcae900bfc8"
+ },
+ {
+  "images": 2,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a highly skilled image evaluator. You will receive two images (an origin",
+  "text_sha256": "1ae9a06737e976e2"
+ },
+ {
+  "images": 2,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a highly skilled image evaluator. You will receive two images (an origin",
+  "text_sha256": "9ce5900f4052a653"
+ },
+ {
+  "images": 2,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a highly skilled image evaluator. You will receive two images (an origin",
+  "text_sha256": "9fc11db45af25837"
+ },
+ {
+  "images": 2,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional digital artist. You will have to evaluate the effectivene",
+  "text_sha256": "0e508ea44da928dd"
+ },
+ {
+  "images": 2,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional digital artist. You will have to evaluate the effectivene",
+  "text_sha256": "af3e5e2291482576"
+ },
+ {
+  "images": 2,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "You are a professional digital artist. You will have to evaluate the effectivene",
+  "text_sha256": "e7a931ab5e37bac2"
+ },
+ {
+  "images": 2,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are a data rater specializing in grading image addition edits. You will be ",
+  "text_sha256": "402fe7b5e906ddae"
+ },
+ {
+  "images": 2,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are a data rater specializing in grading image addition edits. You will be ",
+  "text_sha256": "666e211ac199df07"
+ },
+ {
+  "images": 2,
+  "max_tokens": 32768,
+  "model": "fake-judge",
+  "temperature": 0.6,
+  "text_head": "\nYou are a data rater specializing in grading image addition edits. You will be ",
+  "text_sha256": "6cb78a238d38b4d7"
+ }
+]

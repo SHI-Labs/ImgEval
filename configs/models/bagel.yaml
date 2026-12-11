@@ -1,0 +1,47 @@
+# BAGEL (ByteDance, Apache-2.0) — 7B MoT unified T2I + edit + understanding.
+# Variant: ByteDance-Seed/BAGEL-7B-MoT. `think: true` adds a reasoning pass before the image.
+# Edit requests always run with upstream's edit settings (cfg_img_scale 2.0, cfg_interval [0.0, 1.0],
+# cfg_renorm_type text_channel) at the source image's size, whatever the keys below say.
+# device_map: single loads the model on one GPU; auto spreads it over the GPUs one process sees (num_gpu: 1 and
+# several visible GPUs), for GPUs too small to hold it alone: about 28 GiB of weights in bfloat16, with 8 GiB of the
+# first GPU and 3 GiB of every other GPU kept free for generation; what does not fit is offloaded to disk (slow),
+# into a directory of the run's own under ~/.cache/img_eval/offload/bagel that is removed when the run ends.
+# Setup: clone github.com/ByteDance-Seed/Bagel -> repo_path; download BAGEL-7B-MoT weights -> model_path.
+
+generation:
+  model_name: bagel
+  model_path: ~/.cache/imgeval/repos/BAGEL-7B-MoT
+  repo_path: ~/.cache/imgeval/repos/Bagel
+  dtype: bfloat16
+  device_map: single
+  width: 1024
+  height: 1024
+  num_timesteps: 50
+  cfg_text_scale: 4.0
+  cfg_img_scale: 1.0
+  cfg_interval: [0.4, 1.0]
+  timestep_shift: 3.0
+  cfg_renorm_min: 0.0
+  cfg_renorm_type: global
+  think: false
+  max_think_token_n: 1024
+  do_sample: false
+  text_temperature: 0.3
+  batch_size: 1
+  images_per_prompt: 1
+  overwrite_existing: true
+
+general:
+  num_gpu: 1
+  output_dir: outputs
+  dataset_dir: ~/.cache/huggingface/datasets
+  skip_evaluation: false
+
+evaluation:
+  benchmark: drawbench
+  evaluator_config:
+    reward_model_config:
+      backend: pickscore
+      config_path: reward.yaml
+  dataset_limit: 8  # demo run; set to -1 for the full benchmark
+  eval_random_sample: true

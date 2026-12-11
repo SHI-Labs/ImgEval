@@ -1,0 +1,27 @@
+backend: local
+
+api:
+  model: CodeGoat24/UnifiedReward-2.0-qwen3vl-8b
+  base_url: null
+  api_key: null
+  batch_size: 64  # requests in flight at once (concurrency), not a batch
+  max_retries: 3
+  request_timeout: 300
+
+vllm:
+  startup_timeout_s: 600
+  startup_poll_interval_s: 1.0
+  serve_config:
+    model: CodeGoat24/UnifiedReward-2.0-qwen3vl-8b
+    host: 127.0.0.1  # no port: a free one is picked at each start, so runs never compete for it
+    tensor-parallel-size: 1
+    data-parallel-size: 1
+    data-parallel-backend: mp
+    dtype: auto
+    trust-remote-code: true
+    # Leave headroom for vLLM's vision encoder with many image requests in flight.
+    gpu-memory-utilization: 0.8
+    max-model-len: 16384
+    max-num-seqs: 64  # At least api.batch_size; also sizes vLLM startup warm-up memory.
+    enable-prefix-caching: true
+    enable-log-requests: false

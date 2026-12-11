@@ -1,0 +1,32 @@
+# Lumina-Image 2.0 (Alpha-VLLM, Apache-2.0) — 2.6B Next-DiT T2I.
+# Variants: Alpha-VLLM/Lumina-Image-2.0 (default);
+#           Alpha-VLLM/Lumina-Next-SFT-diffusers (predecessor, diffusers-compatible).
+
+generation:
+  model_name: lumina_2
+  model_path: Alpha-VLLM/Lumina-Image-2.0
+  dtype: bfloat16
+  width: 1024
+  height: 1024
+  num_inference_steps: 50
+  guidance_scale: 4.0
+  cfg_trunc_ratio: 0.25
+  cfg_normalization: True
+  batch_size: 8
+  images_per_prompt: 1
+  overwrite_existing: true
+
+general:
+  num_gpu: 1
+  output_dir: outputs
+  dataset_dir: ~/.cache/huggingface/datasets
+  skip_evaluation: false
+
+evaluation:
+  benchmark: drawbench
+  evaluator_config:
+    reward_model_config:
+      backend: pickscore
+      config_path: reward.yaml
+  dataset_limit: 8  # demo run; set to -1 for the full benchmark
+  eval_random_sample: true

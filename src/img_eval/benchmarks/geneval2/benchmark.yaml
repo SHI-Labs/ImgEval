@@ -1,0 +1,25 @@
+benchmark: geneval2
+task_type: t2i
+reward_group_by:
+  - atom_count
+
+# Scores one image per prompt; use eval_random_sample: true when generating more.
+judge_images_per_prompt: 1
+
+dataset:
+  path: shi-labs/GenEval2
+  split: test
+  kwargs:
+    revision: f54cd910012a5476120ed82706fac964689eda9f
+
+doc_to_generation_plan: !function utils.doc_to_generation_plan
+process_request: !function utils.process_request
+process_results: !function utils.process_results
+aggregate_results: !function utils.aggregate_results
+
+benchmark_args:
+  temperature: 0.0
+  # Soft-TIFA scores the first token's logprobs: the answer must be that token, so the judge must not think first.
+  # The benchmark fails when half of the replies or more start with something else.
+  max_tokens: 1
+  top_logprobs: 20

@@ -1,0 +1,23 @@
+# CPU-only deps for CI and fast local tests; GPU runtimes and optional adapter packages are omitted.
+# Plugin discovery skips unavailable adapters; tests use dummy CPU backends.
+# Install: python -m pip install -r requirements-ci.txt && python -m pip install -e . --no-deps
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.4.0
+torchvision
+PyYAML>=6.0.2
+pydantic>=2.9.2
+requests>=2.32.3
+openai>=1.40.0
+httpx>=0.23.0
+Pillow>=10.4.0
+tqdm>=4.66.4
+datasets>=2.20.0
+accelerate>=0.34.0
+diffusers==0.43.0
+transformers>=5.19,<5.20
+peft>=0.13.0
+sentencepiece>=0.2.0,<0.2.3
+timm>=1.0.0
+open-clip-torch>=2.30.0  # clipscore reward, imported when launch configs are validated
+pytest>=8.3.3,<9
+ruff>=0.11.0,<0.13

@@ -1,0 +1,13 @@
+# ProbScore against a server that is already running, started with the settings of probscore/local.yaml:
+#   vllm serve Qwen/Qwen3.5-9B --host 127.0.0.1 --port 8080 --gpu-memory-utilization 0.85 \
+#     --max-model-len 32768 --max-num-seqs 512 --enable-prefix-caching --reasoning-parser qwen3
+# Scores depend on the model served.
+backend: remote
+
+api:
+  model: Qwen/Qwen3.5-9B  # the name the server serves the model under
+  base_url: http://127.0.0.1:8080/v1
+  api_key: EMPTY  # a vLLM server started without --api-key accepts any key; null reads OPENAI_API_KEY
+  batch_size: 128  # requests in flight at once (concurrency), not a batch
+  max_retries: 3
+  request_timeout: 300

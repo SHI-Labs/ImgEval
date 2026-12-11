@@ -1,0 +1,21 @@
+benchmark: dpgbench
+task_type: t2i
+
+# Official evaluation averages a 2x2 grid of up to four images; use eval_random_sample for more.
+judge_images_per_prompt: 4
+
+dataset:
+  path: shi-labs/DPG-Bench
+  split: test
+  kwargs:
+    revision: f7f1626d7a5f0a4dc062c3d9715959325d5039bd  # questions carry the official tuple; prompts/*.txt prompts
+
+doc_to_generation_plan: !function utils.doc_to_generation_plan
+process_request: !function utils.process_request
+process_results: !function utils.process_results
+aggregate_results: !function utils.aggregate_results
+
+# Official mPLUG VQA uses beam search; judge sampling settings here are configurable.
+benchmark_args:
+  temperature: 0.0
+  max_tokens: 32768  # allows reasoning while bounding runaway replies

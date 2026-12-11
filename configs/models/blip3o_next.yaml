@@ -1,0 +1,34 @@
+# BLIP3o-NEXT (Salesforce, Apache-2.0) — 3B Qwen3 AR + SANA-VAE diffusion decoder. T2I.
+# Variants: BLIP3o/BLIP3o-NEXT-{Pretrain,SFT,GRPO-Geneval,GRPO-TexT}-3B.
+# Setup: git clone -b BLIP3o-NEXT github.com/JiuhaiChen/BLIP3o -> repo_path. Weights auto-download from HF.
+
+generation:
+  model_name: blip3o_next
+  model_path: BLIP3o/BLIP3o-NEXT-SFT-3B
+  repo_path: ~/.cache/imgeval/repos/BLIP3o-NEXT
+  dtype: bfloat16
+  scale: 0
+  seq_len: 729
+  top_p: 0.95
+  top_k: 1200
+  temperature: 1.0
+  guidance_scale: 2.0
+  num_inference_steps: 30
+  batch_size: 1
+  images_per_prompt: 1
+  overwrite_existing: true
+
+general:
+  num_gpu: 1
+  output_dir: outputs
+  dataset_dir: ~/.cache/huggingface/datasets
+  skip_evaluation: false
+
+evaluation:
+  benchmark: drawbench
+  evaluator_config:
+    reward_model_config:
+      backend: pickscore
+      config_path: reward.yaml
+  dataset_limit: 8  # demo run; set to -1 for the full benchmark
+  eval_random_sample: true

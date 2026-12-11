@@ -1,0 +1,44 @@
+# OmniGen v1 (Shitao, MIT) + v2 (OmniGen2, Apache-2.0) — unified T2I + edit + in-context.
+# Variants: Shitao/OmniGen-v1-diffusers (default v1, T2I);
+#           OmniGen2/OmniGen2 (v2 base, T2I + edit);
+#           OmniGen2/OmniGen2-EditScore7B{,-v1.1} (LoRA on v2, edit-tuned);
+#           OmniGen2/OmniGen2-RL (LoRA on v2, RL-tuned).
+# v2 requires repo_path = clone of github.com/VectorSpaceLab/OmniGen2.
+# v2 runs torch.nn.RMSNorm, the path upstream takes where triton is not installed, and not upstream's Triton RMSNorm:
+# that kernel picks its configuration by timing, so the same config and seed would draw one of several image sets.
+# Without flash-attn (its wheel is for Python 3.12 on Linux) v2 runs upstream's plain torch attention processor and
+# SwiGLU: the run logs a WARNING that names them, and the images differ from those drawn with flash-attn.
+# v1 reads guidance_scale, img_guidance_scale and max_input_image_size. v2 does not (a WARNING at model build names
+# the ones left set): it reads text_guidance_scale and image_guidance_scale (its pipeline's defaults when unset) and
+# negative_prompt (default: "blurry, low quality, text, watermark").
+
+generation:
+  model_name: omnigen
+  model_path: Shitao/OmniGen-v1-diffusers
+  repo_path: ~/.cache/imgeval/repos/OmniGen2
+  trust_remote_code: true  # required for v2 variants (OmniGen2/*) loading custom transformer
+  dtype: bfloat16
+  width: 1024
+  height: 1024
+  num_inference_steps: 50
+  guidance_scale: 2.5
+  img_guidance_scale: 1.6
+  max_input_image_size: 1024
+  batch_size: 1
+  images_per_prompt: 1
+  overwrite_existing: true
+
+general:
+  num_gpu: 1
+  output_dir: outputs
+  dataset_dir: ~/.cache/huggingface/datasets
+  skip_evaluation: false
+
+evaluation:
+  benchmark: drawbench
+  evaluator_config:
+    reward_model_config:
+      backend: pickscore
+      config_path: reward.yaml
+  dataset_limit: 8  # demo run; set to -1 for the full benchmark
+  eval_random_sample: true

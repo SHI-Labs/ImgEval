@@ -1,0 +1,166 @@
+[build-system]
+# setuptools 77 is the first release that reads the SPDX `license` expression and `license-files` below (PEP 639).
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "img-eval"
+# The version is written once, in src/img_eval/version.py ([tool.setuptools.dynamic] below reads it).
+dynamic = ["version"]
+description = "A unified framework for evaluating text-to-image and image-editing models"
+readme = "README.md"
+requires-python = ">=3.11"
+# Apache-2.0 covers img_eval's own code; THIRD_PARTY_NOTICES.md lists what comes from other projects.
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "THIRD_PARTY_NOTICES.md"]
+authors = [
+  { name = "ImgEval Maintainers" }
+]
+dependencies = [
+  # --- Config / IO / API ---
+  "PyYAML>=6.0.2",
+  "pydantic>=2.9.2",
+  "requests>=2.32.3",
+  "openai>=1.40.0",
+  "httpx>=0.23.0",             # imported directly (image downloads of API models, the judge client's limits)
+  "Pillow>=10.4.0",
+  "tqdm>=4.66.4",
+  "datasets>=2.20.0",
+  # Imported directly by img_eval (benchmark hooks, adapters, reward backends). diffusers requires all four, as do
+  # most packages here, and they decide the versions: no bounds of their own.
+  "numpy",
+  "huggingface_hub",
+  "safetensors",
+  "filelock",
+  # --- Generation core ---
+  "torch>=2.4.0",
+  "accelerate>=0.34.0",
+  # Diffusers 0.43 includes all built-in pipelines (the FLUX.3 and MiniMax-H3-Image modular pipelines need 0.43).
+  "diffusers==0.43.0",
+  # The range is the tested one: 5.19 is the only minor the adapters, the reward backends and the local judge were
+  # run on. From 5.23, vLLM 0.26 cannot start a Qwen3.5 judge: processors reject the image placeholder it sends
+  # without an image.
+  "transformers>=5.19,<5.20",
+  "peft>=0.13.0",             # LoRA loading (z_image LoRA, OmniGen2-EditScore7B, ...)
+  # sentencepiece: hunyuan and pixart ship their T5 tokenizer as a SentencePiece model only (`spiece.model`, read by
+  # transformers), kolors its ChatGLM tokenizer (diffusers' pipelines/kolors/tokenizer.py). 0.2.3 needs
+  # protobuf >= 7.36, which vLLM's dependencies exclude: those tokenizers then fail to load.
+  "sentencepiece>=0.2.0,<0.2.3",
+  # --- Per-adapter deps (kept in base so every built-in adapter works out of the box). img_eval imports none of
+  # them: the code an adapter runs does, at the file named here (a path in the model's repository, which
+  # configs/models/<adapter>.yaml names). ---
+  # einops: bagel (modeling/autoencoder.py), blip3o (blip3o/model/multimodal_encoder/eva_clip/eva_vit.py),
+  # blip3o_next (tok/ta_tok.py), deepgen (deepgen_pipeline.py), emu35 (src/vision_tokenizer/modules/vqvae/quantize.py),
+  # infinity (infinity/models/bsq_vae/flux_vqgan.py), janus_pro (janus/models/modeling_vlm.py), show_o2
+  # (show-o2/models/wan21_vae.py), step1x_edit (inference.py); HiDream-O1-Image (models/pipeline.py) and OmniGen2
+  # (omnigen2/models/transformers/repo.py), the variants of hidream and omnigen.
+  "einops>=0.7.0",
+  # timm: blip3o (blip3o/model/multimodal_encoder/eva_clip/eva_vit.py), infinity (infinity/models/__init__.py),
+  # janus_pro (janus/models/siglip_vit.py), show_o2 (show-o2/models/modules.py; timm.layers needs timm 1.x).
+  "timm>=1.0.0",
+  # torchvision: bagel (data/transforms.py), blip3o (blip3o/model/multimodal_encoder/dev_eva_clip/eva_vit.py),
+  # blip3o_next (tok/ta_tok.py), infinity (tools/run_infinity.py), janus_pro (janus/models/clip_encoder.py), llada
+  # (decoder/decode.py), step1x_edit (inference.py) and HiDream-O1-Image (models/pipeline.py). torch decides its
+  # version: no bound of its own.
+  "torchvision",
+  "torchdiffeq>=0.2.5",       # llada (decoder/transport/integrators.py), show_o2 (show-o2/transport/integrators.py)
+  "omegaconf>=2.3.0",         # emu35 (src/vision_tokenizer/__init__.py)
+  "attrdict>=2.0.1",          # Janus-Pro
+  "imageio>=2.34.0",          # infinity (infinity/models/bsq_vae/flux_vqgan.py)
+  "xfuser>=0.4.0",            # step1x_edit (inference.py, modules/multigpu.py)
+  "liger-kernel>=0.4.0",      # step1x_edit (modules/layers.py: LigerRMSNormFunction)
+  "qwen-vl-utils>=0.0.10",    # step1x_edit (modules/conditioner.py)
+  "open-clip-torch>=2.30.0",  # BLIP3-o (EVA-CLIP); also CLIPScore reward backend
+  "ftfy>=6.0.0",              # blip3o (blip3o/model/multimodal_encoder/dev_eva_clip/eva_clip/tokenizer.py)
+  # easydict: blip3o_next. No file imports it: the TA-Tok checkpoint (ta_tok.pth) is a pickle that holds an EasyDict.
+  "easydict>=1.10",
+  # --- vLLM local judge backend (in base so the default install can run all benchmarks
+  # with the local MLLM judge out of the box) ---
+  # vLLM 0.27+ pins torch 2.13, incompatible with the flash-attn wheel below (torch 2.10/2.11).
+  "vllm>=0.21.0,<0.27",
+  # --- DreamSim reward backend (in base; deps are subset of base + scipy) ---
+  "dreamsim>=0.2.0",
+  # --- Tokenizer and adapter support ---
+  # protobuf: transformers loads a SentencePiece-only tokenizer through it (hunyuan, pixart) and requires it only in
+  # its `sentencepiece` extra.
+  "protobuf>=4.0.0",
+  # cv2: bagel (data/transforms.py), infinity (tools/run_infinity.py). Headless avoids conflicting opencv-python
+  # installations.
+  "opencv-python-headless>=4.5.0",
+  # ipython: ming_lite (Ming_Uni/MingUniInference.py and modeling_qwen2_native.py have `from IPython import embed`).
+  "ipython>=8.0.0",
+  # pytz: infinity (infinity/utils/dist.py and misc.py import it at module load).
+  "pytz>=2023.3",
+  # flash-attn: bagel (modeling/bagel/qwen2_navit.py, siglip_navit.py), infinity (infinity/models/basic.py), llada
+  # (decoder/decoder_model.py), step1x_edit (modules/attention.py) and HiDream-O1-Image
+  # (models/qwen3_vl_transformers.py) fail without it. deepgen (deepgen_pipeline.py) and OmniGen2
+  # (omnigen2/models/attention_processor.py) then run on another attention implementation, say so in a WARNING, and
+  # draw other images. This wheel supports Linux, Python 3.12, CUDA 12 and torch 2.10/2.11. On other platforms pip
+  # skips it; those adapters need a compatible flash-attn installation.
+  "flash-attn @ https://github.com/Dao-AILab/flash-attention/releases/download/v2.8.1/flash_attn-2.8.1+cu12torch2.10cxx11abiTRUE-cp312-cp312-linux_x86_64.whl ; sys_platform == 'linux' and python_version == '3.12'",
+]
+
+[project.optional-dependencies]
+# Reward extras: other backends use base dependencies. HPSv3 adds deepspeed, opencv-python and trl;
+# ImageReward's upstream version pins conflict with base.
+reward-hpsv3 = [
+  "hpsv3 @ git+https://github.com/MizzenAI/HPSv3.git@ad33a29d5896fe46ae74f9865444d6adbadbc750",
+  # hpsv3 imports these at module level without declaring them (hpsv3/model/qwen2vl_trainer.py).
+  "matplotlib",
+  "tensorboard",
+]
+# ImageReward's runtime deps. The image-reward package itself goes in with --no-deps (README): it pins
+# timm==0.6.13 and transformers 4.27, which conflict with base; img_eval patches it to run on base's
+# transformers 5 / timm 1.x. setuptools<81 keeps pkg_resources, which OpenAI's clip imports.
+reward-imagereward = [
+  "fairscale==0.4.13",
+  "openai-clip",
+  "setuptools<81",
+]
+
+# --- Dev tools ---
+dev = [
+  "pytest>=8.3.3,<9",
+  "ruff>=0.11.0,<0.13",
+]
+# Convenience: dev tools + HPSv3. Excludes reward-imagereward (it needs a second, --no-deps install).
+full = [
+  "img-eval[dev,reward-hpsv3]",
+]
+
+[project.scripts]
+img_eval = "img_eval.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.dynamic]
+version = {attr = "img_eval.version.__version__"}
+
+[tool.setuptools.packages.find]
+# Every directory under src/img_eval is packaged. A benchmark directory (benchmark.yaml + utils.py, no __init__.py)
+# is found as a namespace package, so a new benchmark needs no entry here.
+where = ["src"]
+include = ["img_eval*"]
+
+[tool.setuptools.package-data]
+# Non-Python files that ship in a wheel: each benchmark's benchmark.yaml and any data file kept beside it.
+"*" = ["*.yaml", "*.jsonl"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+markers = [
+  "real_e2e: real end-to-end test that downloads heavy models and datasets",
+  "benchmark_data: golden runs over the built-in benchmark datasets (needs IMG_EVAL_TEST_DATASET_DIR)",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
+# UP038 is deprecated upstream; union types in isinstance are slower.
+ignore = ["UP038"]

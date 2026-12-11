@@ -1,0 +1,33 @@
+# Step1X-Edit (StepFun, Apache-2.0) — v1.1 image editing.
+# Variant: stepfun-ai/Step1X-Edit (model_path = local dir with
+#          step1x-edit-v1p1-official.safetensors + vae.safetensors + Qwen2.5-VL-7B).
+# Setup: clone github.com/stepfun-ai/Step1X-Edit -> repo_path; download weights -> model_path.
+
+generation:
+  model_name: step1x_edit
+  model_path: ~/.cache/imgeval/repos/Step1X-Edit-weights
+  repo_path: ~/.cache/imgeval/repos/Step1X-Edit
+  dtype: bfloat16
+  num_inference_steps: 28
+  cfg_guidance: 6.0
+  size_level: 1024
+  offload: false
+  quantized: false
+  batch_size: 1
+  images_per_prompt: 1
+  overwrite_existing: true
+
+general:
+  num_gpu: 1
+  output_dir: outputs
+  dataset_dir: ~/.cache/huggingface/datasets
+  skip_evaluation: false
+
+evaluation:
+  benchmark: imgedit
+  evaluator_config:
+    reward_model_config:
+      backend: pickscore
+      config_path: reward.yaml
+  dataset_limit: 8  # demo run; set to -1 for the full benchmark
+  eval_random_sample: true

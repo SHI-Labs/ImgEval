@@ -1,0 +1,162 @@
+[
+ {
+  "images": 1,
+  "max_tokens": 1024,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Rate from 1 to 5. Variant G.",
+  "text_sha256": "3e6696c20f7259d7"
+ },
+ {
+  "images": 1,
+  "max_tokens": 1024,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Rate from 1 to 5. Variant G.",
+  "text_sha256": "3e6696c20f7259d7"
+ },
+ {
+  "images": 1,
+  "max_tokens": 16,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Rate from 1 to 5 how well the image matches the prompt \"a blue car parked next t",
+  "text_sha256": "5f4fa93aa2a4f4ba"
+ },
+ {
+  "images": 1,
+  "max_tokens": 16,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Rate from 1 to 5 how well the image matches the prompt \"a blue car parked next t",
+  "text_sha256": "5f4fa93aa2a4f4ba"
+ },
+ {
+  "images": 1,
+  "max_tokens": 16,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Rate from 1 to 5 how well the image matches the prompt \"a red apple on a wooden ",
+  "text_sha256": "bfc366967773fbef"
+ },
+ {
+  "images": 1,
+  "max_tokens": 16,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Rate from 1 to 5 how well the image matches the prompt \"a red apple on a wooden ",
+  "text_sha256": "bfc366967773fbef"
+ },
+ {
+  "images": 1,
+  "max_tokens": 16,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Rate from 1 to 5 how well the image matches the prompt \"three yellow balloons in",
+  "text_sha256": "f387916812b686c3"
+ },
+ {
+  "images": 1,
+  "max_tokens": 16,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Rate from 1 to 5 how well the image matches the prompt \"three yellow balloons in",
+  "text_sha256": "f387916812b686c3"
+ },
+ {
+  "images": 1,
+  "max_tokens": 16,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Rate from 1 to 5 how well the image matches the prompt \"two cats sleeping on a s",
+  "text_sha256": "1d0831e7ac803300"
+ },
+ {
+  "images": 1,
+  "max_tokens": 16,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Rate from 1 to 5 how well the image matches the prompt \"two cats sleeping on a s",
+  "text_sha256": "1d0831e7ac803300"
+ },
+ {
+  "images": 2,
+  "max_tokens": 16,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Rate from 1 to 5 how well the edit follows the instruction \"add a thin black bor",
+  "text_sha256": "6507038d151ef9f2"
+ },
+ {
+  "images": 2,
+  "max_tokens": 16,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Rate from 1 to 5 how well the edit follows the instruction \"add a thin black bor",
+  "text_sha256": "6507038d151ef9f2"
+ },
+ {
+  "images": 2,
+  "max_tokens": 16,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Rate from 1 to 5 how well the edit follows the instruction \"make the square blue",
+  "text_sha256": "840a6b78a1b367dd"
+ },
+ {
+  "images": 2,
+  "max_tokens": 16,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Rate from 1 to 5 how well the edit follows the instruction \"make the square blue",
+  "text_sha256": "840a6b78a1b367dd"
+ },
+ {
+  "images": 2,
+  "max_tokens": 16,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Rate from 1 to 5 how well the edit follows the instruction \"turn the square upsi",
+  "text_sha256": "4859fdab68684b49"
+ },
+ {
+  "images": 2,
+  "max_tokens": 16,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Rate from 1 to 5 how well the edit follows the instruction \"turn the square upsi",
+  "text_sha256": "4859fdab68684b49"
+ },
+ {
+  "images": 2,
+  "max_tokens": 16,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Rate from 1 to 5 how well the final image applies \"draw a yellow sun in the corn",
+  "text_sha256": "c454894c50173b04"
+ },
+ {
+  "images": 2,
+  "max_tokens": 16,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Rate from 1 to 5 how well the final image applies \"draw a yellow sun in the corn",
+  "text_sha256": "c454894c50173b04"
+ },
+ {
+  "images": 2,
+  "max_tokens": 16,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Rate from 1 to 5 how well the final image applies \"make the triangle purple\" the",
+  "text_sha256": "1ef80d096604c180"
+ },
+ {
+  "images": 2,
+  "max_tokens": 16,
+  "model": "fake-judge",
+  "temperature": 0.0,
+  "text_head": "Rate from 1 to 5 how well the final image applies \"make the triangle purple\" the",
+  "text_sha256": "1ef80d096604c180"
+ }
+]

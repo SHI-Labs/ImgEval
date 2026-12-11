@@ -1,0 +1,17 @@
+benchmark: your_benchmark
+
+dataset:
+  path: your-org/your-dataset
+  name: default
+  split: test
+
+task_type: t2i  # or image_edit; descriptive only: a plan turn with `images` is an edit, whatever this says
+reward_group_by:
+  - category
+
+doc_to_generation_plan: !function utils.doc_to_generation_plan
+process_request: !function utils.process_request
+process_results: !function utils.process_results
+aggregate_results: !function utils.aggregate_results
+
+benchmark_args: {}

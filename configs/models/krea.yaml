@@ -1,0 +1,32 @@
+# Krea 2 (Krea AI, Krea 2 Community License) — 12B single-stream MMDiT + Qwen3-VL encoder, T2I.
+# Gated on HuggingFace: accept the license on the model card and run `hf auth login`.
+# Variants: krea/Krea-2-Turbo (default; post-trained + distilled, steps=8, gs=0.0);
+#           krea/Krea-2-Raw (base checkpoint, steps=28, gs=4.5).
+# guidance_scale follows Krea's convention (cond + gs * (cond - uncond)); 0.0 disables CFG. Native up to 2048px.
+
+generation:
+  model_name: krea
+  model_path: krea/Krea-2-Turbo
+  dtype: bfloat16
+  width: 1024
+  height: 1024
+  num_inference_steps: 8
+  guidance_scale: 0.0
+  batch_size: 4
+  images_per_prompt: 1
+  overwrite_existing: true
+
+general:
+  num_gpu: 1
+  output_dir: outputs
+  dataset_dir: ~/.cache/huggingface/datasets
+  skip_evaluation: false
+
+evaluation:
+  benchmark: drawbench
+  evaluator_config:
+    reward_model_config:
+      backend: pickscore
+      config_path: reward.yaml
+  dataset_limit: 8  # demo run; set to -1 for the full benchmark
+  eval_random_sample: true

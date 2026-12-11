@@ -1,0 +1,30 @@
+benchmark: risebench
+task_type: image_edit
+reward_group_by:
+  - subset
+
+# Scores one image per prompt; use eval_random_sample: true when generating more.
+judge_images_per_prompt: 1
+
+dataset:
+  path: shi-labs/RISEBench
+  split: test
+  kwargs:
+    revision: 16149341f24f5754cc73693ea3cc68014e6f984c  # official prompts, references and subtask
+  preserve_media_columns:
+    - source_image
+    - reference_image
+
+doc_to_generation_plan: !function utils.doc_to_generation_plan
+process_request: !function utils.process_request
+process_results: !function utils.process_results
+aggregate_results: !function utils.aggregate_results
+
+benchmark_args:
+  temperature: 0.6
+  max_tokens: 32768  # allows reasoning while bounding runaway replies
+  subsets:
+    - temporal_reasoning
+    - causal_reasoning
+    - spatial_reasoning
+    - logical_reasoning

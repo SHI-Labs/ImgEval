@@ -1,0 +1,12 @@
+benchmark: drawbench
+task_type: t2i
+reward_group_by:
+  - category
+
+dataset:
+  path: shi-labs/DrawBench
+  split: test
+  kwargs:
+    revision: 82e26557a6d9b441816f1b4c4b86894de2a7723b
+
+doc_to_generation_plan: !function utils.doc_to_generation_plan

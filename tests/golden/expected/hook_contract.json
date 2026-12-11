@@ -1,0 +1,119 @@
+[
+ {
+  "args": [
+   "dict",
+   "list"
+  ],
+  "benchmark_args": {
+   "probe_flag": true
+  },
+  "context_keys": [
+   "benchmark",
+   "benchmark_args",
+   "dataset_limit",
+   "eval_random_sample",
+   "image_dir",
+   "images_per_prompt",
+   "model_name"
+  ],
+  "hook": "process_request",
+  "kwargs": [
+   "benchmark_args",
+   "context"
+  ]
+ },
+ {
+  "args": [
+   "dict"
+  ],
+  "benchmark_args": {
+   "probe_flag": true
+  },
+  "context_keys": [
+   "benchmark",
+   "benchmark_args",
+   "dataset_limit",
+   "eval_random_sample",
+   "image_dir",
+   "images_per_prompt",
+   "model_name"
+  ],
+  "hook": "process_results",
+  "kwargs": [
+   "benchmark_args",
+   "context",
+   "image_paths",
+   "image_paths_by_sample",
+   "num_attempts",
+   "results"
+  ]
+ },
+ {
+  "args": [
+   "dict"
+  ],
+  "benchmark_args": {
+   "probe_flag": true
+  },
+  "context_keys": [
+   "benchmark",
+   "benchmark_args",
+   "dataset_limit",
+   "eval_random_sample",
+   "images_per_prompt",
+   "model_name"
+  ],
+  "hook": "doc_is_judged",
+  "kwargs": [
+   "benchmark_args",
+   "context"
+  ]
+ },
+ {
+  "args": [
+   "dict"
+  ],
+  "benchmark_args": {
+   "probe_flag": true
+  },
+  "context_keys": [
+   "benchmark",
+   "benchmark_args",
+   "dataset_limit",
+   "eval_random_sample",
+   "images_per_prompt",
+   "model_name"
+  ],
+  "hook": "doc_to_generation_plan",
+  "kwargs": [
+   "benchmark_args",
+   "context"
+  ]
+ },
+ {
+  "args": [
+   "list"
+  ],
+  "benchmark_args": {
+   "probe_flag": true
+  },
+  "context_keys": [
+   "benchmark",
+   "benchmark_args",
+   "dataset_limit",
+   "eval_random_sample",
+   "image_dir",
+   "images_per_prompt",
+   "judge_used",
+   "model_name",
+   "num_evaluated_docs",
+   "num_expected_docs",
+   "num_missing_images"
+  ],
+  "hook": "aggregate_results",
+  "kwargs": [
+   "benchmark_args",
+   "context"
+  ]
+ }
+]

@@ -1,0 +1,21 @@
+benchmark: commonsenset2i
+task_type: t2i
+reward_group_by:
+  - category
+
+dataset:
+  path: shi-labs/CommonsenseT2I
+  split: test
+  kwargs:
+    revision: 49f166272a56319d1b8f03843a0e19e618acebdb
+
+doc_to_generation_plan: !function utils.doc_to_generation_plan
+process_request: !function utils.process_request
+process_results: !function utils.process_results
+aggregate_results: !function utils.aggregate_results
+
+benchmark_args:
+  # To match evaluate.py (GPT-4o), set temperature: 0.0 and max_tokens: 10.
+  temperature: 0.6
+  max_tokens: 32768  # allows reasoning while bounding runaway replies
+# generate_images.py/evaluate.py judge four images per prompt; set generation.images_per_prompt: 4 to match.

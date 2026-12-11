@@ -1,0 +1,78 @@
+# ImgEval launch config template.
+# Copy to configs/models/<name>.yaml and run: img_eval configs/models/<name>.yaml
+#
+# Three sections: generation (required), general (optional), evaluation (required).
+
+generation:
+  # ── Required ──
+  model_name: your_model_name                    # Registered model name (e.g. flux, bagel, sana)
+  model_path: your-org/your-model                # HuggingFace repo id or local checkpoint path
+
+  # ── Optional: the adapter, when it is not the one named model_name ──
+  # adapter: diffusers                            # A registered adapter name, or your_package.module:ClassName
+
+  # ── Image generation parameters (passed to model adapter) ──
+  width: 1024                                     # Output image width in pixels
+  height: 1024                                    # Output image height in pixels
+  num_inference_steps: 30                         # Denoising steps (fewer = faster, more = higher quality)
+  guidance_scale: 4.0                             # Guidance scale (the value that turns it off depends on the model)
+  # true_cfg_scale: 1.0                           # True CFG scale (model-specific, e.g. FLUX)
+  # negative_prompt: ""                           # Negative prompt for generation
+  # diffusers_kwargs: {}                          # Extra kwargs passed directly to diffusers pipeline call
+  output_format: png                              # Output image format: png, jpeg or webp
+
+  # ── Pipeline control ──
+  batch_size: 1                                   # Prompts per forward pass per GPU process
+  images_per_prompt: 1                            # Number of images to generate per prompt
+  overwrite_existing: true                        # true: regenerate all; false: reuse images made with these settings
+  # keep_refusals: false                          # with overwrite_existing: false, true does not ask again for the
+  #                                               # images an API model's provider refused in an earlier run
+  seed: 0                                         # Sample k of every prompt is generated with seed + k
+
+  # ── Model-specific kwargs (extra="allow") ──
+  # Any additional keys here are passed through to the model adapter.
+  # Examples (BAGEL):
+  #   repo_path: /path/to/Bagel
+  #   dtype: bfloat16
+  #   num_timesteps: 30
+  #   cfg_text_scale: 4.0
+  # Examples (Stable Diffusion):
+  #   dtype: float16
+
+general:
+  num_gpu: 1                                      # Generation/reward GPU count; >1 uses Accelerate
+  skip_evaluation: false                          # true: run generation only, skip evaluation stage
+  output_dir: outputs                             # Run root: runs/<model>/<model_path>/<benchmark>/
+  # dataset_dir: ~/.cache/huggingface/datasets    # HuggingFace dataset cache directory
+
+evaluation:
+  # ── Required ──
+  benchmark: drawbench                            # Benchmark task id. See `src/img_eval/benchmarks/` for the full list.
+  # Multi-benchmark: run multiple benchmarks sequentially
+  # benchmark: wise, risebench
+  # benchmark:
+  #   - drawbench
+  #   - wise
+
+  # ── Evaluator config (required when skip_evaluation is false) ──
+  # Exactly one of mllm_as_judge_config or reward_model_config.
+  # Config paths resolve relative to configs/eval/.
+  evaluator_config:
+    # Default: a reward model. `backend` is one of the profiles in configs/eval/reward.yaml;
+    # docs/reward-models.md lists them and says which need an extra install.
+    reward_model_config:
+      backend: clipscore
+      config_path: reward.yaml
+    # Alternative: MLLM-as-judge via OpenAI-compatible API.
+    # mllm_as_judge_config:
+    #   config_path: judge_local.yaml              # local vLLM (no extra setup)
+    #   # config_path: judge_shared.yaml           # judge server you keep running (docs/judges.md)
+    #   # config_path: judge_remote.yaml           # remote API (set base_url, model and the key first)
+
+  # ── Evaluation knobs ──
+  dataset_limit: -1                               # -1: full dataset; >0: evaluate first N docs in dataset order
+  eval_random_sample: false                       # true: sample one image per prompt (faster; higher variance)
+  # log_judge_responses: false                    # true: save raw judge responses in eval output
+  # overwrite_responses: true                     # false: with log_judge_responses, reuse the logged replies to
+  #                                               #   identical requests and send only the others
+  # benchmark_args: {}                            # Override benchmark args by key

@@ -1,0 +1,35 @@
+# MiniMax-H3-Image (MiniMax, MiniMax-H3-Image Community License) — 33B DiT + Qwen3-VL encoder, T2I.
+# Runs as a diffusers modular pipeline (adapter: modular_diffusers).
+# Steps and guidance are fixed by the checkpoint (6 steps, no CFG). Images are generated on a 2048x2048 canvas and
+# resized to width x height (the pipeline's min_generation_area default).
+# About 135 GB of weights: model_cpu_offload keeps on the GPU what fits and needs as much free RAM; on an 80 GB GPU
+# the text encoder and the DiT take turns for every image (about two minutes per image on an H100).
+# Demo: at about two minutes per image, a rerun keeps the images it has (overwrite_existing: false).
+
+generation:
+  model_name: minimax_h3_image
+  model_path: MiniMaxAI/MiniMax-H3-Image
+  adapter: modular_diffusers
+  dtype: bfloat16
+  model_cpu_offload: true
+  generator_device: cpu  # the model card's recommendation: the same seed gives the same noise on every machine
+  width: 1024
+  height: 1024
+  batch_size: 1  # modular pipelines take one prompt per call
+  images_per_prompt: 1
+  overwrite_existing: false
+
+general:
+  num_gpu: 1
+  output_dir: outputs
+  dataset_dir: ~/.cache/huggingface/datasets
+  skip_evaluation: false
+
+evaluation:
+  benchmark: drawbench
+  evaluator_config:
+    reward_model_config:
+      backend: pickscore
+      config_path: reward.yaml
+  dataset_limit: 8  # demo run; set to -1 for the full benchmark
+  eval_random_sample: true

@@ -1,0 +1,29 @@
+benchmark: gedit
+task_type: image_edit
+reward_group_by:
+  - task_type
+  - instruction_language
+
+# Scores one image per prompt; use eval_random_sample: true when generating more.
+judge_images_per_prompt: 1
+# viescore/__init__.py:72-82 retries an unparseable SC/PQ pair once; an unresolved pair has no score here.
+judge_parse_retry_max_rounds: 1
+
+dataset:
+  path: shi-labs/GEdit
+  split: test
+  kwargs:
+    revision: bcda423b1f6bbd0437e193b3618a9b718d1b4434
+  preserve_media_columns:
+    - source_image
+
+doc_to_generation_plan: !function utils.doc_to_generation_plan
+process_request: !function utils.process_request
+process_results: !function utils.process_results
+aggregate_results: !function utils.aggregate_results
+
+benchmark_args:
+  temperature: 0.6
+  max_tokens: 32768  # allows reasoning while bounding runaway replies
+  # task_types: [color_alter, style_change]  # optional: only these of the dataset's 11 edit tasks
+  # languages: [en]                          # optional: only the instructions in these languages (en, cn)

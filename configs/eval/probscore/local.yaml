@@ -1,0 +1,28 @@
+# ProbScore's model, started for the run and stopped after it: Qwen3.5-9B on vLLM, served with the settings of
+# scripts/serve_probscore.sh in https://github.com/SHI-Labs/Imago. Scores depend on the model served.
+# That script also exports VLLM_USE_FLASHINFER_SAMPLER=0, which turns off vLLM's FlashInfer top-p/top-k sampler;
+# ProbScore's requests are greedy and do not use it. The server started here inherits your environment: export the
+# variable before img_eval for the same.
+backend: local
+
+api:
+  model: Qwen/Qwen3.5-9B
+  base_url: null
+  api_key: null
+  batch_size: 512  # requests in flight at once (concurrency), not a batch
+  max_retries: 3
+  request_timeout: 300
+
+vllm:
+  startup_timeout_s: 600
+  startup_poll_interval_s: 1.0
+  serve_config:
+    model: Qwen/Qwen3.5-9B
+    host: 127.0.0.1  # no port: a free one is picked at each start, so runs never compete for it
+    tensor-parallel-size: 1
+    data-parallel-size: 1  # replicas of the model, one GPU each
+    gpu-memory-utilization: 0.85
+    max-model-len: 32768
+    max-num-seqs: 512  # At least api.batch_size; also sizes vLLM startup warm-up memory.
+    enable-prefix-caching: true
+    reasoning-parser: qwen3

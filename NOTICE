@@ -1,0 +1,8 @@
+ImgEval
+Copyright 2026 The ImgEval Authors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+ImgEval re-implements the scoring of published benchmarks and adapts code from other open-source
+projects. Their sources, licenses and copyright notices are listed in THIRD_PARTY_NOTICES.md.
+Benchmark datasets and model weights are downloaded at run time and keep their own licenses.

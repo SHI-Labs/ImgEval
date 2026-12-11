@@ -1,0 +1,32 @@
+# Qwen-Image (Alibaba Qwen, Apache-2.0) — 20B MMDiT, T2I + Edit.
+# Variants: Qwen/Qwen-Image-2512 (default); Qwen/Qwen-Image (the first release: qwen_image_v1.yaml);
+#           Qwen/Qwen-Image-Edit{,-2509,-2511}.
+# Note: Qwen-Image 2.1 (new 7B architecture, different defaults) — see qwen_image_2_1.yaml.
+
+generation:
+  model_name: qwen_image
+  model_path: Qwen/Qwen-Image-2512
+  dtype: bfloat16
+  width: 1024
+  height: 1024
+  num_inference_steps: 50
+  true_cfg_scale: 4.0
+  negative_prompt: "低分辨率，低画质，肢体畸形，手指畸形，画面过饱和，蜡像感，人脸无细节，过度光滑，画面具有AI感。构图混乱。文字模糊，扭曲。"
+  batch_size: 2  # 8 runs out of memory on an 80 GB H100 (1024², true CFG); 2 is as fast as 4
+  images_per_prompt: 1
+  overwrite_existing: true
+
+general:
+  num_gpu: 1
+  output_dir: outputs
+  dataset_dir: ~/.cache/huggingface/datasets
+  skip_evaluation: false
+
+evaluation:
+  benchmark: drawbench
+  evaluator_config:
+    reward_model_config:
+      backend: pickscore
+      config_path: reward.yaml
+  dataset_limit: 8  # demo run; set to -1 for the full benchmark
+  eval_random_sample: true

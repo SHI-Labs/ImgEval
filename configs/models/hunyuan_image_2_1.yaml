@@ -1,0 +1,35 @@
+# Tencent HunyuanImage-2.1 (Tencent Hunyuan Community License) — 17B DiT + Qwen2.5-VL-7B + ByT5 glyph encoder, T2I.
+# Runs through the `hunyuan` adapter with the diffusers conversion (HunyuanImagePipeline); the tencent/HunyuanImage-2.1
+# repo uses Tencent's own layout and does not load.
+# Variants: hunyuanvideo-community/HunyuanImage-2.1-Diffusers (default; steps=50, guidance_scale=3.5 on its guiders);
+#           hunyuanvideo-community/HunyuanImage-2.1-Distilled-Diffusers (steps=8, guidance_scale=3.25 as
+#             distilled guidance).
+# 2K only: 2048x2048 for 1:1 (2560x1536 for 16:9, ...); 1K outputs show artifacts. Quoted text in a prompt is routed
+# to the glyph encoder for text rendering.
+
+generation:
+  model_name: hunyuan
+  model_path: hunyuanvideo-community/HunyuanImage-2.1-Diffusers
+  dtype: bfloat16
+  width: 2048
+  height: 2048
+  num_inference_steps: 50
+  guidance_scale: 3.5
+  batch_size: 1
+  images_per_prompt: 1
+  overwrite_existing: true
+
+general:
+  num_gpu: 1
+  output_dir: outputs
+  dataset_dir: ~/.cache/huggingface/datasets
+  skip_evaluation: false
+
+evaluation:
+  benchmark: drawbench
+  evaluator_config:
+    reward_model_config:
+      backend: pickscore
+      config_path: reward.yaml
+  dataset_limit: 8  # demo run; set to -1 for the full benchmark
+  eval_random_sample: true

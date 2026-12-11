@@ -1,0 +1,446 @@
+{
+ "dummy/none/golden_edit/eval/results.jsonl": [
+  {
+   "category": "color",
+   "doc_id": 0,
+   "evaluation": [
+    "<think>checked</think> 2",
+    "<think>checked</think> 2"
+   ],
+   "num_parse_failed": 0,
+   "num_requests": 2,
+   "overall_score": 2.0
+  },
+  {
+   "category": "add",
+   "doc_id": 1,
+   "evaluation": [
+    "<think>checked</think> 2",
+    "<think>checked</think> 2"
+   ],
+   "num_parse_failed": 0,
+   "num_requests": 2,
+   "overall_score": 2.0
+  },
+  {
+   "category": "geometry",
+   "doc_id": 2,
+   "evaluation": [
+    "<think>checked</think> 1",
+    "<think>checked</think> 1"
+   ],
+   "num_parse_failed": 0,
+   "num_requests": 2,
+   "overall_score": 1.0
+  }
+ ],
+ "dummy/none/golden_edit/eval/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/golden_edit/eval/summary.json": {
+  "benchmark": "golden_edit",
+  "category_scores": {
+   "add": 2.0,
+   "color": 2.0,
+   "geometry": 1.0
+  },
+  "coverage": 1.0,
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_judge_parse_failed": 0,
+  "num_judge_requests": 6,
+  "num_missing_images": 0,
+  "overall_score": 1.666667
+ },
+ "dummy/none/golden_edit/gen/doc-000000-0.png": {
+  "pixels": "f2664d6b9a943cfb",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "dummy/none/golden_edit/gen/doc-000000-1.png": {
+  "pixels": "f2664d6b9a943cfb",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "dummy/none/golden_edit/gen/doc-000001-0.png": {
+  "pixels": "023714e4bba9b0d4",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "dummy/none/golden_edit/gen/doc-000001-1.png": {
+  "pixels": "023714e4bba9b0d4",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "dummy/none/golden_edit/gen/doc-000002-0.png": {
+  "pixels": "f743474cbc43caff",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "dummy/none/golden_edit/gen/doc-000002-1.png": {
+  "pixels": "f743474cbc43caff",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "dummy/none/golden_multiturn/eval/results.jsonl": [
+  {
+   "category": "two_turns",
+   "doc_id": 0,
+   "evaluation": [
+    "<think>checked</think> 3",
+    "<think>checked</think> 3"
+   ],
+   "num_parse_failed": 0,
+   "num_requests": 2,
+   "overall_score": 3.0
+  },
+  {
+   "category": "three_turns",
+   "doc_id": 1,
+   "evaluation": [
+    "<think>checked</think> 4",
+    "<think>checked</think> 4"
+   ],
+   "num_parse_failed": 0,
+   "num_requests": 2,
+   "overall_score": 4.0
+  }
+ ],
+ "dummy/none/golden_multiturn/eval/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/golden_multiturn/eval/summary.json": {
+  "benchmark": "golden_multiturn",
+  "category_scores": {
+   "three_turns": 4.0,
+   "two_turns": 3.0
+  },
+  "coverage": 1.0,
+  "num_evaluated": 2,
+  "num_expected_samples": 2,
+  "num_judge_parse_failed": 0,
+  "num_judge_requests": 4,
+  "num_missing_images": 0,
+  "overall_score": 3.5
+ },
+ "dummy/none/golden_multiturn/gen/doc-000000_p00-0.png": {
+  "pixels": "9dd6af67c21ef738",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "dummy/none/golden_multiturn/gen/doc-000000_p00-1.png": {
+  "pixels": "9dd6af67c21ef738",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "dummy/none/golden_multiturn/gen/doc-000000_p01-0.png": {
+  "pixels": "7ae09a95c7c0f21d",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "dummy/none/golden_multiturn/gen/doc-000000_p01-1.png": {
+  "pixels": "7ae09a95c7c0f21d",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "dummy/none/golden_multiturn/gen/doc-000001_p00-0.png": {
+  "pixels": "9104ed3e10058627",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "dummy/none/golden_multiturn/gen/doc-000001_p00-1.png": {
+  "pixels": "9104ed3e10058627",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "dummy/none/golden_multiturn/gen/doc-000001_p01-0.png": {
+  "pixels": "2a4b2e259c37caec",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "dummy/none/golden_multiturn/gen/doc-000001_p01-1.png": {
+  "pixels": "2a4b2e259c37caec",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "dummy/none/golden_multiturn/gen/doc-000001_p02-0.png": {
+  "pixels": "b0c052b79a729b70",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "dummy/none/golden_multiturn/gen/doc-000001_p02-1.png": {
+  "pixels": "b0c052b79a729b70",
+  "size": [
+   32,
+   32
+  ]
+ },
+ "dummy/none/golden_probe/eval/results.jsonl": [
+  {
+   "doc_id": 0,
+   "num_parse_failed": 0,
+   "num_requests": 2,
+   "overall_score": 2.0
+  }
+ ],
+ "dummy/none/golden_probe/eval/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/golden_probe/eval/summary.json": {
+  "benchmark": "golden_probe",
+  "coverage": 1.0,
+  "num_evaluated": 1,
+  "num_expected_samples": 1,
+  "num_judge_parse_failed": 0,
+  "num_judge_requests": 2,
+  "num_missing_images": 0,
+  "overall_score": 2.0
+ },
+ "dummy/none/golden_probe/gen/doc-000000-0.png": {
+  "pixels": "596632a3910abbe9",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/golden_probe/gen/doc-000000-1.png": {
+  "pixels": "596632a3910abbe9",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/golden_t2i/eval/results.jsonl": [
+  {
+   "category": "object",
+   "doc_id": 0,
+   "evaluation": [
+    "<think>checked</think> 3",
+    "<think>checked</think> 3"
+   ],
+   "num_parse_failed": 0,
+   "num_requests": 2,
+   "overall_score": 3.0
+  },
+  {
+   "category": "count",
+   "doc_id": 1,
+   "evaluation": [
+    "<think>checked</think> 4",
+    "<think>checked</think> 4"
+   ],
+   "num_parse_failed": 0,
+   "num_requests": 2,
+   "overall_score": 4.0
+  },
+  {
+   "category": "object",
+   "doc_id": 2,
+   "evaluation": [
+    "<think>checked</think> 2",
+    "<think>checked</think> 2"
+   ],
+   "num_parse_failed": 0,
+   "num_requests": 2,
+   "overall_score": 2.0
+  },
+  {
+   "category": "count",
+   "doc_id": 3,
+   "evaluation": [
+    "<think>checked</think> 1",
+    "<think>checked</think> 1"
+   ],
+   "num_parse_failed": 0,
+   "num_requests": 2,
+   "overall_score": 1.0
+  }
+ ],
+ "dummy/none/golden_t2i/eval/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/golden_t2i/eval/summary.json": {
+  "benchmark": "golden_t2i",
+  "category_scores": {
+   "count": 2.5,
+   "object": 2.5
+  },
+  "coverage": 1.0,
+  "num_evaluated": 4,
+  "num_expected_samples": 4,
+  "num_judge_parse_failed": 0,
+  "num_judge_requests": 8,
+  "num_missing_images": 0,
+  "overall_score": 2.5
+ },
+ "dummy/none/golden_t2i/gen/doc-000000-0.png": {
+  "pixels": "9b40fa864185aeda",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/golden_t2i/gen/doc-000000-1.png": {
+  "pixels": "9b40fa864185aeda",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/golden_t2i/gen/doc-000001-0.png": {
+  "pixels": "9bed230147b84d39",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/golden_t2i/gen/doc-000001-1.png": {
+  "pixels": "9bed230147b84d39",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/golden_t2i/gen/doc-000002-0.png": {
+  "pixels": "4005c3561a9f595a",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/golden_t2i/gen/doc-000002-1.png": {
+  "pixels": "4005c3561a9f595a",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/golden_t2i/gen/doc-000003-0.png": {
+  "pixels": "87013216cdd1af10",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/golden_t2i/gen/doc-000003-1.png": {
+  "pixels": "87013216cdd1af10",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "files": [
+  "dummy/none/golden_edit/eval/results.jsonl",
+  "dummy/none/golden_edit/eval/run_manifest.json",
+  "dummy/none/golden_edit/eval/summary.json",
+  "dummy/none/golden_edit/gen/doc-000000-0.png",
+  "dummy/none/golden_edit/gen/doc-000000-1.png",
+  "dummy/none/golden_edit/gen/doc-000001-0.png",
+  "dummy/none/golden_edit/gen/doc-000001-1.png",
+  "dummy/none/golden_edit/gen/doc-000002-0.png",
+  "dummy/none/golden_edit/gen/doc-000002-1.png",
+  "dummy/none/golden_edit/gen/generation_manifest.json",
+  "dummy/none/golden_edit/model.json",
+  "dummy/none/golden_edit/run.log",
+  "dummy/none/golden_multiturn/eval/results.jsonl",
+  "dummy/none/golden_multiturn/eval/run_manifest.json",
+  "dummy/none/golden_multiturn/eval/summary.json",
+  "dummy/none/golden_multiturn/gen/doc-000000_p00-0.png",
+  "dummy/none/golden_multiturn/gen/doc-000000_p00-1.png",
+  "dummy/none/golden_multiturn/gen/doc-000000_p01-0.png",
+  "dummy/none/golden_multiturn/gen/doc-000000_p01-1.png",
+  "dummy/none/golden_multiturn/gen/doc-000001_p00-0.png",
+  "dummy/none/golden_multiturn/gen/doc-000001_p00-1.png",
+  "dummy/none/golden_multiturn/gen/doc-000001_p01-0.png",
+  "dummy/none/golden_multiturn/gen/doc-000001_p01-1.png",
+  "dummy/none/golden_multiturn/gen/doc-000001_p02-0.png",
+  "dummy/none/golden_multiturn/gen/doc-000001_p02-1.png",
+  "dummy/none/golden_multiturn/gen/generation_manifest.json",
+  "dummy/none/golden_multiturn/model.json",
+  "dummy/none/golden_multiturn/run.log",
+  "dummy/none/golden_probe/eval/results.jsonl",
+  "dummy/none/golden_probe/eval/run_manifest.json",
+  "dummy/none/golden_probe/eval/summary.json",
+  "dummy/none/golden_probe/gen/doc-000000-0.png",
+  "dummy/none/golden_probe/gen/doc-000000-1.png",
+  "dummy/none/golden_probe/gen/generation_manifest.json",
+  "dummy/none/golden_probe/model.json",
+  "dummy/none/golden_probe/run.log",
+  "dummy/none/golden_t2i/eval/results.jsonl",
+  "dummy/none/golden_t2i/eval/run_manifest.json",
+  "dummy/none/golden_t2i/eval/summary.json",
+  "dummy/none/golden_t2i/gen/doc-000000-0.png",
+  "dummy/none/golden_t2i/gen/doc-000000-1.png",
+  "dummy/none/golden_t2i/gen/doc-000001-0.png",
+  "dummy/none/golden_t2i/gen/doc-000001-1.png",
+  "dummy/none/golden_t2i/gen/doc-000002-0.png",
+  "dummy/none/golden_t2i/gen/doc-000002-1.png",
+  "dummy/none/golden_t2i/gen/doc-000003-0.png",
+  "dummy/none/golden_t2i/gen/doc-000003-1.png",
+  "dummy/none/golden_t2i/gen/generation_manifest.json",
+  "dummy/none/golden_t2i/model.json",
+  "dummy/none/golden_t2i/run.log"
+ ]
+}

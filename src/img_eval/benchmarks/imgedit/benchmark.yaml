@@ -1,0 +1,32 @@
+benchmark: imgedit
+task_type: image_edit
+reward_group_by:
+  - suite
+  - subset
+
+# step1_get_avgscore.py scores one edit per item; use eval_random_sample: true for more.
+judge_images_per_prompt: 1
+
+dataset:
+  path: shi-labs/ImgEdit
+  split: test
+  kwargs:
+    revision: b20e02fb10f996cfc7f203d54738944a9bac67b6  # official images, texts and UGE set
+  preserve_media_columns:
+    - source_image
+
+doc_to_generation_plan: !function utils.doc_to_generation_plan
+# The multi-turn documents are generated and not judged: a judge's coverage counts the other documents.
+doc_is_judged: !function utils.doc_is_judged
+process_request: !function utils.process_request
+process_results: !function utils.process_results
+aggregate_results: !function utils.aggregate_results
+
+benchmark_args:
+  temperature: 0.6
+  max_tokens: 32768  # allows reasoning while bounding runaway replies
+  suites:
+    - basic      # overall_score: the mean of the edit types' scores
+    - uge        # uge_score
+    - multiturn  # generated turn by turn, not judged: upstream has no script for it and judges it by hand
+  # subsets: [add, remove]  # optional: only these edit types (basic) or multi-turn kinds, by the dataset's subset

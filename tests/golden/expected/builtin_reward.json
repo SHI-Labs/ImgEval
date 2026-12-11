@@ -1,0 +1,1512 @@
+{
+ "dummy/none/arenat2ihard/eval_dummy/results.jsonl": [
+  {
+   "doc_id": 0,
+   "evaluation": [
+    0.741176
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.741176
+  },
+  {
+   "doc_id": 1,
+   "evaluation": [
+    0.490196
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.490196
+  },
+  {
+   "doc_id": 2,
+   "evaluation": [
+    0.411765
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.411765
+  }
+ ],
+ "dummy/none/arenat2ihard/eval_dummy/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/arenat2ihard/eval_dummy/summary.json": {
+  "benchmark": "arenat2ihard",
+  "coverage": 1.0,
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_missing_images": 0,
+  "overall_score": 0.547712
+ },
+ "dummy/none/arenat2ihard/gen/doc-000000-0.png": {
+  "pixels": "7576e66e0cc36902",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/arenat2ihard/gen/doc-000001-0.png": {
+  "pixels": "82e9464c23d39b35",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/arenat2ihard/gen/doc-000002-0.png": {
+  "pixels": "e257803ce59e6e71",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/commonsenset2i/eval_dummy/results.jsonl": [
+  {
+   "category": "Animal Behaviors",
+   "doc_id": 0,
+   "evaluation": [
+    0.8,
+    0.298039
+   ],
+   "num_samples_scored": 2,
+   "overall_score": 0.549019
+  },
+  {
+   "category": "Physical Laws",
+   "doc_id": 1,
+   "evaluation": [
+    0.372549,
+    0.635294
+   ],
+   "num_samples_scored": 2,
+   "overall_score": 0.503922
+  },
+  {
+   "category": "Human Practices",
+   "doc_id": 2,
+   "evaluation": [
+    0.898039,
+    0.607843
+   ],
+   "num_samples_scored": 2,
+   "overall_score": 0.752941
+  }
+ ],
+ "dummy/none/commonsenset2i/eval_dummy/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/commonsenset2i/eval_dummy/summary.json": {
+  "benchmark": "commonsenset2i",
+  "category_scores": {
+   "Animal Behaviors": {
+    "num_evaluated": 1,
+    "overall_score": 0.549019
+   },
+   "Human Practices": {
+    "num_evaluated": 1,
+    "overall_score": 0.752941
+   },
+   "Physical Laws": {
+    "num_evaluated": 1,
+    "overall_score": 0.503922
+   }
+  },
+  "coverage": 1.0,
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_missing_images": 0,
+  "overall_score": 0.601961
+ },
+ "dummy/none/commonsenset2i/gen/doc-000000_p00-0.png": {
+  "pixels": "ad1df49855b7290b",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/commonsenset2i/gen/doc-000000_p01-0.png": {
+  "pixels": "ddbafacd7290d10b",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/commonsenset2i/gen/doc-000001_p00-0.png": {
+  "pixels": "65a95938b4fad938",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/commonsenset2i/gen/doc-000001_p01-0.png": {
+  "pixels": "7025b961930b156f",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/commonsenset2i/gen/doc-000002_p00-0.png": {
+  "pixels": "d0811b1d7882da10",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/commonsenset2i/gen/doc-000002_p01-0.png": {
+  "pixels": "f8b5b4585c3e4f01",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/dpgbench/eval_dummy/results.jsonl": [
+  {
+   "doc_id": 0,
+   "evaluation": [
+    0.423529
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.423529
+  },
+  {
+   "doc_id": 1,
+   "evaluation": [
+    0.188235
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.188235
+  },
+  {
+   "doc_id": 2,
+   "evaluation": [
+    0.407843
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.407843
+  }
+ ],
+ "dummy/none/dpgbench/eval_dummy/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/dpgbench/eval_dummy/summary.json": {
+  "benchmark": "dpgbench",
+  "coverage": 1.0,
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_missing_images": 0,
+  "overall_score": 0.339869
+ },
+ "dummy/none/dpgbench/gen/doc-000000-0.png": {
+  "pixels": "29f4ca366ea0f8fc",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/dpgbench/gen/doc-000001-0.png": {
+  "pixels": "73c1fcd5bf1ab052",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/dpgbench/gen/doc-000002-0.png": {
+  "pixels": "9130280b0da4623a",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/drawbench/eval_dummy/results.jsonl": [
+  {
+   "category": "Colors",
+   "doc_id": 0,
+   "evaluation": [
+    0.454902
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.454902
+  },
+  {
+   "category": "Colors",
+   "doc_id": 1,
+   "evaluation": [
+    0.529412
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.529412
+  },
+  {
+   "category": "Colors",
+   "doc_id": 2,
+   "evaluation": [
+    0.431373
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.431373
+  }
+ ],
+ "dummy/none/drawbench/eval_dummy/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/drawbench/eval_dummy/summary.json": {
+  "benchmark": "drawbench",
+  "category_scores": {
+   "Colors": {
+    "num_evaluated": 3,
+    "overall_score": 0.471896
+   }
+  },
+  "coverage": 1.0,
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_missing_images": 0,
+  "overall_score": 0.471896
+ },
+ "dummy/none/drawbench/gen/doc-000000-0.png": {
+  "pixels": "a5c324b8247267e8",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/drawbench/gen/doc-000001-0.png": {
+  "pixels": "98cf210afbfb2752",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/drawbench/gen/doc-000002-0.png": {
+  "pixels": "1769dd849d4673b6",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/gedit/eval_dummy/results.jsonl": [
+  {
+   "doc_id": 0,
+   "evaluation": [
+    0.677169
+   ],
+   "instruction_language": "cn",
+   "num_samples_scored": 1,
+   "overall_score": 0.677169,
+   "task_type": "background_change"
+  },
+  {
+   "doc_id": 1,
+   "evaluation": [
+    0.469046
+   ],
+   "instruction_language": "cn",
+   "num_samples_scored": 1,
+   "overall_score": 0.469046,
+   "task_type": "background_change"
+  },
+  {
+   "doc_id": 2,
+   "evaluation": [
+    0.556876
+   ],
+   "instruction_language": "cn",
+   "num_samples_scored": 1,
+   "overall_score": 0.556876,
+   "task_type": "background_change"
+  }
+ ],
+ "dummy/none/gedit/eval_dummy/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/gedit/eval_dummy/summary.json": {
+  "benchmark": "gedit",
+  "coverage": 1.0,
+  "instruction_language_scores": {
+   "cn": {
+    "num_evaluated": 3,
+    "overall_score": 0.567697
+   }
+  },
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_missing_images": 0,
+  "overall_score": 0.567697,
+  "task_type_scores": {
+   "background_change": {
+    "num_evaluated": 3,
+    "overall_score": 0.567697
+   }
+  }
+ },
+ "dummy/none/gedit/gen/doc-000000-0.png": {
+  "pixels": "bb01b6ccecdee438",
+  "size": [
+   1712,
+   2288
+  ]
+ },
+ "dummy/none/gedit/gen/doc-000001-0.png": {
+  "pixels": "9d69757e78356a93",
+  "size": [
+   1049,
+   590
+  ]
+ },
+ "dummy/none/gedit/gen/doc-000002-0.png": {
+  "pixels": "f5c0684dc46921bd",
+  "size": [
+   2048,
+   1589
+  ]
+ },
+ "dummy/none/geneval/eval_dummy/results.jsonl": [
+  {
+   "doc_id": 0,
+   "evaluation": [
+    0.560784
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.560784,
+   "tag": "single_object"
+  },
+  {
+   "doc_id": 1,
+   "evaluation": [
+    0.792157
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.792157,
+   "tag": "single_object"
+  },
+  {
+   "doc_id": 2,
+   "evaluation": [
+    0.439216
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.439216,
+   "tag": "single_object"
+  }
+ ],
+ "dummy/none/geneval/eval_dummy/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/geneval/eval_dummy/summary.json": {
+  "benchmark": "geneval",
+  "coverage": 1.0,
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_missing_images": 0,
+  "overall_score": 0.597386,
+  "tag_scores": {
+   "single_object": {
+    "num_evaluated": 3,
+    "overall_score": 0.597386
+   }
+  }
+ },
+ "dummy/none/geneval/gen/doc-000000-0.png": {
+  "pixels": "d4d03c749f95d116",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/geneval/gen/doc-000001-0.png": {
+  "pixels": "ff782a6bb6133264",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/geneval/gen/doc-000002-0.png": {
+  "pixels": "d01c450a51463e09",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/geneval2/eval_dummy/results.jsonl": [
+  {
+   "atom_count": 3,
+   "doc_id": 0,
+   "evaluation": [
+    0.580392
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.580392
+  },
+  {
+   "atom_count": 3,
+   "doc_id": 1,
+   "evaluation": [
+    0.772549
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.772549
+  },
+  {
+   "atom_count": 3,
+   "doc_id": 2,
+   "evaluation": [
+    0.466667
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.466667
+  }
+ ],
+ "dummy/none/geneval2/eval_dummy/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/geneval2/eval_dummy/summary.json": {
+  "atom_count_scores": {
+   "3": {
+    "num_evaluated": 3,
+    "overall_score": 0.606536
+   }
+  },
+  "benchmark": "geneval2",
+  "coverage": 1.0,
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_missing_images": 0,
+  "overall_score": 0.606536
+ },
+ "dummy/none/geneval2/gen/doc-000000-0.png": {
+  "pixels": "4a8495b332b47770",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/geneval2/gen/doc-000001-0.png": {
+  "pixels": "b91908dd72750e2f",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/geneval2/gen/doc-000002-0.png": {
+  "pixels": "f9057acfe91cdb01",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/imgedit/eval_dummy/results.jsonl": [
+  {
+   "doc_id": 0,
+   "evaluation": [
+    0.497655
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.497655,
+   "subset": "add",
+   "suite": "basic"
+  },
+  {
+   "doc_id": 1,
+   "evaluation": [
+    0.592219
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.592219,
+   "subset": "add",
+   "suite": "basic"
+  },
+  {
+   "doc_id": 2,
+   "evaluation": [
+    0.359728
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.359728,
+   "subset": "add",
+   "suite": "basic"
+  }
+ ],
+ "dummy/none/imgedit/eval_dummy/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/imgedit/eval_dummy/summary.json": {
+  "benchmark": "imgedit",
+  "coverage": 1.0,
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_missing_images": 0,
+  "overall_score": 0.483201,
+  "subset_scores": {
+   "add": {
+    "num_evaluated": 3,
+    "overall_score": 0.483201
+   }
+  },
+  "suite_scores": {
+   "basic": {
+    "num_evaluated": 3,
+    "overall_score": 0.483201
+   }
+  }
+ },
+ "dummy/none/imgedit/gen/doc-000000-0.png": {
+  "pixels": "90d658126fc168de",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ "dummy/none/imgedit/gen/doc-000001-0.png": {
+  "pixels": "51accefcef25d6e8",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ "dummy/none/imgedit/gen/doc-000002-0.png": {
+  "pixels": "261c993e00210eb2",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ "dummy/none/longbencht2i/eval_dummy/results.jsonl": [
+  {
+   "doc_id": 0,
+   "evaluation": [
+    0.298039
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.298039
+  },
+  {
+   "doc_id": 1,
+   "evaluation": [
+    0.65098
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.65098
+  },
+  {
+   "doc_id": 2,
+   "evaluation": [
+    0.858824
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.858824
+  }
+ ],
+ "dummy/none/longbencht2i/eval_dummy/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/longbencht2i/eval_dummy/summary.json": {
+  "benchmark": "longbencht2i",
+  "coverage": 1.0,
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_missing_images": 0,
+  "overall_score": 0.602614
+ },
+ "dummy/none/longbencht2i/gen/doc-000000-0.png": {
+  "pixels": "cdc42f7cde77a5ff",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/longbencht2i/gen/doc-000001-0.png": {
+  "pixels": "a73474c50785d754",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/longbencht2i/gen/doc-000002-0.png": {
+  "pixels": "371d7eb5eddf072f",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/lpdbench/eval_dummy/results.jsonl": [
+  {
+   "doc_id": 0,
+   "evaluation": [
+    0.643137
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.643137,
+   "theme": "Landscape Photography"
+  },
+  {
+   "doc_id": 1,
+   "evaluation": [
+    0.501961
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.501961,
+   "theme": "Landscape Photography"
+  },
+  {
+   "doc_id": 2,
+   "evaluation": [
+    0.796078
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.796078,
+   "theme": "Landscape Photography"
+  }
+ ],
+ "dummy/none/lpdbench/eval_dummy/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/lpdbench/eval_dummy/summary.json": {
+  "benchmark": "lpdbench",
+  "coverage": 1.0,
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_missing_images": 0,
+  "overall_score": 0.647059,
+  "theme_scores": {
+   "Landscape Photography": {
+    "num_evaluated": 3,
+    "overall_score": 0.647059
+   }
+  }
+ },
+ "dummy/none/lpdbench/gen/doc-000000-0.png": {
+  "pixels": "ac823f1babb29c0e",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/lpdbench/gen/doc-000001-0.png": {
+  "pixels": "b0cf6b8b6a1309e4",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/lpdbench/gen/doc-000002-0.png": {
+  "pixels": "a12794d7affda1c8",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/risebench/eval_dummy/results.jsonl": [
+  {
+   "doc_id": 0,
+   "evaluation": [
+    0.483387
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.483387,
+   "subset": "temporal_reasoning"
+  },
+  {
+   "doc_id": 1,
+   "evaluation": [
+    0.54316
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.54316,
+   "subset": "temporal_reasoning"
+  },
+  {
+   "doc_id": 2,
+   "evaluation": [
+    0.526906
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.526906,
+   "subset": "temporal_reasoning"
+  }
+ ],
+ "dummy/none/risebench/eval_dummy/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/risebench/eval_dummy/summary.json": {
+  "benchmark": "risebench",
+  "coverage": 1.0,
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_missing_images": 0,
+  "overall_score": 0.517818,
+  "subset_scores": {
+   "temporal_reasoning": {
+    "num_evaluated": 3,
+    "overall_score": 0.517818
+   }
+  }
+ },
+ "dummy/none/risebench/gen/doc-000000-0.png": {
+  "pixels": "2c05a77f9a640549",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ "dummy/none/risebench/gen/doc-000001-0.png": {
+  "pixels": "217c37be1649e57b",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ "dummy/none/risebench/gen/doc-000002-0.png": {
+  "pixels": "0bec6d54534172b7",
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ "dummy/none/sciencet2i/eval_dummy/results.jsonl": [
+  {
+   "category": "gravity",
+   "doc_id": 0,
+   "evaluation": [
+    0.356863
+   ],
+   "law": "physics",
+   "num_samples_scored": 1,
+   "overall_score": 0.356863
+  },
+  {
+   "category": "gravity",
+   "doc_id": 1,
+   "evaluation": [
+    0.580392
+   ],
+   "law": "physics",
+   "num_samples_scored": 1,
+   "overall_score": 0.580392
+  },
+  {
+   "category": "gravity",
+   "doc_id": 2,
+   "evaluation": [
+    0.431373
+   ],
+   "law": "physics",
+   "num_samples_scored": 1,
+   "overall_score": 0.431373
+  }
+ ],
+ "dummy/none/sciencet2i/eval_dummy/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/sciencet2i/eval_dummy/summary.json": {
+  "benchmark": "sciencet2i",
+  "category_scores": {
+   "gravity": {
+    "num_evaluated": 3,
+    "overall_score": 0.456209
+   }
+  },
+  "coverage": 1.0,
+  "law_scores": {
+   "physics": {
+    "num_evaluated": 3,
+    "overall_score": 0.456209
+   }
+  },
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_missing_images": 0,
+  "overall_score": 0.456209
+ },
+ "dummy/none/sciencet2i/gen/doc-000000-0.png": {
+  "pixels": "00f60b5107997d28",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/sciencet2i/gen/doc-000001-0.png": {
+  "pixels": "68b6c2777c0cc790",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/sciencet2i/gen/doc-000002-0.png": {
+  "pixels": "d972c7e9b6052d8c",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/spatialgeneval/eval_dummy/results.jsonl": [
+  {
+   "doc_id": 0,
+   "evaluation": [
+    0.411765
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.411765,
+   "scene": "Forest"
+  },
+  {
+   "doc_id": 1,
+   "evaluation": [
+    0.505882
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.505882,
+   "scene": "Forest"
+  },
+  {
+   "doc_id": 2,
+   "evaluation": [
+    0.607843
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.607843,
+   "scene": "Forest"
+  }
+ ],
+ "dummy/none/spatialgeneval/eval_dummy/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/spatialgeneval/eval_dummy/summary.json": {
+  "benchmark": "spatialgeneval",
+  "coverage": 1.0,
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_missing_images": 0,
+  "overall_score": 0.508497,
+  "scene_scores": {
+   "Forest": {
+    "num_evaluated": 3,
+    "overall_score": 0.508497
+   }
+  }
+ },
+ "dummy/none/spatialgeneval/gen/doc-000000-0.png": {
+  "pixels": "f1f0721ef6d8e685",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/spatialgeneval/gen/doc-000001-0.png": {
+  "pixels": "fcde99eaf75cbdb0",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/spatialgeneval/gen/doc-000002-0.png": {
+  "pixels": "36646499ee7572df",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/t2icompbench/eval_dummy/results.jsonl": [
+  {
+   "category": "color",
+   "doc_id": 0,
+   "evaluation": [
+    0.352941
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.352941
+  },
+  {
+   "category": "color",
+   "doc_id": 1,
+   "evaluation": [
+    0.615686
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.615686
+  },
+  {
+   "category": "color",
+   "doc_id": 2,
+   "evaluation": [
+    0.529412
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.529412
+  }
+ ],
+ "dummy/none/t2icompbench/eval_dummy/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/t2icompbench/eval_dummy/summary.json": {
+  "benchmark": "t2icompbench",
+  "category_scores": {
+   "color": {
+    "num_evaluated": 3,
+    "overall_score": 0.499346
+   }
+  },
+  "coverage": 1.0,
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_missing_images": 0,
+  "overall_score": 0.499346
+ },
+ "dummy/none/t2icompbench/gen/doc-000000-0.png": {
+  "pixels": "9254d735483bef95",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/t2icompbench/gen/doc-000001-0.png": {
+  "pixels": "cc4bbba9e83869ae",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/t2icompbench/gen/doc-000002-0.png": {
+  "pixels": "cb7d0d07dbcc0056",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/t2icorebench/eval_dummy/results.jsonl": [
+  {
+   "doc_id": 0,
+   "evaluation": [
+    0.584314
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.584314,
+   "task": "C-MI"
+  },
+  {
+   "doc_id": 1,
+   "evaluation": [
+    0.309804
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.309804,
+   "task": "C-MI"
+  },
+  {
+   "doc_id": 2,
+   "evaluation": [
+    0.607843
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.607843,
+   "task": "C-MI"
+  }
+ ],
+ "dummy/none/t2icorebench/eval_dummy/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/t2icorebench/eval_dummy/summary.json": {
+  "benchmark": "t2icorebench",
+  "coverage": 1.0,
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_missing_images": 0,
+  "overall_score": 0.500654,
+  "task_scores": {
+   "C-MI": {
+    "num_evaluated": 3,
+    "overall_score": 0.500654
+   }
+  }
+ },
+ "dummy/none/t2icorebench/gen/doc-000000-0.png": {
+  "pixels": "b5b8d94c3d75a1db",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/t2icorebench/gen/doc-000001-0.png": {
+  "pixels": "30722fabf31f5c9a",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/t2icorebench/gen/doc-000002-0.png": {
+  "pixels": "ec8c82105a1b511e",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/tiifbench/eval_dummy/results.jsonl": [
+  {
+   "category": "Relation",
+   "dimension": "2d_spatial_relation",
+   "doc_id": 0,
+   "evaluation": [
+    0.368627,
+    0.682353
+   ],
+   "level": "basic",
+   "num_samples_scored": 2,
+   "overall_score": 0.52549
+  },
+  {
+   "category": "Relation",
+   "dimension": "2d_spatial_relation",
+   "doc_id": 1,
+   "evaluation": [
+    0.568627,
+    0.729412
+   ],
+   "level": "basic",
+   "num_samples_scored": 2,
+   "overall_score": 0.649019
+  },
+  {
+   "category": "Relation",
+   "dimension": "2d_spatial_relation",
+   "doc_id": 2,
+   "evaluation": [
+    0.392157,
+    0.290196
+   ],
+   "level": "basic",
+   "num_samples_scored": 2,
+   "overall_score": 0.341176
+  }
+ ],
+ "dummy/none/tiifbench/eval_dummy/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/tiifbench/eval_dummy/summary.json": {
+  "benchmark": "tiifbench",
+  "category_scores": {
+   "Relation": {
+    "num_evaluated": 3,
+    "overall_score": 0.505229
+   }
+  },
+  "coverage": 1.0,
+  "dimension_scores": {
+   "2d_spatial_relation": {
+    "num_evaluated": 3,
+    "overall_score": 0.505229
+   }
+  },
+  "level_scores": {
+   "basic": {
+    "num_evaluated": 3,
+    "overall_score": 0.505229
+   }
+  },
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_missing_images": 0,
+  "overall_score": 0.505229
+ },
+ "dummy/none/tiifbench/gen/doc-000000_p00-0.png": {
+  "pixels": "af804002863f9267",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/tiifbench/gen/doc-000000_p01-0.png": {
+  "pixels": "3854f0eaa6932704",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/tiifbench/gen/doc-000001_p00-0.png": {
+  "pixels": "7dc1e5100d4ab030",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/tiifbench/gen/doc-000001_p01-0.png": {
+  "pixels": "f981bc0de60dd1ed",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/tiifbench/gen/doc-000002_p00-0.png": {
+  "pixels": "499f4b0aed847456",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/tiifbench/gen/doc-000002_p01-0.png": {
+  "pixels": "2e38765015731f30",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/wise/eval_dummy/results.jsonl": [
+  {
+   "bucket": "CULTURE",
+   "doc_id": 0,
+   "evaluation": [
+    0.262745
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.262745
+  },
+  {
+   "bucket": "CULTURE",
+   "doc_id": 1,
+   "evaluation": [
+    0.780392
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.780392
+  },
+  {
+   "bucket": "CULTURE",
+   "doc_id": 2,
+   "evaluation": [
+    0.627451
+   ],
+   "num_samples_scored": 1,
+   "overall_score": 0.627451
+  }
+ ],
+ "dummy/none/wise/eval_dummy/run_manifest.json": [
+  "benchmark",
+  "config_sources",
+  "env",
+  "fingerprint",
+  "generated_at_utc",
+  "generation",
+  "git",
+  "model",
+  "paths"
+ ],
+ "dummy/none/wise/eval_dummy/summary.json": {
+  "benchmark": "wise",
+  "bucket_scores": {
+   "CULTURE": {
+    "num_evaluated": 3,
+    "overall_score": 0.556863
+   }
+  },
+  "coverage": 1.0,
+  "num_evaluated": 3,
+  "num_expected_samples": 3,
+  "num_missing_images": 0,
+  "overall_score": 0.556863
+ },
+ "dummy/none/wise/gen/doc-000000-0.png": {
+  "pixels": "16cfe985873219c2",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/wise/gen/doc-000001-0.png": {
+  "pixels": "2d06e46fe9c594bb",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "dummy/none/wise/gen/doc-000002-0.png": {
+  "pixels": "671c17d209a3a14d",
+  "size": [
+   64,
+   64
+  ]
+ },
+ "files": [
+  "dummy/none/arenat2ihard/eval_dummy/results.jsonl",
+  "dummy/none/arenat2ihard/eval_dummy/run_manifest.json",
+  "dummy/none/arenat2ihard/eval_dummy/summary.json",
+  "dummy/none/arenat2ihard/gen/doc-000000-0.png",
+  "dummy/none/arenat2ihard/gen/doc-000001-0.png",
+  "dummy/none/arenat2ihard/gen/doc-000002-0.png",
+  "dummy/none/arenat2ihard/gen/generation_manifest.json",
+  "dummy/none/arenat2ihard/model.json",
+  "dummy/none/arenat2ihard/run.log",
+  "dummy/none/commonsenset2i/eval_dummy/results.jsonl",
+  "dummy/none/commonsenset2i/eval_dummy/run_manifest.json",
+  "dummy/none/commonsenset2i/eval_dummy/summary.json",
+  "dummy/none/commonsenset2i/gen/doc-000000_p00-0.png",
+  "dummy/none/commonsenset2i/gen/doc-000000_p01-0.png",
+  "dummy/none/commonsenset2i/gen/doc-000001_p00-0.png",
+  "dummy/none/commonsenset2i/gen/doc-000001_p01-0.png",
+  "dummy/none/commonsenset2i/gen/doc-000002_p00-0.png",
+  "dummy/none/commonsenset2i/gen/doc-000002_p01-0.png",
+  "dummy/none/commonsenset2i/gen/generation_manifest.json",
+  "dummy/none/commonsenset2i/model.json",
+  "dummy/none/commonsenset2i/run.log",
+  "dummy/none/dpgbench/eval_dummy/results.jsonl",
+  "dummy/none/dpgbench/eval_dummy/run_manifest.json",
+  "dummy/none/dpgbench/eval_dummy/summary.json",
+  "dummy/none/dpgbench/gen/doc-000000-0.png",
+  "dummy/none/dpgbench/gen/doc-000001-0.png",
+  "dummy/none/dpgbench/gen/doc-000002-0.png",
+  "dummy/none/dpgbench/gen/generation_manifest.json",
+  "dummy/none/dpgbench/model.json",
+  "dummy/none/dpgbench/run.log",
+  "dummy/none/drawbench/eval_dummy/results.jsonl",
+  "dummy/none/drawbench/eval_dummy/run_manifest.json",
+  "dummy/none/drawbench/eval_dummy/summary.json",
+  "dummy/none/drawbench/gen/doc-000000-0.png",
+  "dummy/none/drawbench/gen/doc-000001-0.png",
+  "dummy/none/drawbench/gen/doc-000002-0.png",
+  "dummy/none/drawbench/gen/generation_manifest.json",
+  "dummy/none/drawbench/model.json",
+  "dummy/none/drawbench/run.log",
+  "dummy/none/gedit/eval_dummy/results.jsonl",
+  "dummy/none/gedit/eval_dummy/run_manifest.json",
+  "dummy/none/gedit/eval_dummy/summary.json",
+  "dummy/none/gedit/gen/doc-000000-0.png",
+  "dummy/none/gedit/gen/doc-000001-0.png",
+  "dummy/none/gedit/gen/doc-000002-0.png",
+  "dummy/none/gedit/gen/generation_manifest.json",
+  "dummy/none/gedit/model.json",
+  "dummy/none/gedit/run.log",
+  "dummy/none/geneval/eval_dummy/results.jsonl",
+  "dummy/none/geneval/eval_dummy/run_manifest.json",
+  "dummy/none/geneval/eval_dummy/summary.json",
+  "dummy/none/geneval/gen/doc-000000-0.png",
+  "dummy/none/geneval/gen/doc-000001-0.png",
+  "dummy/none/geneval/gen/doc-000002-0.png",
+  "dummy/none/geneval/gen/generation_manifest.json",
+  "dummy/none/geneval/model.json",
+  "dummy/none/geneval/run.log",
+  "dummy/none/geneval2/eval_dummy/results.jsonl",
+  "dummy/none/geneval2/eval_dummy/run_manifest.json",
+  "dummy/none/geneval2/eval_dummy/summary.json",
+  "dummy/none/geneval2/gen/doc-000000-0.png",
+  "dummy/none/geneval2/gen/doc-000001-0.png",
+  "dummy/none/geneval2/gen/doc-000002-0.png",
+  "dummy/none/geneval2/gen/generation_manifest.json",
+  "dummy/none/geneval2/model.json",
+  "dummy/none/geneval2/run.log",
+  "dummy/none/imgedit/eval_dummy/results.jsonl",
+  "dummy/none/imgedit/eval_dummy/run_manifest.json",
+  "dummy/none/imgedit/eval_dummy/summary.json",
+  "dummy/none/imgedit/gen/doc-000000-0.png",
+  "dummy/none/imgedit/gen/doc-000001-0.png",
+  "dummy/none/imgedit/gen/doc-000002-0.png",
+  "dummy/none/imgedit/gen/generation_manifest.json",
+  "dummy/none/imgedit/model.json",
+  "dummy/none/imgedit/run.log",
+  "dummy/none/longbencht2i/eval_dummy/results.jsonl",
+  "dummy/none/longbencht2i/eval_dummy/run_manifest.json",
+  "dummy/none/longbencht2i/eval_dummy/summary.json",
+  "dummy/none/longbencht2i/gen/doc-000000-0.png",
+  "dummy/none/longbencht2i/gen/doc-000001-0.png",
+  "dummy/none/longbencht2i/gen/doc-000002-0.png",
+  "dummy/none/longbencht2i/gen/generation_manifest.json",
+  "dummy/none/longbencht2i/model.json",
+  "dummy/none/longbencht2i/run.log",
+  "dummy/none/lpdbench/eval_dummy/results.jsonl",
+  "dummy/none/lpdbench/eval_dummy/run_manifest.json",
+  "dummy/none/lpdbench/eval_dummy/summary.json",
+  "dummy/none/lpdbench/gen/doc-000000-0.png",
+  "dummy/none/lpdbench/gen/doc-000001-0.png",
+  "dummy/none/lpdbench/gen/doc-000002-0.png",
+  "dummy/none/lpdbench/gen/generation_manifest.json",
+  "dummy/none/lpdbench/model.json",
+  "dummy/none/lpdbench/run.log",
+  "dummy/none/risebench/eval_dummy/results.jsonl",
+  "dummy/none/risebench/eval_dummy/run_manifest.json",
+  "dummy/none/risebench/eval_dummy/summary.json",
+  "dummy/none/risebench/gen/doc-000000-0.png",
+  "dummy/none/risebench/gen/doc-000001-0.png",
+  "dummy/none/risebench/gen/doc-000002-0.png",
+  "dummy/none/risebench/gen/generation_manifest.json",
+  "dummy/none/risebench/model.json",
+  "dummy/none/risebench/run.log",
+  "dummy/none/sciencet2i/eval_dummy/results.jsonl",
+  "dummy/none/sciencet2i/eval_dummy/run_manifest.json",
+  "dummy/none/sciencet2i/eval_dummy/summary.json",
+  "dummy/none/sciencet2i/gen/doc-000000-0.png",
+  "dummy/none/sciencet2i/gen/doc-000001-0.png",
+  "dummy/none/sciencet2i/gen/doc-000002-0.png",
+  "dummy/none/sciencet2i/gen/generation_manifest.json",
+  "dummy/none/sciencet2i/model.json",
+  "dummy/none/sciencet2i/run.log",
+  "dummy/none/spatialgeneval/eval_dummy/results.jsonl",
+  "dummy/none/spatialgeneval/eval_dummy/run_manifest.json",
+  "dummy/none/spatialgeneval/eval_dummy/summary.json",
+  "dummy/none/spatialgeneval/gen/doc-000000-0.png",
+  "dummy/none/spatialgeneval/gen/doc-000001-0.png",
+  "dummy/none/spatialgeneval/gen/doc-000002-0.png",
+  "dummy/none/spatialgeneval/gen/generation_manifest.json",
+  "dummy/none/spatialgeneval/model.json",
+  "dummy/none/spatialgeneval/run.log",
+  "dummy/none/t2icompbench/eval_dummy/results.jsonl",
+  "dummy/none/t2icompbench/eval_dummy/run_manifest.json",
+  "dummy/none/t2icompbench/eval_dummy/summary.json",
+  "dummy/none/t2icompbench/gen/doc-000000-0.png",
+  "dummy/none/t2icompbench/gen/doc-000001-0.png",
+  "dummy/none/t2icompbench/gen/doc-000002-0.png",
+  "dummy/none/t2icompbench/gen/generation_manifest.json",
+  "dummy/none/t2icompbench/model.json",
+  "dummy/none/t2icompbench/run.log",
+  "dummy/none/t2icorebench/eval_dummy/results.jsonl",
+  "dummy/none/t2icorebench/eval_dummy/run_manifest.json",
+  "dummy/none/t2icorebench/eval_dummy/summary.json",
+  "dummy/none/t2icorebench/gen/doc-000000-0.png",
+  "dummy/none/t2icorebench/gen/doc-000001-0.png",
+  "dummy/none/t2icorebench/gen/doc-000002-0.png",
+  "dummy/none/t2icorebench/gen/generation_manifest.json",
+  "dummy/none/t2icorebench/model.json",
+  "dummy/none/t2icorebench/run.log",
+  "dummy/none/tiifbench/eval_dummy/results.jsonl",
+  "dummy/none/tiifbench/eval_dummy/run_manifest.json",
+  "dummy/none/tiifbench/eval_dummy/summary.json",
+  "dummy/none/tiifbench/gen/doc-000000_p00-0.png",
+  "dummy/none/tiifbench/gen/doc-000000_p01-0.png",
+  "dummy/none/tiifbench/gen/doc-000001_p00-0.png",
+  "dummy/none/tiifbench/gen/doc-000001_p01-0.png",
+  "dummy/none/tiifbench/gen/doc-000002_p00-0.png",
+  "dummy/none/tiifbench/gen/doc-000002_p01-0.png",
+  "dummy/none/tiifbench/gen/generation_manifest.json",
+  "dummy/none/tiifbench/model.json",
+  "dummy/none/tiifbench/run.log",
+  "dummy/none/wise/eval_dummy/results.jsonl",
+  "dummy/none/wise/eval_dummy/run_manifest.json",
+  "dummy/none/wise/eval_dummy/summary.json",
+  "dummy/none/wise/gen/doc-000000-0.png",
+  "dummy/none/wise/gen/doc-000001-0.png",
+  "dummy/none/wise/gen/doc-000002-0.png",
+  "dummy/none/wise/gen/generation_manifest.json",
+  "dummy/none/wise/model.json",
+  "dummy/none/wise/run.log"
+ ]
+}

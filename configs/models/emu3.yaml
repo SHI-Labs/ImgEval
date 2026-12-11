@@ -1,0 +1,34 @@
+# Emu3-Gen (BAAI, Apache-2.0) — AR T2I via native transformers integration.
+# Variant: BAAI/Emu3-Gen-hf (the non-`-hf` repo uses custom code and will NOT load).
+# diffusers_kwargs are passed to the model's generate() as they are (e.g. {repetition_penalty: 1.1}).
+# Demo: an image takes about eight minutes on an H100, so the demo draws four prompts (dataset_limit: 4; the other
+# demos draw eight) and a rerun keeps the images it has (overwrite_existing: false).
+
+generation:
+  model_name: emu3
+  model_path: BAAI/Emu3-Gen-hf
+  dtype: float16
+  max_new_tokens: 9000
+  do_sample: true
+  top_k: 2048
+  guidance_scale: 3.0
+  positive_suffix: " masterpiece, film grained, best quality."
+  negative_prompt: "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry."
+  batch_size: 1
+  images_per_prompt: 1
+  overwrite_existing: false
+
+general:
+  num_gpu: 1
+  output_dir: outputs
+  dataset_dir: ~/.cache/huggingface/datasets
+  skip_evaluation: false
+
+evaluation:
+  benchmark: drawbench
+  evaluator_config:
+    reward_model_config:
+      backend: pickscore
+      config_path: reward.yaml
+  dataset_limit: 4  # demo run (see the header); set to -1 for the full benchmark
+  eval_random_sample: true

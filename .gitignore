@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+/build/
+/dist/
+.venv/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Run outputs and local data
+outputs/
+datasets/
+artifacts/
+logs/
+test_results/
+.cache/
+
+# Local environment
+.env
+.DS_Store

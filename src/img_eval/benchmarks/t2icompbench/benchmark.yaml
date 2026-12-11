@@ -1,0 +1,20 @@
+benchmark: t2icompbench
+task_type: t2i
+reward_group_by:
+  - category
+
+dataset:
+  path: shi-labs/T2I_CompBench
+  split: test
+  kwargs:
+    revision: 28c787ca6bc9dd5f406a91cdb86200ea05183c16  # noun_phrases of the color/shape/texture prompts
+
+doc_to_generation_plan: !function utils.doc_to_generation_plan
+process_request: !function utils.process_request
+process_results: !function utils.process_results
+aggregate_results: !function utils.aggregate_results
+
+# To match gpt4v_eval.py, set temperature: 1.0 and max_tokens: 300. An unparseable score counts as 0.
+benchmark_args:
+  temperature: 0.6
+  max_tokens: 32768  # allows reasoning while bounding runaway replies

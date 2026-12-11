@@ -1,0 +1,165 @@
+{
+ "img_eval.config.RewardConfig": {
+  "fields": {
+   "accelerate_mixed_precision": "typing.Literal['no', 'fp16', 'bf16']",
+   "backend": "<class 'str'>",
+   "backend_kwargs": "dict[str, typing.Any]",
+   "batch_size": "<class 'int'>",
+   "device": "<class 'str'>",
+   "download_root": "str | None",
+   "dtype": "typing.Literal['float32', 'float16', 'bfloat16']",
+   "inference_backend": "typing.Literal['accelerate', 'openai']",
+   "openai": "img_eval.config.RewardOpenAIConfig | None",
+   "parse_retry_max_rounds": "<class 'int'>"
+  },
+  "members": {
+   "validate_runtime_fields": "(self) -> 'RewardConfig'"
+  }
+ },
+ "img_eval.evaluators.backends.base.BackendRequest": {
+  "fields": {
+   "operation": "BackendOperation",
+   "payload": "dict[str, Any]",
+   "request_id": "str"
+  },
+  "members": {
+   "__init__": "(self, request_id: 'str', operation: 'BackendOperation', payload: 'dict[str, Any]') -> None"
+  }
+ },
+ "img_eval.evaluators.backends.base.BackendResponse": {
+  "attributes": {
+   "error": null,
+   "logprobs": null,
+   "raw": null,
+   "score": null,
+   "text": null
+  },
+  "fields": {
+   "error": "str | None",
+   "logprobs": "Any | None",
+   "operation": "BackendOperation",
+   "raw": "Any | None",
+   "request_id": "str",
+   "score": "float | None",
+   "text": "str | None"
+  },
+  "members": {
+   "__init__": "(self, request_id: 'str', operation: 'BackendOperation', text: 'str | None' = None, score: 'float | None' = None, raw: 'Any | None' = None, logprobs: 'Any | None' = None, error: 'str | None' = None) -> None"
+  }
+ },
+ "img_eval.evaluators.backends.base.BaseBackend": {
+  "members": {
+   "close": "(self) -> 'None'",
+   "infer_batch": "(self, requests: 'list[BackendRequest]', progress: 'ProgressSink | None' = None) -> 'list[BackendResponse]'",
+   "supports_operation": "(self, operation: 'BackendOperation') -> 'bool'"
+  }
+ },
+ "img_eval.evaluators.reward_base.BaseRewardModel": {
+  "attributes": {
+   "groups_by_prompt": false,
+   "install_command": ""
+  },
+  "dtype_keys": [
+   "bfloat16",
+   "float16",
+   "float32"
+  ],
+  "members": {
+   "__init_subclass__": "classmethod(cls, **kwargs: 'Any') -> 'None'",
+   "_resolve_device": "staticmethod(device: 'str') -> 'str'",
+   "build_backend_request": "(self, request_id: 'str', prompt: 'str', image: 'Image.Image') -> 'BackendRequest'",
+   "close": "(self) -> 'None'",
+   "from_config": "classmethod(cls, cfg: 'RewardConfig', backend: 'BaseBackend') -> 'BaseRewardModel'",
+   "infer_backend_batch": "(self, backend: 'BaseBackend', requests: 'list[BackendRequest]', progress: 'ProgressSink | None' = None) -> 'list[BackendResponse]'",
+   "parse_backend_response": "(self, response: 'BackendResponse') -> 'float'",
+   "score": "(self, prompts: 'list[str]', images: 'list[Image.Image]') -> 'list[float]'"
+  }
+ },
+ "img_eval.evaluators.reward_registry.register_reward_model": {
+  "signature": "(name: 'str', *, supported_inference_backends: 'tuple[RewardInferenceBackend, ...]') -> 'Callable[[RewardModelType], RewardModelType]'"
+ },
+ "img_eval.inference.base.BaseImageModel": {
+  "attributes": {
+   "transport_settings": []
+  },
+  "dtype_keys": [
+   "bfloat16",
+   "float16",
+   "float32"
+  ],
+  "members": {
+   "__init__": "(self, model_name: 'str', model_path: 'str') -> 'None'",
+   "__init_subclass__": "classmethod(cls, **kwargs: 'Any') -> 'None'",
+   "_setup_distributed": "(self, device: 'str' = 'auto') -> 'Any'",
+   "close": "(self) -> 'None'",
+   "generate": "(self, requests: 'list[Instance]') -> 'list[Image.Image | Refusal]'"
+  }
+ },
+ "img_eval.inference.base.Instance": {
+  "attributes": {
+   "idx": 0,
+   "request_type": "generate_image"
+  },
+  "fields": {
+   "arguments": "tuple[Any, ...]",
+   "conditioning_images": "tuple[ConditioningImage, ...]",
+   "idx": "int",
+   "metadata": "dict[str, Any]",
+   "request_type": "GenerationRequestType",
+   "resps": "list[Any]"
+  },
+  "members": {
+   "__init__": "(self, request_type: 'GenerationRequestType' = 'generate_image', arguments: 'tuple[Any, ...]' = (), conditioning_images: 'tuple[ConditioningImage, ...]' = (), idx: 'int' = 0, metadata: 'dict[str, Any]' = <factory>, resps: 'list[Any]' = <factory>) -> None",
+   "from_generation": "classmethod(cls, prompt: 'str', save_path: 'str', prompt_id: 'str', sample_index: 'int', subset: 'str | None', idx: 'int', benchmark: 'str', request_type: 'GenerationRequestType' = 'generate_image', conditioning_images: 'tuple[ConditioningImage, ...]' = (), metadata: 'dict[str, Any] | None' = None, seed: 'int | None' = None) -> 'Instance'",
+   "primary_conditioning_image": "property",
+   "prompt": "property",
+   "prompt_id": "property",
+   "sample_index": "property",
+   "save_path": "property",
+   "seed": "property",
+   "subset": "property"
+  }
+ },
+ "img_eval.inference.base.Refusal": {
+  "fields": {
+   "reason": "str"
+  },
+  "members": {
+   "__init__": "(self, reason: 'str') -> None"
+  }
+ },
+ "img_eval.inference.base.load_rgb_image": {
+  "signature": "(payload: 'str | Image.Image') -> 'Image.Image'"
+ },
+ "img_eval.inference.registry.register_image_model": {
+  "signature": "(name: 'str') -> 'Callable[[ModelTarget], ModelTarget]'"
+ },
+ "img_eval.runtime_types.ConditioningImage": {
+  "fields": {
+   "image": "str | Image.Image | GeneratedImageRef | DatasetImageRef",
+   "role": "str"
+  },
+  "members": {
+   "__init__": "(self, role: 'str', image: 'str | Image.Image | GeneratedImageRef | DatasetImageRef') -> None"
+  }
+ },
+ "img_eval.runtime_types.GeneratedImageRef": {
+  "fields": {
+   "sample_id": "str"
+  },
+  "members": {
+   "__init__": "(self, sample_id: 'str') -> None"
+  }
+ },
+ "img_eval.runtime_types.PreviousTurnOutput": {
+  "attributes": {
+   "turn": -1
+  },
+  "fields": {
+   "turn": "int"
+  },
+  "members": {
+   "__init__": "(self, turn: 'int' = -1) -> None"
+  }
+ }
+}

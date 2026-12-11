@@ -1,0 +1,34 @@
+# HiDream-ai (MIT) — I1 T2I, O1-Image T2I/edit/reasoning.
+# Variants: HiDream-ai/HiDream-I1-{Full,Dev,Fast} (T2I; loads the gated meta-llama/Llama-3.1-8B-Instruct as its
+#             fourth text encoder: accept its license on HuggingFace and run `hf auth login`);
+#           HiDream-ai/HiDream-O1-Image{,-Dev,-Dev-2604} (T2I + edit; batch_size 1;
+#             needs repo_path = clone of github.com/HiDream-ai/HiDream-O1-Image; for the -Dev checkpoints set
+#             model_type: dev, which selects upstream's flash scheduler and, when the two keys are not set,
+#             28 steps and guidance_scale 0.0).
+
+generation:
+  model_name: hidream
+  model_path: HiDream-ai/HiDream-I1-Full
+  dtype: bfloat16
+  width: 1024
+  height: 1024
+  num_inference_steps: 50
+  guidance_scale: 5.0
+  batch_size: 1
+  images_per_prompt: 1
+  overwrite_existing: true
+
+general:
+  num_gpu: 1
+  output_dir: outputs
+  dataset_dir: ~/.cache/huggingface/datasets
+  skip_evaluation: false
+
+evaluation:
+  benchmark: drawbench
+  evaluator_config:
+    reward_model_config:
+      backend: pickscore
+      config_path: reward.yaml
+  dataset_limit: 8  # demo run; set to -1 for the full benchmark
+  eval_random_sample: true

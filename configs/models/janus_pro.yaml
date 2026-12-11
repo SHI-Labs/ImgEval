@@ -1,0 +1,33 @@
+# Janus-Pro (DeepSeek) — AR T2I, fixed 384x384.
+# Variants: deepseek-ai/Janus-Pro-{1B,7B}.
+# Setup: clone github.com/deepseek-ai/Janus -> repo_path.
+
+generation:
+  model_name: janus_pro
+  model_path: deepseek-ai/Janus-Pro-7B
+  repo_path: ~/.cache/imgeval/repos/Janus
+  trust_remote_code: true  # passed to AutoModelForCausalLM; the model classes come from the clone at repo_path
+  dtype: bfloat16
+  temperature: 1.0
+  cfg_weight: 5.0
+  image_token_num_per_image: 576
+  img_size: 384
+  patch_size: 16
+  batch_size: 1
+  images_per_prompt: 1
+  overwrite_existing: true
+
+general:
+  num_gpu: 1
+  output_dir: outputs
+  dataset_dir: ~/.cache/huggingface/datasets
+  skip_evaluation: false
+
+evaluation:
+  benchmark: drawbench
+  evaluator_config:
+    reward_model_config:
+      backend: pickscore
+      config_path: reward.yaml
+  dataset_limit: 8  # demo run; set to -1 for the full benchmark
+  eval_random_sample: true

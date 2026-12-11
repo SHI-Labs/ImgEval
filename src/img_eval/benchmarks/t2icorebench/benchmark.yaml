@@ -1,0 +1,37 @@
+benchmark: t2icorebench
+task_type: t2i
+reward_group_by:
+  - task
+
+dataset:
+  path: shi-labs/T2I-CoReBench
+  split: test
+  kwargs:
+    revision: d55d23d3d7068e6a091c234e90df8c7f1b1a0881  # official data at ebf7b7a
+
+doc_to_generation_plan: !function utils.doc_to_generation_plan
+process_request: !function utils.process_request
+process_results: !function utils.process_results
+aggregate_results: !function utils.aggregate_results
+
+# evaluate.py:211-223 retries empty replies twice, increasing token budgets upstream; only empty replies
+# are retried here, at the configured budget. Unresolved and non-yes/no replies have no score.
+judge_parse_retry_max_rounds: 2
+
+benchmark_args:
+  # Official decoding: temperature 0, max_tokens 512, repetition_penalty 1.05 (evaluate.py:89,128-131).
+  temperature: 0.6
+  max_tokens: 32768  # allows reasoning while bounding runaway replies
+  tasks:
+    - C-MI
+    - C-MA
+    - C-MR
+    - C-TR
+    - R-LR
+    - R-BR
+    - R-HR
+    - R-PR
+    - R-GR
+    - R-AR
+    - R-CR
+    - R-RR

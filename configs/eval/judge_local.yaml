@@ -1,0 +1,30 @@
+backend: local
+
+api:
+  model: Qwen/Qwen2.5-VL-7B-Instruct
+  base_url: null
+  api_key: null
+  batch_size: 512  # requests in flight at once (concurrency), not a batch
+  max_retries: 3
+  request_timeout: 300
+
+vllm:
+  startup_timeout_s: 600
+  startup_poll_interval_s: 1.0
+  serve_config:
+    model: Qwen/Qwen2.5-VL-7B-Instruct
+    host: 127.0.0.1  # no port: a free one is picked at each start, so runs never compete for it
+    tensor-parallel-size: 1
+    data-parallel-size: 1
+    data-parallel-backend: mp
+    dtype: auto
+    trust-remote-code: true
+    # Leave headroom for vLLM's vision encoder with many image requests in flight.
+    gpu-memory-utilization: 0.8
+    max-model-len: 100000
+    max-num-seqs: 512  # At least api.batch_size; also sizes vLLM startup warm-up memory.
+    mm-encoder-tp-mode: data
+    mm-processor-cache-type: shm
+    enable-prefix-caching: true
+    # Neutral sampling defaults avoid Qwen2.5-VL's implicit repetition_penalty 1.05.
+    generation-config: vllm

@@ -1,0 +1,43 @@
+# Infinity (FoundationVision, MIT) — bit-wise scale-schedule AR T2I.
+# Variant: infinity_2b_reg.pth (Infinity-2B). Infinity-8B does not load: upstream reads it as a sharded
+#          checkpoint with a patchify VAE (checkpoint_type=torch_shard, apply_spatial_patchify=1), and the
+#          adapter fixes both to the 2B values.
+# The model runs in bfloat16 (upstream's loader); the adapter takes no dtype.
+# Setup: clone github.com/FoundationVision/Infinity -> repo_path; download model + VAE weights
+#        from huggingface.co/FoundationVision/Infinity into <repo_path>/weights/.
+
+generation:
+  model_name: infinity
+  model_path: ~/.cache/imgeval/repos/Infinity/weights/infinity_2b_reg.pth
+  repo_path: ~/.cache/imgeval/repos/Infinity
+  vae_path: ~/.cache/imgeval/repos/Infinity/weights/infinity_vae_d32reg.pth
+  text_encoder_path: google/flan-t5-xl
+  model_type: infinity_2b
+  vae_type: 32
+  pn: "1M"
+  h_div_w_template: "1.000"
+  cfg_default: 4.0
+  tau_default: 1.0
+  top_k: 900
+  top_p: 0.97
+  cfg_sc: 3.0
+  cfg_insertion_layer: 0
+  sampling_per_bits: 1
+  batch_size: 1
+  images_per_prompt: 1
+  overwrite_existing: true
+
+general:
+  num_gpu: 1
+  output_dir: outputs
+  dataset_dir: ~/.cache/huggingface/datasets
+  skip_evaluation: false
+
+evaluation:
+  benchmark: drawbench
+  evaluator_config:
+    reward_model_config:
+      backend: pickscore
+      config_path: reward.yaml
+  dataset_limit: 8  # demo run; set to -1 for the full benchmark
+  eval_random_sample: true

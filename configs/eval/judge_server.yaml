@@ -1,0 +1,20 @@
+# Shared vLLM judge server (docs/judges.md):
+#   vllm serve --config configs/eval/judge_server.yaml
+# Launch files use judge_shared.yaml; keep model and decoding aligned with judge_local.yaml.
+model: Qwen/Qwen2.5-VL-7B-Instruct
+host: 127.0.0.1
+port: 8000
+tensor-parallel-size: 1
+data-parallel-size: 1
+data-parallel-backend: mp
+dtype: auto
+trust-remote-code: true
+# Leave headroom for vLLM's vision encoder with many image requests in flight.
+gpu-memory-utilization: 0.8
+max-model-len: 100000
+max-num-seqs: 512  # At least api.batch_size; also sizes vLLM startup warm-up memory.
+mm-encoder-tp-mode: data
+mm-processor-cache-type: shm
+enable-prefix-caching: true
+# Neutral sampling defaults avoid Qwen2.5-VL's implicit repetition_penalty 1.05.
+generation-config: vllm

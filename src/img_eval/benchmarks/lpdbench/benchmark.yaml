@@ -1,0 +1,29 @@
+benchmark: lpdbench
+task_type: t2i
+reward_group_by:
+  - theme
+
+# Scores one image per prompt; use eval_random_sample: true when generating more (the official script scores each of
+# its 6 seeds' image sets separately).
+judge_images_per_prompt: 1
+# A failed request or a reply without logprobs leaves its question out of the category mean (counted in the summary).
+judge_parse_retry_max_rounds: 0
+
+dataset:
+  # github.com/basiclab/PromptMoG @ 80e7c78, data/lpd_bench/prompt_XXX.json (Apache-2.0), one row per file
+  path: shi-labs/LPD-Bench
+  split: test
+  kwargs:
+    revision: 3d00c743fab7fd6277c499a29141fee822bf6545
+
+doc_to_generation_plan: !function utils.doc_to_generation_plan
+process_request: !function utils.process_request
+process_results: !function utils.process_results
+aggregate_results: !function utils.aggregate_results
+
+benchmark_args:
+  # eval_lpd.py:123-131 decodes one greedy token and scores its "Yes" probability: the answer must be that token, so
+  # the judge must not think first. The benchmark fails when half of the replies or more start with something else.
+  temperature: 0.0
+  max_tokens: 1
+  top_logprobs: 20

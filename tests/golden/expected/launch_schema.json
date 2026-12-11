@@ -1,0 +1,186 @@
+{
+ "$defs": {
+  "PipelineRunEvaluationConfig": {
+   "additionalProperties": false,
+   "description": "Evaluation section for one-file launch configs.\n\n``benchmark`` accepts a single name, a comma-separated string, or a YAML list::\n\n    evaluation:\n      benchmark: drawbench\n      benchmark: drawbench, sciencet2i\n      benchmark:\n        - drawbench\n        - sciencet2i\n\n``evaluator_config`` specifies which evaluator to use. Exactly one of\n``mllm_as_judge_config`` or ``reward_model_config`` must be present::\n\n    evaluator_config:\n      mllm_as_judge_config:\n        config_path: remote_config.yaml\n\n    evaluator_config:\n      reward_model_config:\n        backend: unifiedreward\n        config_path: reward_config.yaml\n\nConfig paths resolve relative to ``configs/eval/``.",
+   "properties": {
+    "benchmark": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "items": {
+        "type": "string"
+       },
+       "type": "array"
+      }
+     ],
+     "title": "Benchmark"
+    },
+    "benchmark_args": {
+     "anyOf": [
+      {
+       "additionalProperties": true,
+       "type": "object"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Benchmark Args"
+    },
+    "dataset_limit": {
+     "anyOf": [
+      {
+       "minimum": -1,
+       "type": "integer"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Dataset Limit"
+    },
+    "eval_random_sample": {
+     "anyOf": [
+      {
+       "type": "boolean"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Eval Random Sample"
+    },
+    "evaluator_config": {
+     "anyOf": [
+      {
+       "additionalProperties": true,
+       "type": "object"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Evaluator Config"
+    },
+    "log_judge_responses": {
+     "anyOf": [
+      {
+       "type": "boolean"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Log Judge Responses"
+    },
+    "overwrite_responses": {
+     "anyOf": [
+      {
+       "type": "boolean"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Overwrite Responses"
+    }
+   },
+   "required": [
+    "benchmark"
+   ],
+   "title": "PipelineRunEvaluationConfig",
+   "type": "object"
+  },
+  "PipelineRunGeneralConfig": {
+   "additionalProperties": false,
+   "description": "General runtime controls for one-file launch configs.",
+   "properties": {
+    "dataset_dir": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Dataset Dir"
+    },
+    "num_gpu": {
+     "default": 1,
+     "minimum": 1,
+     "title": "Num Gpu",
+     "type": "integer"
+    },
+    "output_dir": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Output Dir"
+    },
+    "skip_evaluation": {
+     "default": false,
+     "title": "Skip Evaluation",
+     "type": "boolean"
+    }
+   },
+   "title": "PipelineRunGeneralConfig",
+   "type": "object"
+  },
+  "PipelineRunGenerationConfig": {
+   "additionalProperties": true,
+   "description": "Generation section for one-file launch configs.",
+   "properties": {
+    "model_name": {
+     "title": "Model Name",
+     "type": "string"
+    },
+    "model_path": {
+     "title": "Model Path",
+     "type": "string"
+    }
+   },
+   "required": [
+    "model_name",
+    "model_path"
+   ],
+   "title": "PipelineRunGenerationConfig",
+   "type": "object"
+  }
+ },
+ "additionalProperties": false,
+ "description": "Single-file run config schema for ``img_eval <config.yaml>``.",
+ "properties": {
+  "evaluation": {
+   "$ref": "#/$defs/PipelineRunEvaluationConfig"
+  },
+  "general": {
+   "$ref": "#/$defs/PipelineRunGeneralConfig"
+  },
+  "generation": {
+   "$ref": "#/$defs/PipelineRunGenerationConfig"
+  }
+ },
+ "required": [
+  "generation",
+  "evaluation"
+ ],
+ "title": "PipelineRunFileConfig",
+ "type": "object"
+}

@@ -1,0 +1,33 @@
+# FLUX.2-dev (Black Forest Labs, FLUX Non-Commercial License) — 32B rectified flow, T2I + Edit.
+# Gated on HuggingFace: accept the license on the model card and run `hf auth login`.
+# The pipeline does not fit on an 80 GB GPU at once: model_cpu_offload keeps on the GPU only the component in use.
+# Moving the components in and out costs time: about 3.5 minutes per image on an 80 GB A100 (50 steps, 1024x1024).
+# Other FLUX checkpoints and editing: see flux.yaml.
+# Demo: with the offloading an image takes minutes, so a rerun keeps the images it has (overwrite_existing: false).
+
+generation:
+  model_name: flux
+  model_path: black-forest-labs/FLUX.2-dev
+  width: 1024
+  height: 1024
+  num_inference_steps: 50
+  guidance_scale: 4.0
+  model_cpu_offload: true
+  batch_size: 1
+  images_per_prompt: 1
+  overwrite_existing: false
+
+general:
+  num_gpu: 1
+  output_dir: outputs
+  dataset_dir: ~/.cache/huggingface/datasets
+  skip_evaluation: false
+
+evaluation:
+  benchmark: drawbench
+  evaluator_config:
+    reward_model_config:
+      backend: pickscore
+      config_path: reward.yaml
+  dataset_limit: 8  # demo run; set to -1 for the full benchmark
+  eval_random_sample: true

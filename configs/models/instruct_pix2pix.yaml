@@ -1,0 +1,29 @@
+# InstructPix2Pix (Brooks et al., MIT) — SD1.5-based instruction edit. Edit-only.
+# Variants: timbrooks/instruct-pix2pix (HF pipeline).
+# Each source is edited at its own size; one over max_pixels (default 1048576) is first downscaled, aspect ratio kept.
+
+generation:
+  model_name: instruct_pix2pix
+  model_path: timbrooks/instruct-pix2pix
+  dtype: float16
+  num_inference_steps: 10
+  guidance_scale: 7.5
+  image_guidance_scale: 1.0
+  batch_size: 4
+  images_per_prompt: 1
+  overwrite_existing: true
+
+general:
+  num_gpu: 1
+  output_dir: outputs
+  dataset_dir: ~/.cache/huggingface/datasets
+  skip_evaluation: false
+
+evaluation:
+  benchmark: imgedit
+  evaluator_config:
+    reward_model_config:
+      backend: pickscore
+      config_path: reward.yaml
+  dataset_limit: 8  # demo run; set to -1 for the full benchmark
+  eval_random_sample: true
