@@ -12,6 +12,7 @@
   <a href="docs/models.md"><img alt="Models" src="https://img.shields.io/badge/Models-49-FFD21E?logo=huggingface&logoColor=000"></a>
   <a href="docs/benchmarks.md"><img alt="Benchmarks" src="https://img.shields.io/badge/Benchmarks-17-4C9AFF"></a>
   <a href="docs/reward-models.md"><img alt="Reward Backends" src="https://img.shields.io/badge/Reward_Backends-9-7B61FF"></a>
+  <a href="https://doi.org/10.5281/zenodo.25370018"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.25370018.svg"></a>
 </p>
 
 ---
@@ -205,12 +206,14 @@ If you use ImgEval in your research or benchmark evaluations, please cite this r
 
 ```bibtex
 @misc{li2026imgeval,
-  title   = {ImgEval: A Unified Framework for Evaluating Text-to-Image and Image-Editing Models},
-  author  = {Jialuo Li and Humphrey Shi},
-  year    = {2026},
-  month   = {December},
-  version = {v0.1.0},
-  url     = {https://github.com/SHI-Labs/ImgEval}
+  title     = {ImgEval: A Unified Framework for Evaluating Text-to-Image and Image-Editing Models},
+  author    = {Jialuo Li and Humphrey Shi},
+  year      = {2026},
+  month     = {December},
+  publisher = {Zenodo},
+  version   = {v0.1.0},
+  doi       = {10.5281/zenodo.25370018},
+  url       = {https://doi.org/10.5281/zenodo.25370018}
 }
 ```
 

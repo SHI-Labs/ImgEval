@@ -11,6 +11,14 @@ authors:
     affiliation: "Georgia Institute of Technology"
 version: "0.1.0"
 date-released: "2026-12-11"
+doi: 10.5281/zenodo.25370018
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25370018
+    description: "Concept DOI representing all versions of ImgEval (always resolves to the latest release)"
+  - type: doi
+    value: 10.5281/zenodo.25370019
+    description: "Version-specific DOI for ImgEval v0.1.0"
 license: Apache-2.0
 url: "https://github.com/SHI-Labs/ImgEval"
 repository-code: "https://github.com/SHI-Labs/ImgEval"
