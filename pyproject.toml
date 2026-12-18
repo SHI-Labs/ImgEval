@@ -131,6 +131,12 @@ full = [
 [project.scripts]
 img_eval = "img_eval.cli:main"
 
+[project.urls]
+Homepage = "https://github.com/SHI-Labs/ImgEval"
+Repository = "https://github.com/SHI-Labs/ImgEval"
+Issues = "https://github.com/SHI-Labs/ImgEval/issues"
+Changelog = "https://github.com/SHI-Labs/ImgEval/blob/main/CHANGELOG.md"
+
 [tool.setuptools]
 package-dir = {"" = "src"}
 

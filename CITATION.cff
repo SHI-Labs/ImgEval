@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use ImgEval in your research, please cite it as below."
+title: "ImgEval: A Unified Framework for Evaluating Text-to-Image and Image-Editing Models"
+type: software
+authors:
+  - family-names: "Li"
+    given-names: "Jialuo"
+    affiliation: "Georgia Institute of Technology"
+  - family-names: "Shi"
+    given-names: "Humphrey"
+    affiliation: "Georgia Institute of Technology"
+version: "0.1.0"
+date-released: "2026-12-11"
+license: Apache-2.0
+url: "https://github.com/SHI-Labs/ImgEval"
+repository-code: "https://github.com/SHI-Labs/ImgEval"
+abstract: "A unified, reproducible framework for evaluating text-to-image and image-editing models across 49 models, 17 benchmarks, and 9 reward backends."
+keywords:
+  - text-to-image
+  - image-editing
+  - evaluation
+  - benchmark
+  - multimodal
+  - diffusion-models

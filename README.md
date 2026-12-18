@@ -195,6 +195,25 @@ External benchmarks: point `IMG_EVAL_BENCHMARK_PATHS=/your/path` at any director
 
 See [`CONTRIBUTING.md`](CONTRIBUTING.md) for how to add a model, benchmark or reward backend, run the tests, and propose dependency changes. Found a bug, or want a model or benchmark supported? [Open an issue](https://github.com/SHI-Labs/ImgEval/issues). Release notes live in [`CHANGELOG.md`](CHANGELOG.md).
 
+## 🙏 Acknowledgements
+
+ImgEval's plugin architecture is inspired by [`lmms-eval`](https://github.com/EvolvingLMMs-Lab/lmms-eval). We also thank the authors of the upstream models, benchmarks, and reward models integrated in this framework; full attributions and licenses are listed in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+
+## 📚 Citation
+
+If you use ImgEval in your research or benchmark evaluations, please cite this repository using the BibTeX below or via GitHub's **"Cite this repository"** button (powered by [`CITATION.cff`](CITATION.cff)):
+
+```bibtex
+@misc{li2026imgeval,
+  title   = {ImgEval: A Unified Framework for Evaluating Text-to-Image and Image-Editing Models},
+  author  = {Jialuo Li and Humphrey Shi},
+  year    = {2026},
+  month   = {December},
+  version = {v0.1.0},
+  url     = {https://github.com/SHI-Labs/ImgEval}
+}
+```
+
 ## 📄 License
 
 Apache-2.0 — see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE). The license covers ImgEval's own code. Benchmark prompts, datasets and model weights keep their own licenses, and some are restricted: GenEval2's upstream is CC BY-NC 4.0 (non-commercial), and several benchmarks state no license. [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) lists every source with its license.
