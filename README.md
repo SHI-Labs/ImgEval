@@ -200,6 +200,8 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md) for how to add a model, benchmark or re
 
 ImgEval's plugin architecture is inspired by [`lmms-eval`](https://github.com/EvolvingLMMs-Lab/lmms-eval). We also thank the authors of the upstream models, benchmarks, and reward models integrated in this framework; full attributions and licenses are listed in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
 
+This work was supported in part by Google Cloud credits from a Gemini Academic Program Award.
+
 ## 📚 Citation
 
 If you use ImgEval in your research or benchmark evaluations, please cite this repository using the BibTeX below or via GitHub's **"Cite this repository"** button (powered by [`CITATION.cff`](CITATION.cff)):
